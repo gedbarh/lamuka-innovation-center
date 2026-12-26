@@ -2,236 +2,1487 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>My Journey | Lamuka Innovation Center</title>
+  <title>My Journey | Imani Barhame Gedeon - Lamuka Innovation Center</title>
 
-    <link rel="stylesheet" href="../style.css">
+  <meta name="description" content="The personal journey of Imani Barhame Gedeon, from displacement in the Democratic Republic of Congo to founding Lamuka Innovation Center in Nakivale, Uganda.">
 
-    <link rel="stylesheet"
-          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="../style.css">
 
-    <style>
-        .founder-page {
-            min-height: 75vh;
-            padding: 65px 20px;
-            background: #f4f7fa;
-        }
+  <style>
+    :root {
+      --navy: #123B58;
+      --deep-navy: #0B293E;
+      --blue: #168AC5;
+      --orange: #FFB36B;
+      --light: #F4F7FA;
+      --text: #344454;
+    }
 
-        .founder-container {
-            max-width: 1050px;
-            margin: auto;
-        }
+    * {
+      box-sizing: border-box;
+    }
 
-        .founder-heading {
-            text-align: center;
-            margin-bottom: 30px;
-        }
+    body {
+      margin: 0;
+      color: var(--text);
+      background: #fff;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.8;
+    }
 
-        .founder-heading h1 {
-            color: #123B58;
-            margin-bottom: 8px;
-        }
+    .story-hero {
+      background: linear-gradient(135deg, var(--deep-navy), var(--navy));
+      color: white;
+      padding: 75px 20px;
+      text-align: center;
+    }
 
-        .founder-heading p {
-            color: #168AC5;
-            font-weight: 700;
-            letter-spacing: 1.5px;
-        }
+    .story-hero .eyebrow {
+      display: inline-block;
+      color: var(--orange);
+      font-size: 13px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      margin-bottom: 15px;
+    }
 
-        .founder-card {
-            display: grid;
-            grid-template-columns: 38% 62%;
-            background: #ffffff;
-            border-radius: 16px;
-            overflow: hidden;
-            box-shadow: 0 8px 30px rgba(0,0,0,0.10);
-        }
+    .story-hero h1 {
+      max-width: 850px;
+      margin: 0 auto 15px;
+      font-size: clamp(32px, 5vw, 54px);
+      line-height: 1.2;
+    }
 
-        .founder-photo {
-            min-height: 440px;
-            background: #e9eef2;
-        }
+    .story-hero p {
+      max-width: 700px;
+      margin: 15px auto 0;
+      color: #e4edf4;
+      font-size: 17px;
+    }
 
-        .founder-photo img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            object-position: center top;
-            display: block;
-        }
+    .story-container {
+      max-width: 1100px;
+      margin: 55px auto;
+      padding: 0 20px;
+    }
 
-        .founder-content {
-            padding: 38px;
-        }
+    .founder-intro {
+      display: grid;
+      grid-template-columns: 330px 1fr;
+      gap: 35px;
+      align-items: center;
+      background: var(--light);
+      border-radius: 18px;
+      padding: 28px;
+      margin-bottom: 55px;
+    }
 
-        .founder-content h2 {
-            color: #123B58;
-            margin: 0 0 5px;
-            font-size: 29px;
-        }
+    .founder-intro img {
+      width: 100%;
+      height: 390px;
+      object-fit: cover;
+      object-position: center;
+      border-radius: 14px;
+    }
 
-        .founder-role {
-            color: #168AC5;
-            font-weight: 700;
-            margin-bottom: 22px;
-        }
+    .founder-intro h2 {
+      color: var(--navy);
+      font-size: 29px;
+      line-height: 1.3;
+      margin: 5px 0;
+    }
 
-        .founder-content p {
-            color: #444;
-            line-height: 1.8;
-            margin-bottom: 15px;
-        }
+    .founder-intro .position {
+      color: var(--blue);
+      font-weight: bold;
+      margin-top: 5px;
+    }
 
-        .founder-quote {
-            border-left: 4px solid #FFB36B;
-            padding: 12px 16px;
-            margin-top: 20px;
-            background: #fff8f1;
-            color: #123B58;
-            font-weight: 600;
-            line-height: 1.7;
-        }
+    .founder-intro .small-label {
+      color: #d77b28;
+      font-weight: bold;
+      letter-spacing: 2px;
+      font-size: 12px;
+    }
 
-        .back-button {
-            display: inline-block;
-            margin-top: 22px;
-            padding: 11px 22px;
-            background: #123B58;
-            color: white;
-            text-decoration: none;
-            border-radius: 6px;
-            font-weight: 600;
-        }
+    .story-section {
+      margin-bottom: 45px;
+      scroll-margin-top: 100px;
+    }
 
-        .back-button:hover {
-            background: #168AC5;
-        }
+    .story-section h2 {
+      color: var(--navy);
+      font-size: 27px;
+      line-height: 1.35;
+      margin-bottom: 16px;
+    }
 
-        @media (max-width: 700px) {
-            .founder-page {
-                padding: 35px 14px;
-            }
+    .story-section h2::after {
+      content: "";
+      display: block;
+      width: 65px;
+      height: 4px;
+      background: var(--orange);
+      margin-top: 12px;
+      border-radius: 5px;
+    }
 
-            .founder-card {
-                grid-template-columns: 1fr;
-            }
+    .story-section p {
+      margin: 0 0 17px;
+      font-size: 16px;
+    }
 
-            .founder-photo {
-                height: 360px;
-                min-height: auto;
-            }
+    .story-highlight {
+      background: #fff7ef;
+      border-left: 5px solid var(--orange);
+      padding: 22px 25px;
+      margin: 25px 0;
+      border-radius: 0 10px 10px 0;
+      color: var(--deep-navy);
+      font-size: 18px;
+      font-style: italic;
+    }
 
-            .founder-content {
-                padding: 25px 22px;
-            }
+    .story-quote {
+      background: var(--navy);
+      color: white;
+      padding: 30px;
+      border-radius: 14px;
+      margin: 35px 0;
+      font-size: 20px;
+      text-align: center;
+      font-style: italic;
+    }
 
-            .founder-content h2 {
-                font-size: 25px;
-            }
-        }
-    </style>
+    .story-quote span {
+      display: block;
+      color: var(--orange);
+      font-size: 13px;
+      font-style: normal;
+      margin-top: 12px;
+      letter-spacing: 1px;
+    }
+
+    .story-list {
+      padding-left: 22px;
+    }
+
+    .story-list li {
+      margin-bottom: 12px;
+    }
+
+    .lamuka-ending {
+      background: linear-gradient(135deg, var(--deep-navy), var(--navy));
+      color: white;
+      text-align: center;
+      padding: 45px 25px;
+      border-radius: 18px;
+      margin-top: 60px;
+    }
+
+    .lamuka-ending h2 {
+      color: var(--orange);
+      font-size: 34px;
+      margin: 0 0 15px;
+    }
+
+    .lamuka-ending p {
+      max-width: 750px;
+      margin: 0 auto 20px;
+    }
+
+    .story-button {
+      display: inline-block;
+      background: var(--orange);
+      color: var(--deep-navy);
+      padding: 12px 24px;
+      border-radius: 7px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 15px;
+    }
+
+    .story-button:hover {
+      background: white;
+    }
+
+    @media (max-width: 750px) {
+      .founder-intro {
+        grid-template-columns: 1fr;
+      }
+
+      .founder-intro img {
+        height: 350px;
+        max-width: 100%;
+      }
+
+      .story-container {
+        margin: 35px auto;
+      }
+
+      .story-section h2 {
+        font-size: 23px;
+      }
+
+      .story-hero {
+        padding: 55px 18px;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-<header class="site-header">
-    <div class="container">
+  <!-- HEADER -->
+  <header>
+    <nav class="navbar">
+      <a href="../index.html" class="logo">
+        <img src="../Images/lamuka-logo.png" alt="Lamuka Innovation Center Logo">
+      </a>
 
-        <a href="../index.html">
-            <img src="../images/lamuka-logo.png"
-                 alt="Lamuka Innovation Center"
-                 class="logo">
-        </a>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="programmes.html">Programmes</a></li>
+        <li><a href="impact-stories.html">Our Impact & Stories</a></li>
+        <li><a href="team.html">Our Team</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="donate.html">Donate Now</a></li>
+      </ul>
+    </nav>
+  </header>
 
-        <nav>
-            <a href="../index.html">Home</a>
-            <a href="about.html">About Us</a>
-            <a href="programmes.html">Programmes</a>
-            <a href="impact.html">Our Impact & Stories</a>
-            <a href="contact.html">Contact Us</a>
-            <a href="donate.html">Donate Now</a>
-        </nav>
+  <!-- HERO -->
+  <section class="story-hero">
+    <span class="eyebrow">MY PERSONAL JOURNEY</span>
 
-    </div>
-</header>
+    <h1>From Displacement to Building Lamuka Innovation Center</h1>
 
-<main class="founder-page">
+    <p>
+      A personal account of loss, survival, learning, determination
+      and the belief that difficult circumstances do not have to
+      define the rest of our lives.
+    </p>
+  </section>
 
-    <div class="founder-container">
+  <main class="story-container">
 
-        <div class="founder-heading">
-            <h1>My Journey</h1>
-            <p>FROM DISPLACEMENT TO OPPORTUNITY</p>
-        </div>
+    <!-- FOUNDER INTRODUCTION -->
+    <section class="founder-intro">
 
-        <div class="founder-card">
+      <img src="../Images/T%20ged.jpg"
+           alt="Imani Barhame Gedeon, Founder and Executive Director of Lamuka Innovation Center">
 
-            <div class="founder-photo">
-        <img src="../Images/T ged.jpg" alt="Imani Barhame">
-                     alt="Imani Barhame Gedeon, Founder and Executive Director of Lamuka Innovation Center">
-            </div>
+      <div>
+        <span class="small-label">THE PERSON BEHIND THE JOURNEY</span>
 
-            <div class="founder-content">
+        <h2>Imani Barhame Gedeon</h2>
 
-                <h2>Imani Barhame Gedeon</h2>
+        <p class="position">Founder & Executive Director</p>
 
-                <div class="founder-role">
-                    Founder & Executive Director
-                </div>
+        <p>
+          I am a refugee from the Democratic Republic of Congo
+          and the founder of Lamuka Innovation Center, a
+          refugee-led organisation based in Nakivale Refugee
+          Settlement in Uganda.
+        </p>
 
-                <p>
-                    My journey has not been easy. In 2015, when I was 14,
-                    I narrowly escaped death. On that same day, my elder
-                    sister and grandmother were killed in the house where
-                    we were staying. From that moment, I became separated
-                    from the rest of my family.
-                </p>
+        <p>
+          My journey has not been easy. I have experienced loss,
+          displacement, separation from family, interrupted
+          education and years of uncertainty. I have also learned
+          that even when life changes in ways we never expected,
+          we can still find reasons to move forward.
+        </p>
 
-                <p>
-                    At around 15 years old, I arrived in Nakivale Refugee
-                    Settlement. Life was challenging, and after completing
-                    my studies, I tried different small businesses to make
-                    a living. Through these experiences, I began to
-                    understand that many other young people around me
-                    were facing similar difficulties.
-                </p>
+        <p>
+          I share this story with humility, not because I have
+          achieved everything I once dreamed of, but because I
+          believe our experiences can encourage others who are
+          still searching for direction.
+        </p>
+      </div>
 
-                <p>
-                    In 2019, together with seven other community members,
-                    we started Lamuka Innovation Center. We had very
-                    limited resources, but we shared a belief that young
-                    people and their communities deserved opportunities
-                    to build better futures.
-                </p>
+    </section>
 
-                <p>
-                    Today, I remain grateful for the people who have
-                    walked this journey with us. Lamuka continues to work
-                    towards creating opportunities through practical
-                    skills, entrepreneurship and innovation.
-                </p>
+    <!-- SECTION 1 -->
+    <section class="story-section">
+      <h2>1. My Beginning: Life Before Displacement</h2>
 
-                <div class="founder-quote">
-                    "I believe that displacement should not define a
-                    person's future. With opportunity, support and
-                    determination, people can rebuild their lives."
-                </div>
+      <p>
+        My name is Imani Barhame Gedeon. I come from Bukavu,
+        in the Democratic Republic of Congo. Before displacement
+        changed my life, I was growing up with my family, going
+        to school and imagining what my future would look like.
+      </p>
 
-                <a href="about.html" class="back-button">
-                    <i class="fas fa-arrow-left"></i>
-                    Back to About Us
-                </a>
+      <p>
+        Like many young people, I had dreams and ambitions.
+        Education was important to me, and I wanted to continue
+        learning and build a meaningful future.
+      </p>
 
-            </div>
-        </div>
+      <p>
+        I successfully completed my secondary education and
+        obtained the Diplôme d'État after completing Senior Six.
+        I was preparing to continue to university. At that stage,
+        I believed that my next steps would be about further
+        education and building my career.
+      </p>
 
-    </div>
+      <p>
+        I could not have imagined that the circumstances around
+        me would change so dramatically, or that I would have to
+        leave behind almost everything I had known.
+      </p>
+    </section>
 
-</main>
+    <!-- SECTION 2 -->
+    <section class="story-section">
+      <h2>2. The Day I Escaped Death</h2>
 
-<script src="../script.js"></script>
+      <p>
+        In 2015, insecurity and violence became a direct threat
+        to my life and family. The situation around us became
+        increasingly dangerous, and ordinary people could no
+        longer feel safe.
+      </p>
+
+      <p>
+        One day, something happened that changed my life forever.
+        I was in the same house with my elder sister and my
+        grandmother when violence reached us. That was the day
+        I escaped death. I survived, but my elder sister and my
+        grandmother were killed that same day.
+      </p>
+
+      <p>
+        It is difficult for me to explain what that experience
+        meant. The day I survived was also the day I lost two
+        people who were very important to me. I was left carrying
+        the pain of losing them while also trying to understand
+        how I had survived.
+      </p>
+
+      <p>
+        From that moment, I became separated from the rest of
+        my family. We had to find different ways to escape and
+        seek safety. The family life I had known was suddenly
+        broken apart.
+      </p>
+
+      <div class="story-highlight">
+        The day I escaped death was also the day my elder sister
+        and grandmother were killed. I survived, but from that
+        moment my life and my family's life were never the same.
+      </div>
+
+      <p>
+        Before that experience, I had been thinking about
+        education, university and my future. After it, my
+        immediate concern was survival. I was no longer
+        thinking about the plans I had made. I was trying
+        to stay alive and find somewhere safe.
+      </p>
+    </section>
+
+    <!-- SECTION 3 -->
+    <section class="story-section">
+      <h2>3. The Journey of Survival</h2>
+
+      <p>
+        After escaping, I entered a period of uncertainty.
+        For months, I moved through difficult circumstances,
+        including bushes and streets, trying to find somewhere
+        safe.
+      </p>
+
+      <p>
+        I did not have a stable place to stay or the security
+        that a young person should have. Many days were about
+        finding a way to survive and not knowing what would
+        happen next.
+      </p>
+
+      <p>
+        My family members had also fled, but we were not all
+        travelling together. We had taken different routes,
+        and each person was trying to find safety.
+      </p>
+
+      <p>
+        Those months taught me what displacement can mean
+        even before someone reaches a refugee settlement.
+        It can mean losing your home, being separated from
+        people you love, losing stability and living without
+        knowing where you will be tomorrow.
+      </p>
+
+      <p>
+        Eventually, my journey brought me to Uganda.
+      </p>
+    </section>
+
+    <!-- SECTION 4 -->
+    <section class="story-section">
+      <h2>4. Arriving in Nakivale: A New Beginning With Many Challenges</h2>
+
+      <p>
+        Around May 2016, when I was approximately 15 years old,
+        I arrived in Nakivale Refugee Settlement in Isingiro
+        District, south-western Uganda.
+      </p>
+
+      <p>
+        Reaching Nakivale meant that I had arrived in a place
+        where I could begin seeking safety. However, it did not
+        mean that all my problems had ended.
+      </p>
+
+      <p>
+        I had left behind my home, my community, my education
+        and the future I had been preparing for. I was now in
+        a new country, surrounded by a different environment,
+        with limited resources and many questions about what
+        would happen next.
+      </p>
+
+      <p>
+        My family was still scattered. Around September 2016,
+        I managed to reunite with my parents and some of my
+        siblings. It was not an immediate or complete reunion.
+        Different family members had escaped through different
+        routes, and reconnecting took time.
+      </p>
+
+      <p>
+        Over time, we managed to reunite with the surviving
+        members of our family. Today, my parents and surviving
+        siblings are together.
+      </p>
+
+      <p>
+        Being reunited with family was important, but rebuilding
+        our lives in a new environment remained a difficult
+        journey.
+      </p>
+    </section>
+
+    <!-- SECTION 5 -->
+    <section class="story-section">
+      <h2>5. An Interrupted Education and an Uncertain Future</h2>
+
+      <p>
+        One of the things I struggled with most after displacement
+        was the interruption of my education.
+      </p>
+
+      <p>
+        I had completed Senior Six in the Democratic Republic
+        of Congo and obtained my Diplôme d'État. I had been
+        preparing to join university, but displacement changed
+        those plans.
+      </p>
+
+      <p>
+        When I arrived in Uganda, I still wanted to continue
+        studying. Unfortunately, the circumstances were not
+        favourable. Limited resources, the challenges of
+        displacement and difficulties accessing further
+        education made it difficult to continue the academic
+        journey I had started.
+      </p>
+
+      <p>
+        It was a major setback. I had worked towards completing
+        my secondary education, and suddenly the next step
+        was no longer within reach.
+      </p>
+
+      <p>
+        However, I still carried some practical knowledge.
+        Back home, I had acquired basic electrical skills and
+        some computer knowledge. They were not advanced
+        professional qualifications, but they gave me a
+        foundation to keep learning.
+      </p>
+
+      <p>
+        I also started improving my English through everyday
+        interactions with people around me. Much of my learning
+        happened outside the formal classroom, through
+        observation, practice and communication.
+      </p>
+    </section>
+
+    <!-- SECTION 6 -->
+    <section class="story-section">
+      <h2>6. Searching for Direction and Ways to Survive</h2>
+
+      <p>
+        For nearly three years after arriving in Nakivale,
+        I moved around trying to understand life in this new
+        environment and find a way to survive.
+      </p>
+
+      <p>
+        I spent time with different groups of people and tried
+        different informal activities to earn a living. At
+        different times, I sold tomatoes, small fish, avocados
+        and other products.
+      </p>
+
+      <p>
+        I was trying to find something meaningful to do with
+        my life. I had ambitions and some knowledge, but I did
+        not know how to turn them into opportunities.
+      </p>
+
+      <p>
+        Looking back, I recognise that I was also searching
+        for belonging, guidance and a sense of purpose. Some
+        of the activities and environments I found myself in
+        were not necessarily helping me build the future I
+        wanted.
+      </p>
+
+      <p>
+        I do not share this part of my life to judge myself
+        or anyone I met along the way. I share it because it
+        was part of my reality. I was a young person trying
+        to find direction after experiencing things that
+        had changed my life.
+      </p>
+    </section>
+
+    <!-- SECTION 7 -->
+    <section class="story-section">
+      <h2>7. Realising That I Was Not Alone</h2>
+
+      <p>
+        As I spent more time in Nakivale, I began observing
+        the lives of other young refugees. I met young people
+        who had talents, practical skills, ideas and ambitions.
+      </p>
+
+      <p>
+        Some had been students before displacement. Others
+        had experience in different trades. Some were interested
+        in business, technology, music, filmmaking and other
+        creative activities.
+      </p>
+
+      <p>
+        Yet many were facing challenges similar to mine.
+        They lacked opportunities to develop their abilities.
+        They had limited access to practical training,
+        mentorship, information and supportive environments.
+        Some had lost direction because displacement had
+        interrupted their plans.
+      </p>
+
+      <p>
+        I started asking myself: What happens to all these
+        young people who have abilities and ambitions?
+        Where can they go to learn, share knowledge, develop
+        their talents and build something for themselves?
+      </p>
+
+      <p>
+        I began to understand that my situation was not unique.
+        There were many people around me experiencing similar
+        difficulties. This changed how I looked at my own life.
+      </p>
+
+      <p>
+        Instead of only asking what I could do to improve my
+        personal situation, I started asking what we could
+        do together to create opportunities for ourselves
+        and our community.
+      </p>
+
+      <div class="story-highlight">
+        I began to believe that young refugees should not
+        only be seen through the challenges they face.
+        They also have talents, ideas, skills and the ability
+        to contribute to their communities.
+      </div>
+
+      <p>
+        I did not have all the answers, money or experience
+        in organisational management. But I had an idea:
+        to create a place where young refugees and members
+        of the host community could come together, learn,
+        share knowledge, develop their abilities and work
+        towards better futures.
+      </p>
+    </section>
+
+    <!-- SECTION 8 -->
+    <section class="story-section">
+      <h2>8. 2019: The Beginning of Lamuka</h2>
+
+      <p>
+        In 2019, I began taking steps to turn that idea into
+        something real. At that time, Lamuka was not yet a
+        registered organisation. It was a community initiative
+        built around a vision and a desire to create
+        opportunities for young people.
+      </p>
+
+      <p>
+        I started by bringing people together. We began with
+        seven members.
+      </p>
+
+      <p>
+        These first members were not highly qualified
+        professionals or experienced organisational managers.
+        They were ordinary people from our community. They
+        were refugees, and many had experiences and
+        backgrounds similar to mine.
+      </p>
+
+      <p>
+        Some had spent time in the streets. We had relatively
+        similar levels of knowledge, practical skills and
+        experience. None of us came with an established
+        institutional background or the resources needed
+        to start a fully developed organisation.
+      </p>
+
+      <p>
+        We were simply people who had experienced challenges,
+        had something to contribute and were willing to try.
+        We were learning as we went.
+      </p>
+
+      <p>
+        What brought us together was the belief that we could
+        do something meaningful for ourselves and others.
+        We started with what we had: our time, ideas,
+        experiences and willingness to work together.
+      </p>
+    </section>
+
+    <!-- SECTION 9 -->
+    <section class="story-section">
+      <h2>9. Building With Almost Nothing</h2>
+
+      <p>
+        One of the biggest challenges at the beginning was
+        the lack of resources. We did not have an office,
+        a permanent working space, equipment, a training
+        centre or financial capital.
+      </p>
+
+      <p>
+        We had no grant funding or major institutional
+        partnership supporting our operations. We had to
+        find spaces wherever possible.
+      </p>
+
+      <p>
+        Sometimes we met under a tree. Sometimes we gathered
+        at one of the members' homes. We used any available
+        space that allowed us to sit together, discuss ideas
+        and organise an activity.
+      </p>
+
+      <p>
+        For our first seminar on stress, we approached a
+        church and requested permission to use its space.
+        The church gave us a place where we could hold
+        the activity.
+      </p>
+
+      <p>
+        That was how we started. There were no desks,
+        computers, meeting rooms or established organisational
+        facilities. We were building an initiative from
+        the ground up.
+      </p>
+
+      <p>
+        Some people questioned how we could build an
+        organisation without money, professional
+        qualifications, experience or resources. Their
+        questions were understandable because we did not
+        have much to show at the time.
+      </p>
+
+      <p>
+        But we believed that an organisation did not
+        necessarily have to begin with a building, funding
+        or a team of experts. Sometimes it begins with
+        a problem that people are determined to solve.
+      </p>
+    </section>
+
+    <!-- SECTION 10 -->
+    <section class="story-section">
+      <h2>10. Why I Chose the Name Lamuka</h2>
+
+      <p>
+        When developing the initiative, I chose the name
+        Lamuka. Lamuka is a Swahili word meaning
+        <strong>“Wake Up.”</strong>
+      </p>
+
+      <p>
+        The name carries a personal meaning for me. At that
+        stage of my life, I felt that I had spent a long
+        time lost, moving through difficult circumstances
+        without a clear direction. I needed to wake up,
+        take responsibility for my life and begin a new chapter.
+      </p>
+
+      <p>
+        I also looked at the situation of many young people
+        around me. Some had lost hope. Others had stopped
+        believing in their abilities. Some were living
+        without a clear sense of direction because of the
+        challenges they had experienced.
+      </p>
+
+      <p>
+        I wanted the name to communicate a message: people
+        can rediscover their abilities, regain hope,
+        recognise their potential and begin a new journey.
+      </p>
+
+      <p>
+        Lamuka was therefore more than a name. It represented
+        a belief that displacement, hardship and difficult
+        circumstances do not have to define the rest of
+        someone's life.
+      </p>
+    </section>
+
+    <!-- SECTION 11 -->
+    <section class="story-section">
+      <h2>11. Our First Activities and Early Learning</h2>
+
+      <p>
+        In the beginning, we did not immediately start with
+        vocational training, business development or digital
+        skills. We first looked at the experiences and
+        challenges people in our community were facing.
+      </p>
+
+      <p>
+        Many young people had experienced displacement,
+        stress, uncertainty and difficult personal
+        circumstances. We recognised the importance of
+        creating opportunities for people to talk, learn,
+        share experiences and support one another.
+      </p>
+
+      <p>
+        Our early activities included awareness sessions,
+        stress management and discussions related to the
+        challenges people were experiencing.
+      </p>
+
+      <p>
+        We also received support from people and organisations
+        with relevant knowledge. One organisation that
+        supported us during this early period was Tutapona.
+        They worked with us around stress-management activities
+        and provided training related to stress and trauma
+        rehabilitation.
+      </p>
+
+      <p>
+        This support was valuable because we were still
+        learning. We needed knowledge, guidance and the
+        capacity to understand how to respond appropriately
+        to the challenges affecting our community.
+      </p>
+
+      <p>
+        Between 2019 and 2023, we did not receive grant
+        funding. However, we encountered opportunities
+        through organisations willing to train us, share
+        knowledge and strengthen our capacity.
+      </p>
+
+      <p>
+        Those experiences taught me that support does not
+        always begin with money. Sometimes the first support
+        an emerging organisation needs is knowledge,
+        mentorship, training and exposure.
+      </p>
+    </section>
+
+    <!-- SECTION 12 -->
+    <section class="story-section">
+      <h2>12. Growing Into Talent Development and Skills</h2>
+
+      <p>
+        As we continued engaging with young people, we began
+        exploring other ways of promoting their abilities
+        and creativity.
+      </p>
+
+      <p>
+        We realised that people needed more than awareness
+        sessions. They also needed opportunities to discover
+        and express their talents.
+      </p>
+
+      <p>
+        We therefore began promoting activities related to
+        filmmaking, music and other forms of creative
+        expression. We wanted young people to have
+        opportunities to share what they could do, learn
+        from one another and develop their abilities.
+      </p>
+
+      <p>
+        As our work developed, we formed youth groups and
+        created spaces for discussions around different
+        topics, including entrepreneurship and business
+        development.
+      </p>
+
+      <p>
+        We began introducing digital literacy because we
+        recognised that digital knowledge was becoming
+        increasingly important for education, communication,
+        access to information and employment.
+      </p>
+
+      <p>
+        We also started exploring vocational and practical
+        skills as another way of helping people build
+        livelihoods. Tailoring became one of the areas
+        we began developing.
+      </p>
+
+      <p>
+        Gradually, our approach expanded to include practical
+        skills, entrepreneurship, digital inclusion,
+        financial literacy and community development.
+      </p>
+    </section>
+
+    <!-- SECTION 13 -->
+    <section class="story-section">
+      <h2>13. The Challenges of Keeping the Team Together</h2>
+
+      <p>
+        Our journey as a team was not always easy. We started
+        with seven members, and as more people became
+        interested, the team expanded to approximately
+        fifteen members.
+      </p>
+
+      <p>
+        However, we were operating without funding and
+        without the resources needed to provide financial
+        support to the people contributing their time.
+      </p>
+
+      <p>
+        As months passed, some members became disappointed.
+        They expected to see more immediate progress or
+        financial opportunities, but the reality was that
+        we were still trying to establish ourselves.
+      </p>
+
+      <p>
+        Without funding, it was difficult to maintain
+        everyone's motivation and commitment. Some members
+        eventually left.
+      </p>
+
+      <p>
+        At one point, the team reduced to only two people
+        who continued pushing the initiative forward.
+        It was a difficult period because building an
+        organisation requires people, and keeping people
+        committed when there are no financial resources
+        is challenging.
+      </p>
+
+      <p>
+        I do not blame those who left. Everyone has their
+        own responsibilities and circumstances. I understand
+        that people also need to find ways to support
+        themselves and their families.
+      </p>
+
+      <p>
+        We continued working, learning, discussing ideas
+        and looking for ways to move forward. Gradually,
+        other people became interested and joined us again.
+      </p>
+
+      <p>
+        This experience taught me that building an organisation
+        is not only about bringing people together. It is
+        also about developing shared commitment, a common
+        vision, accountability and the ability to continue
+        even when results are not immediate.
+      </p>
+    </section>
+
+    <!-- SECTION 14 -->
+    <section class="story-section">
+      <h2>14. COVID-19 and the Effort to Rebuild</h2>
+
+      <p>
+        Just as we were trying to establish the initiative
+        and develop our activities, the COVID-19 pandemic
+        disrupted progress.
+      </p>
+
+      <p>
+        The pandemic affected communities, organisations
+        and development activities across the world.
+        For an initiative like Lamuka, which was still
+        operating with very limited resources, the
+        disruption created additional difficulties.
+      </p>
+
+      <p>
+        Our activities were affected, and the process of
+        building the organisation became even more
+        challenging.
+      </p>
+
+      <p>
+        However, the idea did not disappear. We continued
+        looking for ways to rebuild our activities and
+        re-establish our engagement with the community.
+      </p>
+
+      <p>
+        The period that followed was important in shaping
+        our determination and helping us understand what
+        it would take to move from an informal community
+        initiative towards a more structured organisation.
+      </p>
+    </section>
+
+    <!-- SECTION 15 -->
+    <section class="story-section">
+      <h2>15. January 2023: Formal Registration</h2>
+
+      <p>
+        Although Lamuka began in 2019, it was not formally
+        registered at that time. For several years, we
+        operated as an emerging community initiative,
+        learning, organising activities, developing
+        relationships and strengthening our capacity.
+      </p>
+
+      <p>
+        After years of effort, we reached an important
+        milestone in January 2023, when Lamuka Innovation
+        Center was formally registered.
+      </p>
+
+      <p>
+        This was a significant step in our journey.
+        Registration represented more than obtaining
+        official documentation. It was an important
+        transition from an informal initiative into a
+        legally recognised organisation with a clearer
+        institutional identity.
+      </p>
+
+      <p>
+        It gave us a stronger foundation to pursue
+        partnerships, engage with stakeholders, develop
+        programmes and build our governance and operational
+        structures.
+      </p>
+
+      <p>
+        Registration did not mean that all our challenges
+        were over. We still had limited resources, capacity
+        gaps and a long way to go. But we had reached
+        another stage of the journey.
+      </p>
+
+      <p>
+        The idea that had started with seven ordinary
+        people in 2019 had survived several difficult
+        years and was becoming a more structured
+        refugee-led organisation.
+      </p>
+    </section>
+
+    <!-- SECTION 16 -->
+    <section class="story-section">
+      <h2>16. The Organisation We Were Working Towards</h2>
+
+      <p>
+        As Lamuka developed, our understanding of the needs
+        of the community also became clearer. We recognised
+        that refugees and members of host communities
+        needed opportunities to acquire practical skills,
+        access information, develop businesses and
+        strengthen their livelihoods.
+      </p>
+
+      <p>
+        We also recognised the particular barriers faced
+        by young women, girls and persons with disabilities.
+      </p>
+
+      <p>
+        Our work gradually developed around several
+        connected areas:
+      </p>
+
+      <ul class="story-list">
+        <li>
+          <strong>Vocational and practical skills:</strong>
+          Supporting people to acquire practical skills
+          that can help them create livelihood opportunities.
+        </li>
+
+        <li>
+          <strong>Entrepreneurship and business development:</strong>
+          Helping aspiring and existing entrepreneurs
+          develop business ideas and strengthen their
+          business management skills.
+        </li>
+
+        <li>
+          <strong>Digital literacy and inclusion:</strong>
+          Promoting digital skills and the use of technology
+          for learning, communication and business.
+        </li>
+
+        <li>
+          <strong>Financial literacy:</strong>
+          Encouraging budgeting, saving, financial planning
+          and better management of resources.
+        </li>
+
+        <li>
+          <strong>Youth and women's empowerment:</strong>
+          Strengthening opportunities for young people,
+          women and girls to develop their abilities.
+        </li>
+
+        <li>
+          <strong>Disability inclusion:</strong>
+          Promoting meaningful access to training,
+          entrepreneurship, participation and leadership.
+        </li>
+
+        <li>
+          <strong>Community engagement and livelihoods:</strong>
+          Bringing refugees and host communities together
+          to promote collaboration and practical solutions.
+        </li>
+      </ul>
+
+      <p>
+        These areas reflect the evolution of our original
+        idea: creating an environment where people can
+        discover their potential and turn it into
+        meaningful opportunities.
+      </p>
+    </section>
+
+    <!-- SECTION 17 -->
+    <section class="story-section">
+      <h2>17. Learning Through Partnerships</h2>
+
+      <p>
+        As Lamuka became more structured, we continued
+        seeking opportunities to work with other
+        organisations and stakeholders.
+      </p>
+
+      <p>
+        Our early experiences had already taught us the
+        importance of learning from others and building
+        relationships. Over time, our work expanded to
+        include programme implementation, training,
+        community mobilisation and partnerships.
+      </p>
+
+      <p>
+        Among the organisations and partners connected
+        to our development and activities are Tutapona,
+        Amala Education, Team Spirit International,
+        Jangala, Save the Children, ELECU and other
+        stakeholders.
+      </p>
+
+      <p>
+        These relationships have contributed in different
+        ways to our organisational development and
+        programme activities.
+      </p>
+
+      <p>
+        Our work has included youth livelihood and
+        business development activities, vocational
+        training, digital skills development and
+        community-based empowerment initiatives.
+      </p>
+
+      <p>
+        One important development has been our involvement
+        in the Youth-Led Business Center initiative,
+        implemented with ELECU under the Mastercard
+        BRIDGE Project.
+      </p>
+
+      <p>
+        These experiences continue to strengthen our
+        understanding of programme implementation,
+        institutional development and partnership building.
+      </p>
+    </section>
+
+    <!-- SECTION 18 -->
+    <section class="story-section">
+      <h2>18. What Lamuka Represents to Me Today</h2>
+
+      <p>
+        When I look back at where we started, I see a very
+        different picture from what Lamuka is becoming today.
+      </p>
+
+      <p>
+        We began without an office, without funding,
+        without professional staff and without the
+        institutional experience that many established
+        organisations have.
+      </p>
+
+      <p>
+        We met under trees, in homes and in borrowed spaces.
+        We started with seven people who had similar
+        experiences and limited organisational knowledge.
+        We learned by doing. We faced disappointment,
+        lost team members, experienced disruptions and
+        had to rebuild more than once.
+      </p>
+
+      <p>
+        Yet we continued.
+      </p>
+
+      <p>
+        Today, Lamuka Innovation Center is a refugee-led
+        organisation based in Nakivale Refugee Settlement,
+        Isingiro District, Uganda.
+      </p>
+
+      <p>
+        Our work brings together refugees and members
+        of the host community, with particular attention
+        to young people, women and girls, and persons
+        with disabilities.
+      </p>
+
+      <p>
+        We are working to create opportunities through
+        skills development, entrepreneurship, digital
+        inclusion, financial literacy and livelihoods
+        support.
+      </p>
+
+      <p>
+        Our work has reached thousands of people through
+        training and community engagement activities.
+        But beyond the numbers, what matters most to me
+        is the opportunity to help people recognise their
+        abilities, develop confidence, acquire practical
+        knowledge and take steps towards improving
+        their lives.
+      </p>
+
+      <div class="story-highlight">
+        Lamuka represents the possibility of turning
+        difficult experiences into constructive action.
+        It reminds me that an initiative can begin with
+        a vision, a small group of people and the
+        determination to keep learning.
+      </div>
+    </section>
+
+    <!-- SECTION 19 -->
+    <section class="story-section">
+      <h2>19. My Personal Leadership Journey</h2>
+
+      <p>
+        Building Lamuka has also been a process of personal
+        development. When I started, I did not have all
+        the knowledge required to lead an organisation.
+        I was not an experienced executive director with
+        years of institutional management experience.
+      </p>
+
+      <p>
+        I was a young refugee who had experienced
+        displacement, interrupted education, uncertainty
+        and the challenges of rebuilding life.
+      </p>
+
+      <p>
+        I had some practical skills, ideas and a desire
+        to make a difference, but I also had many things
+        to learn.
+      </p>
+
+      <p>
+        Through the process of developing Lamuka, I have
+        continued learning about leadership, programme
+        development, organisational management,
+        partnership building, fundraising, business
+        development and community engagement.
+      </p>
+
+      <p>
+        I have had to learn how to communicate with
+        stakeholders, prepare proposals, develop
+        programmes, coordinate teams, manage limited
+        resources and represent an organisation.
+      </p>
+
+      <p>
+        I have also learned that leadership is not simply
+        about having a title. It is about responsibility,
+        consistency, learning, listening and being
+        willing to continue when circumstances are difficult.
+      </p>
+
+      <p>
+        I am still learning. I do not claim to know
+        everything, and I recognise that building a
+        strong organisation requires continuous growth,
+        teamwork and the contribution of many people.
+      </p>
+    </section>
+
+    <!-- SECTION 20 -->
+    <section class="story-section">
+      <h2>20. My Vision for the Future</h2>
+
+      <p>
+        My vision is to see Lamuka Innovation Center become
+        a strong, sustainable and recognised refugee-led
+        institution that creates meaningful opportunities
+        for displaced people and underserved communities.
+      </p>
+
+      <p>
+        I do not want Lamuka to remain limited to one
+        location or depend entirely on temporary projects.
+        I want us to build an institution with the capacity,
+        systems, partnerships, resources and people needed
+        to deliver sustainable programmes.
+      </p>
+
+      <p>
+        I want us to establish an environment where young
+        people can access practical training, develop
+        business ideas, use technology, discover their
+        talents and build sustainable livelihoods.
+      </p>
+
+      <p>
+        I want women and girls to have stronger economic
+        opportunities and greater confidence in their
+        abilities. I want persons with disabilities to
+        participate meaningfully, not simply be counted
+        as beneficiaries.
+      </p>
+
+      <p>
+        Most importantly, I want refugees to be recognised
+        not only as people who need assistance, but also
+        as innovators, entrepreneurs, trainers, leaders
+        and contributors to society.
+      </p>
+
+      <p>
+        I also want Lamuka to become an institution that
+        can continue creating opportunities beyond my
+        personal leadership. It should be built on systems,
+        values, capable people and a clear mission,
+        not on one individual alone.
+      </p>
+    </section>
+
+    <!-- SECTION 21 -->
+    <section class="story-section">
+      <h2>21. A Message to Young People Who Have Lost Direction</h2>
+
+      <p>
+        If there is one message I would share with young
+        people who have experienced displacement, hardship
+        or difficult circumstances, it is this: your
+        current situation does not have to determine
+        your entire future.
+      </p>
+
+      <p>
+        You may have lost opportunities. Your education
+        may have been interrupted. You may have experienced
+        things that made you question your abilities or
+        your purpose. But your story does not have to
+        end there.
+      </p>
+
+      <p>
+        Sometimes, the first step towards changing your
+        life is recognising that you still have something
+        to contribute.
+      </p>
+
+      <p>
+        You may not have money, professional qualifications,
+        the right connections or access to opportunities.
+        But you can start by learning, sharing knowledge,
+        developing your abilities and working with others.
+      </p>
+
+      <p>
+        Do not underestimate what can happen when people
+        come together around a shared vision.
+      </p>
+
+      <p>
+        Lamuka itself began with people who did not have
+        impressive CVs, an office, financial resources
+        or experience in running an organisation.
+        We started with what we had.
+      </p>
+
+      <p>
+        We made mistakes. We learned. Some people left.
+        We faced challenges. But we continued building.
+      </p>
+    </section>
+
+    <!-- SECTION 22 -->
+    <section class="story-section">
+      <h2>22. The Meaning of My Journey</h2>
+
+      <p>
+        When I look at my journey, from Bukavu to
+        displacement, from the streets and uncertainty
+        to Nakivale, and from a young person searching
+        for direction to founding Lamuka Innovation
+        Center, I see a story of transformation.
+      </p>
+
+      <p>
+        I do not tell this story because everything was
+        easy or because I had everything figured out.
+        I tell it because I know what it means to start
+        with very little.
+      </p>
+
+      <p>
+        I know what it means to lose opportunities,
+        to struggle, to learn without a formal classroom
+        and to build something without financial resources.
+      </p>
+
+      <p>
+        I also know what it means to discover that other
+        people are facing similar challenges and that
+        working together can create possibilities that
+        may not exist for individuals working alone.
+      </p>
+
+      <p>
+        Lamuka was born from that realisation. It started
+        as an idea in 2019, grew through community
+        engagement and learning, survived difficult
+        periods, and was formally registered in January
+        2023.
+      </p>
+
+      <p>
+        Its journey is still continuing, and so is mine.
+        There is still much to learn, much to build and
+        much more that we hope to achieve together.
+      </p>
+
+      <div class="story-quote">
+        “I believe that people can rebuild, learn, develop
+        their abilities and create opportunities for
+        themselves and others, regardless of where
+        their journey began.”
+
+        <span>IMANI BARHAME GEDEON</span>
+      </div>
+
+      <p>
+        For me, Lamuka is not simply an organisation.
+        It is the expression of a belief that people
+        can wake up to a new chapter, rediscover hope
+        and recognise their potential.
+      </p>
+
+      <p>
+        I remain grateful to everyone who has contributed
+        to this journey: the people who started with us,
+        those who supported us, the partners who shared
+        their knowledge, our team, and the communities
+        that continue to believe in what we are building.
+      </p>
+
+      <p>
+        I share this story with humility. I am still
+        learning, and I know that the work ahead requires
+        many hands and many hearts.
+      </p>
+    </section>
+
+    <!-- CLOSING -->
+    <section class="lamuka-ending">
+      <h2>LAMUKA — WAKE UP</h2>
+
+      <p>
+        A new day. A new chapter. A renewed sense of
+        possibility.
+
+        This is not only the story of how Lamuka began.
+        It is a reminder that even after difficult
+        experiences, we can continue learning, rebuilding
+        and creating opportunities together.
+      </p>
+
+      <a href="about.html" class="story-button">
+        Back to About Us
+      </a>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>
+      &copy; <span id="current-year"></span>
+      Lamuka Innovation Center. All Rights Reserved.
+    </p>
+    <p>From Displacement to Opportunity.</p>
+  </footer>
+
+  <script>
+    document.getElementById("current-year").textContent =
+      new Date().getFullYear();
+  </script>
+
+  <script src="../script.js"></script>
 
 </body>
 </html>
