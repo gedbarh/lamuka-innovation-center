@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,21 +5,323 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>Our Team | Lamuka Innovation Center</title>
+  <meta name="description" content="Meet the refugee-led leadership, dedicated team and strategic advisors behind Lamuka Innovation Center.">
+
   <link rel="icon" type="image/jpeg" href="../Images/lamukalogo.jpg">
-
-  <meta name="description" content="Meet the people behind Lamuka Innovation Center, including our leadership, staff, interns, strategic advisors and former team members.">
-
   <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
-  <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <style>
+    .team-page {
+      --navy: #123B58;
+      --deep-navy: #0B293E;
+      --blue: #168AC5;
+      --orange: #FFB36B;
+      --light: #F4F8FB;
+      --text: #526575;
+    }
+
+    .team-page .team-hero {
+      background: linear-gradient(135deg, #0B293E, #123B58);
+      color: white;
+      text-align: center;
+      padding: 95px 20px 85px;
+    }
+
+    .team-page .eyebrow {
+      display: inline-block;
+      color: var(--orange);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      margin-bottom: 15px;
+    }
+
+    .team-page .team-hero h1 {
+      color: white;
+      font-size: clamp(36px, 5vw, 58px);
+      margin: 0 0 18px;
+    }
+
+    .team-page .team-hero h1 span,
+    .team-page .section-heading h2 span {
+      color: var(--orange);
+    }
+
+    .team-page .team-hero p {
+      max-width: 760px;
+      margin: auto;
+      color: #E3EDF4;
+      font-size: 17px;
+      line-height: 1.8;
+    }
+
+    .team-page .team-intro {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 55px 25px 20px;
+      text-align: center;
+    }
+
+    .team-page .team-intro h2 {
+      color: var(--navy);
+      font-size: 27px;
+      margin-bottom: 14px;
+    }
+
+    .team-page .team-intro p {
+      color: var(--text);
+      line-height: 1.8;
+      font-size: 16px;
+    }
+
+    .team-page .team-section {
+      padding: 65px 6%;
+    }
+
+    .team-page .section-soft {
+      background: var(--light);
+    }
+
+    .team-page .section-heading {
+      max-width: 780px;
+      margin: 0 auto 45px;
+      text-align: center;
+    }
+
+    .team-page .section-heading h2 {
+      color: var(--navy);
+      font-size: clamp(28px, 4vw, 39px);
+      margin: 0 0 14px;
+    }
+
+    .team-page .section-heading h2 span {
+      color: var(--blue);
+    }
+
+    .team-page .section-heading p {
+      color: var(--text);
+      line-height: 1.8;
+      margin: 0;
+    }
+
+    .team-page .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+      gap: 28px;
+      max-width: 1200px;
+      margin: auto;
+      align-items: stretch;
+    }
+
+    .team-page .team-card {
+      background: white;
+      border-radius: 13px;
+      overflow: hidden;
+      box-shadow: 0 5px 24px rgba(18, 59, 88, 0.09);
+      border: 1px solid #E9EFF3;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .team-page .team-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 30px rgba(18, 59, 88, 0.14);
+    }
+
+    .team-page .team-photo {
+      height: 285px;
+      background: #E8F0F5;
+      overflow: hidden;
+    }
+
+    .team-page .team-photo img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      object-position: center 25%;
+      transition: transform 0.35s ease;
+    }
+
+    .team-page .team-card:hover .team-photo img {
+      transform: scale(1.035);
+    }
+
+    .team-page .team-info {
+      padding: 23px 22px 25px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .team-page .team-info h3 {
+      color: var(--navy);
+      font-size: 20px;
+      margin: 0 0 8px;
+    }
+
+    .team-page .team-role {
+      display: block;
+      color: var(--blue);
+      font-weight: 700;
+      font-size: 13px;
+      line-height: 1.6;
+      margin-bottom: 15px;
+    }
+
+    .team-page .team-info p {
+      color: var(--text);
+      font-size: 14px;
+      line-height: 1.8;
+      margin: 0 0 12px;
+    }
+
+    .team-page .founder-section {
+      max-width: 1050px;
+      margin: 0 auto 50px;
+      padding: 0 20px;
+    }
+
+    .team-page .founder-card {
+      display: grid;
+      grid-template-columns: 340px 1fr;
+      background: white;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 8px 28px rgba(18, 59, 88, 0.10);
+      border: 1px solid #E9EFF3;
+    }
+
+    .team-page .founder-photo {
+      min-height: 360px;
+      background: #E8F0F5;
+    }
+
+    .team-page .founder-photo img {
+      width: 100%;
+      height: 100%;
+      min-height: 360px;
+      object-fit: cover;
+      object-position: center 25%;
+      display: block;
+    }
+
+    .team-page .founder-info {
+      padding: 38px;
+      align-self: center;
+    }
+
+    .team-page .founder-info h3 {
+      font-size: 29px;
+      color: var(--navy);
+      margin: 0 0 8px;
+    }
+
+    .team-page .founder-info .team-role {
+      font-size: 15px;
+    }
+
+    .team-page .founder-info p {
+      color: var(--text);
+      line-height: 1.9;
+      font-size: 15px;
+    }
+
+    .team-page .team-message {
+      max-width: 1000px;
+      margin: 55px auto 0;
+      padding: 28px 25px;
+      border-left: 5px solid var(--orange);
+      background: white;
+      border-radius: 8px;
+      text-align: center;
+    }
+
+    .team-page .team-message h3 {
+      color: var(--navy);
+      font-size: 20px;
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    .team-page .team-values {
+      padding: 65px 6%;
+      background: var(--deep-navy);
+      color: white;
+      text-align: center;
+    }
+
+    .team-page .team-values h2 {
+      color: white;
+      font-size: 30px;
+      margin: 0 0 15px;
+    }
+
+    .team-page .team-values p {
+      max-width: 800px;
+      margin: auto;
+      color: #DCE8EF;
+      line-height: 1.9;
+    }
+
+    .team-page .team-values strong {
+      color: var(--orange);
+    }
+
+    @media (max-width: 760px) {
+      .team-page .team-hero {
+        padding: 70px 20px;
+      }
+
+      .team-page .team-section {
+        padding: 48px 5%;
+      }
+
+      .team-page .team-grid {
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 18px;
+      }
+
+      .team-page .team-photo {
+        height: 260px;
+      }
+
+      .team-page .founder-card {
+        grid-template-columns: 1fr;
+      }
+
+      .team-page .founder-photo,
+      .team-page .founder-photo img {
+        min-height: 300px;
+        height: 300px;
+      }
+
+      .team-page .founder-info {
+        padding: 25px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .team-page .team-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .team-page .team-photo {
+        height: 320px;
+      }
+
+      .team-page .founder-info h3 {
+        font-size: 25px;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-<!-- HEADER -->
 <header class="site-header">
-
   <a href="../index.html" class="brand">
     <img src="../Images/lamuka-logo.png"
          alt="Lamuka Innovation Center Logo"
@@ -41,241 +342,268 @@
     <a href="contact.html">Contact Us</a>
     <a href="donate.html" class="nav-button">Donate Now</a>
   </nav>
-
 </header>
 
-<main>
+<main class="team-page">
 
-<!-- TEAM HERO -->
-<section class="about-page-hero">
-  <span class="eyebrow">THE PEOPLE BEHIND OUR WORK</span>
-
-  <h1>Meet Our <span>Team.</span></h1>
-
-  <p>
-    Meet the dedicated people whose leadership, skills,
-    commitment and passion drive Lamuka Innovation Center's work.
-  </p>
-</section>
-
-
-<!-- CURRENT TEAM -->
-<section class="team-section section">
-
-  <div class="section-heading centered">
-    <span class="eyebrow">OUR PEOPLE</span>
-    <h2>The Lamuka <span>Team.</span></h2>
+  <!-- HERO -->
+  <section class="team-hero">
+    <span class="eyebrow">REFUGEE-LED • COMMUNITY-DRIVEN</span>
+    <h1>Meet Our <span>Team.</span></h1>
     <p>
-      A committed team working together to promote innovation,
-      empowerment and community transformation.
+      Behind Lamuka Innovation Center is a team of people who believe
+      in the potential of communities, the power of local leadership
+      and the possibility of building dignified futures together.
     </p>
-  </div>
+  </section>
 
-  <div class="team-grid">
+  <!-- INTRODUCTION -->
+  <section class="team-intro">
+    <h2>People working together for change.</h2>
+    <p>
+      Lamuka is built on the belief that refugees and members of host
+      communities are not simply recipients of support. They are
+      innovators, professionals, entrepreneurs and leaders who can
+      shape solutions to the challenges affecting their communities.
+      Our team brings together different skills and experiences to
+      turn this belief into practical action.
+    </p>
+  </section>
 
-    <!-- IMANI BARHAME -->
-    <div class="team-card">
-      <div class="team-photo">
-        <img src="../Images/T ged.jpg" alt="Imani Barhame">
+  <!-- FOUNDER -->
+  <section class="founder-section">
+    <div class="founder-card">
+      <div class="founder-photo">
+        <img src="../Images/T ged.jpg" alt="Imani Barhame, Founder and Executive Director">
       </div>
-      <div class="team-info">
+
+      <div class="founder-info">
+        <span class="eyebrow">FOUNDER & ORGANIZATIONAL LEADERSHIP</span>
         <h3>Imani Barhame</h3>
         <span class="team-role">Founder & Executive Director</span>
-        <p>Leads the organization's strategic direction, program development, partnerships, and overall operations.</p>
+        <p>
+          Leads Lamuka Innovation Center's strategic direction,
+          programme development, partnerships and overall operations.
+        </p>
+        <p>
+          Through Lamuka, the vision is to strengthen the capacity of
+          refugees and young people to create opportunities, develop
+          enterprises and contribute to the transformation of their
+          communities.
+        </p>
       </div>
     </div>
+  </section>
 
-    <!-- ISHARA THEOPHILE -->
-    <div class="team-card">
-      <div class="team-photo">
-        <img src="../Images/Theo.jpg" alt="Ishara Theophile">
-      </div>
-      <div class="team-info">
-        <h3>Ishara Theophile</h3>
-        <span class="team-role">Co-Founder & Program Director</span>
-        <p>Supports program planning, implementation, coordination, and monitoring of activities.</p>
-      </div>
+  <!-- CURRENT TEAM -->
+  <section class="team-section">
+
+    <div class="section-heading">
+      <span class="eyebrow">OUR PEOPLE</span>
+      <h2>The Lamuka <span>Team.</span></h2>
+      <p>
+        Meet the dedicated colleagues contributing their skills,
+        commitment and experience to the work of Lamuka Innovation Center.
+      </p>
     </div>
 
-    <!-- FAUSTINE NYAMUTEMA -->
-    <div class="team-card">
-      <div class="team-photo">
-        <img src="../Images/Tfofo.jpg" alt="Faustine Nyamutema">
+    <div class="team-grid">
+
+      <div class="team-card">
+        <div class="team-photo">
+          <img src="../Images/Theo.jpg" alt="Ishara Theophile">
+        </div>
+        <div class="team-info">
+          <h3>Ishara Theophile</h3>
+          <span class="team-role">Co-Founder & Program Director</span>
+          <p>
+            Supports programme planning, implementation, coordination
+            and monitoring of activities.
+          </p>
+        </div>
       </div>
-      <div class="team-info">
-        <h3>Faustine Nyamutema</h3>
-        <span class="team-role">Human Resources</span>
-        <p>Supports program coordination and the implementation of organizational activities.</p>
+
+      <div class="team-card">
+        <div class="team-photo">
+          <img src="../Images/Tfofo.jpg" alt="Faustine Nyamutema">
+        </div>
+        <div class="team-info">
+          <h3>Faustine Nyamutema</h3>
+          <span class="team-role">Human Resources</span>
+          <p>
+            Supports programme coordination and the implementation
+            of organizational activities.
+          </p>
+        </div>
       </div>
+
+      <div class="team-card">
+        <div class="team-photo">
+          <img src="../Images/IMG-20261025-WA8125.jpg" alt="Isaya Barh">
+        </div>
+        <div class="team-info">
+          <h3>Isaya Barh</h3>
+          <span class="team-role">MEAL Officer</span>
+          <p>
+            Supports monitoring and evaluation, tracks project progress
+            and results, promotes accountability and documents lessons learned.
+          </p>
+        </div>
+      </div>
+
+      <div class="team-card">
+        <div class="team-photo">
+          <img src="../Images/Tneema.jpg" alt="Neema Chiribuka">
+        </div>
+        <div class="team-info">
+          <h3>Neema Chiribuka</h3>
+          <span class="team-role">Accountant & Procurement Officer</span>
+          <p>
+            Supports financial record-keeping, budgeting and
+            accountability for organizational resources.
+          </p>
+        </div>
+      </div>
+
+      <div class="team-card">
+        <div class="team-photo">
+          <img src="../Images/testa.jpg" alt="Iragi Birugu Esther">
+        </div>
+        <div class="team-info">
+          <h3>Iragi Birugu Esther</h3>
+          <span class="team-role">Field Supervisor</span>
+          <p>
+            Supports field activities, supervises implementation
+            and helps ensure activities are delivered as planned.
+          </p>
+        </div>
+      </div>
+
+      <div class="team-card">
+        <div class="team-photo">
+          <img src="../Images/1000940457.jpg" alt="Espoir Alangwa">
+        </div>
+        <div class="team-info">
+          <h3>Espoir Alangwa</h3>
+          <span class="team-role">Logistics & Store Manager</span>
+          <p>
+            Supports logistics coordination, inventory management
+            and the organization and tracking of supplies.
+          </p>
+        </div>
+      </div>
+
+      <div class="team-card">
+        <div class="team-photo">
+          <img src="../Images/1787917499486.jpeg" alt="Bertrand Bandyangenda">
+        </div>
+        <div class="team-info">
+          <h3>Bertrand Bandyangenda</h3>
+          <span class="team-role">Media and Communications</span>
+          <p>
+            Supports media production, content creation, photography,
+            storytelling and communication activities to document
+            and promote Lamuka Innovation Center's work and impact.
+          </p>
+        </div>
+      </div>
+
     </div>
 
-    <!-- ISAYA BARH -->
-    <div class="team-card">
-      <div class="team-photo">
-        <img src="../Images/IMG-20261025-WA8125.jpg" alt="Isaya Barh">
-      </div>
-      <div class="team-info">
-        <h3>Isaya Barh</h3>
-        <span class="team-role">MEAL Officer</span>
-        <p>Supports monitoring and evaluation, tracks project progress and results, promotes accountability, and documents lessons learned.</p>
-      </div>
+    <div class="team-message">
+      <h3>Together, we build a more innovative, inclusive and self-reliant community.</h3>
     </div>
 
-    <!-- NEEMA CHIRIBUKA -->
-    <div class="team-card">
-      <div class="team-photo">
-        <img src="../Images/Tneema.jpg" alt="Neema Chiribuka">
-      </div>
-      <div class="team-info">
-        <h3>Neema Chiribuka</h3>
-        <span class="team-role">Accountant & Procurement Officer</span>
-        <p>Supports financial record-keeping, budgeting, and accountability for organizational resources.</p>
-      </div>
+  </section>
+
+  <!-- STRATEGIC ADVISORS -->
+  <section class="team-section section-soft">
+
+    <div class="section-heading">
+      <span class="eyebrow">STRATEGIC GUIDANCE & LEADERSHIP</span>
+      <h2>Our Strategic <span>Advisors.</span></h2>
+      <p>
+        We value the guidance and experience of professionals who
+        support our institutional development, strengthen our work
+        and contribute to our long-term direction.
+      </p>
     </div>
 
-    <!-- IRAGI BIRUGU ESTHER -->
-    <div class="team-card">
-      <div class="team-photo">
-        <img src="../Images/testa.jpg" alt="Iragi Birugu Esther">
+    <div class="team-grid">
+
+      <div class="team-card">
+        <div class="team-photo">
+          <img src="../Images/1000939981.jpg" alt="Ema Rizo Patron">
+        </div>
+        <div class="team-info">
+          <h3>Ema Rizo Patron</h3>
+          <span class="team-role">
+            Strategic Advisor – Organizational Development & Institutional Partnerships
+          </span>
+          <p>
+            Ema Rizo Patron is a Business Administration professional
+            with a Master's degree in Gender Studies, Social Justice
+            and Citizenship. She brings international experience in
+            project coordination, stakeholder engagement and
+            international cooperation across Latin America and Europe.
+          </p>
+          <p>
+            Her professional expertise spans project and programme
+            coordination, capacity building, knowledge management
+            and institutional partnerships. She has contributed to
+            initiatives in financial inclusion, education, migration
+            and inclusive economic development.
+          </p>
+        </div>
       </div>
-      <div class="team-info">
-        <h3>Iragi Birugu Esther</h3>
-        <span class="team-role">Field Supervisor</span>
-        <p>Supports field activities, supervises implementation, and helps ensure activities are delivered as planned.</p>
+
+      <div class="team-card">
+        <div class="team-photo">
+          <img src="../Images/Teze.jpg" alt="Maombi B. Ezechias">
+        </div>
+        <div class="team-info">
+          <h3>Maombi Ezechias</h3>
+          <span class="team-role">
+            Strategic Advisor – Education, Humanitarian Development & Community Empowerment
+          </span>
+          <p>
+            Maombi B. Ezechias is a Congolese education and development
+            professional with a Master's degree in Education and extensive
+            experience in education, humanitarian response, community
+            empowerment and social development.
+          </p>
+          <p>
+            His professional background includes university lecturing,
+            adult education facilitation, academic instruction,
+            counselling and the implementation of community-based
+            development programmes. He has worked with educational
+            institutions and humanitarian organizations across
+            education, empowerment, human rights and health sectors.
+          </p>
+        </div>
       </div>
+
     </div>
 
-    <!-- ESPOIR ALANGWA -->
-    <div class="team-card">
-      <div class="team-photo">
-        <img src="../Images/1000940457.jpg" alt="Espoir Alangwa">
-      </div>
-      <div class="team-info">
-        <h3>Espoir Alangwa</h3>
-        <span class="team-role">Logistics & Store Manager</span>
-        <p>Supports logistics coordination, inventory management, and the organization and tracking of supplies.</p>
-      </div>
+    <div class="team-message">
+      <h3>Guided by experience. Driven by purpose.</h3>
     </div>
 
-    <!-- BERTRAND BANDYANGENDA -->
-    <div class="team-card">
-      <div class="team-photo">
-        <img src="../Images/1787917499486.jpeg" alt="Bertrand Bandyangenda">
-      </div>
-      <div class="team-info">
-        <h3>Bertrand Bandyangenda</h3>
-        <span class="team-role">Media and Communications</span>
-        <p>Supports media production, content creation, photography, storytelling, and communication activities to document and promote Lamuka Innovation Center's work and impact.</p>
-      </div>
-    </div>
+  </section>
 
-  </div>
-
-  <div class="team-message">
-    <h3>Together, we build a more innovative, inclusive and self-reliant community.</h3>
-  </div>
-
-</section>
-
-
-
-
-<!-- STRATEGIC ADVISORS -->
-<section class="team-section section section-soft">
-
-  <div class="section-heading centered">
-    <span class="eyebrow">STRATEGIC GUIDANCE & LEADERSHIP</span>
-    <h2>Our Strategic <span>Advisors.</span></h2>
+  <!-- VALUES -->
+  <section class="team-values">
+    <span class="eyebrow">OUR SHARED COMMITMENT</span>
+    <h2>Leadership rooted in community.</h2>
     <p>
-      Experienced professionals providing strategic guidance,
-      strengthening institutional capacity and supporting
-      Lamuka Innovation Center's long-term development.
+      We believe meaningful change happens when people are given
+      opportunities to lead, contribute and shape their own futures.
+      Our work is guided by <strong>inclusion, dignity, accountability,
+      innovation and community ownership.</strong>
     </p>
-  </div>
-
-  <div class="team-grid">
-
-    <!-- EMA RIZO PATRON -->
-    <div class="team-card">
-
-      <div class="team-photo">
-        <img src="../Images/1000939981.jpg"
-             alt="Ema Rizo Patron">
-      </div>
-
-      <div class="team-info">
-
-        <h3>Ema Rizo Patron</h3>
-
-        <span class="team-role">
-          Strategic Advisor – Organizational Development & Institutional Partnerships
-        </span>
-
-        <p>
-          Ema Rizo Patron is a Business Administration professional
-          with a Master's degree in Gender Studies, Social Justice
-          and Citizenship. She brings international experience in
-          project coordination, stakeholder engagement and
-          international cooperation across Latin America and Europe.
-        </p>
-
-        <p>
-          Her professional expertise spans project and programme
-          coordination, capacity building, knowledge management
-          and institutional partnerships. She has contributed to
-          initiatives in financial inclusion, education, migration
-          and inclusive economic development.
-        </p>
-
-      </div>
-    </div>
-
-
-    <!-- MAOMBI  EZECHIAS -->
-    <div class="team-card">
-
-      <div class="team-photo">
-        <img src="../Images/Teze.jpg"
-             alt="Maombi B. Ezechias">
-      </div>
-
-      <div class="team-info">
-
-        <h3>Maombi Ezechias</h3>
-
-        <span class="team-role">
-          Strategic Advisor – Education, Humanitarian Development & Community Empowerment
-        </span>
-
-        <p>
-          Maombi B. Ezechias is a Congolese education and development
-          professional with a Master's degree in Education and extensive
-          experience in education, humanitarian response, community
-          empowerment and social development.
-        </p>
-
-        <p>
-          His professional background includes university lecturing,
-          adult education facilitation, academic instruction,
-          counselling and the implementation of community-based
-          development programmes. He has worked with educational
-          institutions and humanitarian organizations across
-          education, empowerment, human rights and health sectors.
-        </p>
-
-      </div>
-    </div>
-
-  </div>
-
-  <div class="team-message">
-    <h3>Guided by experience. Driven by purpose.</h3>
-  </div>
-
-</section>
+  </section>
 
 </main>
-
 
 <!-- FOOTER -->
 <footer class="site-footer">
@@ -284,10 +612,8 @@
 
     <div class="footer-brand">
       <a href="../index.html">
-        <img src="../Images/lamuka-logo.png"
-             alt="Lamuka Innovation Center Logo">
+        <img src="../Images/lamuka-logo.png" alt="Lamuka Innovation Center Logo">
       </a>
-
       <p>
         Empowering refugees and young people through skills,
         entrepreneurship and innovation to build dignified futures.
@@ -317,11 +643,11 @@
     <div class="footer-social">
       <h3>Follow Us</h3>
       <div class="social-icons">
-        <a href="https://www.facebook.com/share/p/cNmQuWBYxkGPMrBD/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-        <a href="https://www.instagram.com/lamuka_innovation_center/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-        <a href="https://www.linkedin.com/company/lamuka-ug/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-        <a href="https://x.com/lamuka_uganda" target="_blank" aria-label="X"><i class="fab fa-x-twitter"></i></a>
-        <a href="https://www.tiktok.com/@lamukainnovationcenter" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        <a href="https://www.facebook.com/share/p/cNmQuWBYxkGPMrBD/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/lamuka_innovation_center/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/company/lamuka-ug/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://x.com/lamuka_uganda" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+        <a href="https://www.tiktok.com/@lamukainnovationcenter" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
         <a href="https://wa.me/256788322433" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
       </div>
     </div>
