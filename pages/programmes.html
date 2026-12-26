@@ -6,519 +6,1289 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>Our Programmes | Lamuka Innovation Center</title>
+  <meta name="description" content="Discover Lamuka Innovation Center's programmes in vocational skills, entrepreneurship, digital innovation and community development.">
   <link rel="icon" type="image/jpeg" href="../Images/lamukalogo.jpg">
 
   <link rel="stylesheet" href="../style.css">
-
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <style>
+    /* =========================================
+       PROGRAMMES PAGE
+    ========================================= */
+
+    .programmes-page {
+      color: #263746;
+      overflow: hidden;
+    }
+
+    .programmes-page h1,
+    .programmes-page h2,
+    .programmes-page h3 {
+      color: #123B58;
+      line-height: 1.3;
+    }
+
+    .programmes-page p {
+      line-height: 1.8;
+    }
+
+    .programmes-page .highlight {
+      color: #168AC5;
+    }
+
+    .programmes-page .eyebrow {
+      display: inline-block;
+      color: #168AC5;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .programmes-page .section-heading {
+      max-width: 760px;
+      margin: 0 auto 45px;
+      text-align: center;
+    }
+
+    .programmes-page .section-heading h2 {
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      margin: 8px 0 15px;
+    }
+
+    .programmes-page .section-heading p {
+      color: #657583;
+      margin: 0;
+    }
+
+    .programmes-page .programme-section {
+      padding: 80px 7%;
+    }
+
+    /* HERO */
+
+    .programmes-hero-new {
+      min-height: 440px;
+      padding: 90px 7%;
+      display: flex;
+      align-items: center;
+      background:
+        linear-gradient(90deg, rgba(7, 34, 53, .94), rgba(7, 34, 53, .65)),
+        url("../Images/program group photo.jpg") center/cover no-repeat,
+        #123B58;
+      color: #fff;
+    }
+
+    .programmes-hero-content {
+      max-width: 780px;
+    }
+
+    .programmes-hero-new .eyebrow {
+      color: #FFB36B;
+    }
+
+    .programmes-hero-new h1 {
+      color: #fff;
+      font-size: clamp(2.3rem, 5vw, 4rem);
+      margin: 10px 0 20px;
+    }
+
+    .programmes-hero-new h1 span {
+      color: #FFB36B;
+    }
+
+    .programmes-hero-new p {
+      max-width: 680px;
+      font-size: 1.08rem;
+      color: #edf4f8;
+      margin-bottom: 30px;
+    }
+
+    .programme-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 24px;
+      background: #FFB36B;
+      color: #123B58;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: 800;
+      transition: .25s ease;
+    }
+
+    .programme-button:hover {
+      background: #fff;
+      transform: translateY(-2px);
+    }
+
+    /* INTRODUCTION */
+
+    .programme-introduction {
+      background: #f5f8fa;
+      padding: 70px 7%;
+    }
+
+    .programme-introduction-inner {
+      max-width: 1050px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .programme-introduction h2 {
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      margin: 10px 0 20px;
+    }
+
+    .programme-introduction p {
+      color: #596b79;
+      max-width: 900px;
+      margin: 12px auto;
+    }
+
+    .refugee-led-message {
+      margin: 30px auto 0;
+      padding: 24px;
+      max-width: 900px;
+      border-left: 4px solid #FFB36B;
+      background: #fff;
+      border-radius: 5px;
+      text-align: left;
+      box-shadow: 0 5px 20px rgba(18, 59, 88, .06);
+    }
+
+    .refugee-led-message strong {
+      color: #123B58;
+    }
+
+    /* FOUR CORE PROGRAMMES */
+
+    .core-programmes-new {
+      background: #fff;
+    }
+
+    .core-programme-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 28px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .core-programme-card {
+      background: #fff;
+      border: 1px solid #e6edf1;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 7px 24px rgba(18, 59, 88, .07);
+      transition: .25s ease;
+    }
+
+    .core-programme-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 30px rgba(18, 59, 88, .12);
+    }
+
+    .core-programme-image {
+      height: 235px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .core-programme-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform .4s ease;
+    }
+
+    .core-programme-card:hover .core-programme-image img {
+      transform: scale(1.04);
+    }
+
+    .core-programme-number {
+      position: absolute;
+      left: 18px;
+      bottom: 15px;
+      background: #FFB36B;
+      color: #123B58;
+      padding: 7px 13px;
+      font-weight: 800;
+      border-radius: 4px;
+    }
+
+    .core-programme-content {
+      padding: 25px;
+    }
+
+    .core-programme-content h3 {
+      font-size: 1.35rem;
+      margin: 0 0 12px;
+    }
+
+    .core-programme-content > p {
+      color: #637381;
+      margin: 0 0 20px;
+    }
+
+    .programme-detail {
+      border-top: 1px solid #edf0f2;
+      padding: 15px 0 0;
+      margin-top: 14px;
+    }
+
+    .programme-detail h4 {
+      color: #123B58;
+      font-size: .94rem;
+      margin: 0 0 8px;
+    }
+
+    .programme-detail ul {
+      padding-left: 20px;
+      margin: 0;
+    }
+
+    .programme-detail li {
+      color: #657583;
+      margin: 6px 0;
+      line-height: 1.6;
+    }
+
+    /* TRAINING CATALOGUE */
+
+    .training-catalogue-new {
+      background: #f5f8fa;
+    }
+
+    .training-categories-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 25px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .training-category-new {
+      background: #fff;
+      border-radius: 9px;
+      overflow: hidden;
+      border: 1px solid #e5ebef;
+      box-shadow: 0 5px 18px rgba(18, 59, 88, .05);
+    }
+
+    .training-category-image {
+      height: 190px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .training-category-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .training-image-label {
+      position: absolute;
+      bottom: 14px;
+      left: 15px;
+      background: #123B58;
+      color: #fff;
+      font-size: .72rem;
+      font-weight: 800;
+      letter-spacing: 1px;
+      padding: 8px 12px;
+      border-radius: 3px;
+    }
+
+    .training-category-body {
+      padding: 23px;
+    }
+
+    .training-category-header {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      margin-bottom: 16px;
+    }
+
+    .training-number {
+      flex-shrink: 0;
+      display: flex;
+      width: 38px;
+      height: 38px;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background: #eaf5fb;
+      color: #168AC5;
+      font-weight: 800;
+    }
+
+    .training-category-header h3 {
+      font-size: 1.12rem;
+      margin: 0 0 6px;
+    }
+
+    .training-category-header p {
+      color: #71808b;
+      font-size: .9rem;
+      margin: 0;
+    }
+
+    .training-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px 15px;
+    }
+
+    .training-list li {
+      position: relative;
+      padding-left: 20px;
+      color: #586b79;
+      font-size: .91rem;
+      line-height: 1.55;
+    }
+
+    .training-list li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: #168AC5;
+      font-weight: 900;
+    }
+
+    .training-note {
+      max-width: 1000px;
+      margin: 35px auto 0;
+      display: flex;
+      gap: 15px;
+      align-items: flex-start;
+      padding: 20px;
+      background: #eaf5fb;
+      border-radius: 6px;
+      color: #36566b;
+    }
+
+    .training-note i {
+      color: #168AC5;
+      font-size: 1.3rem;
+      margin-top: 4px;
+    }
+
+    .training-note p {
+      margin: 0;
+    }
+
+    /* PARTICIPANTS */
+
+    .programme-beneficiaries {
+      background: #fff;
+    }
+
+    .beneficiary-grid {
+      max-width: 1100px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .beneficiary-item {
+      text-align: center;
+      padding: 25px 18px;
+      background: #f5f8fa;
+      border-radius: 8px;
+    }
+
+    .beneficiary-item i {
+      color: #168AC5;
+      font-size: 1.8rem;
+      margin-bottom: 14px;
+    }
+
+    .beneficiary-item h3 {
+      font-size: 1.05rem;
+      margin: 0 0 8px;
+    }
+
+    .beneficiary-item p {
+      color: #71808b;
+      font-size: .9rem;
+      margin: 0;
+    }
+
+    /* DELIVERY APPROACH */
+
+    .programme-approach-new {
+      background: #123B58;
+      color: #fff;
+    }
+
+    .programme-approach-new .section-heading h2 {
+      color: #fff;
+    }
+
+    .programme-approach-new .section-heading p {
+      color: #d6e4ed;
+    }
+
+    .programme-approach-new .eyebrow {
+      color: #FFB36B;
+    }
+
+    .approach-grid-new {
+      max-width: 1150px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .approach-card-new {
+      padding: 25px 20px;
+      text-align: center;
+      background: rgba(255,255,255,.08);
+      border: 1px solid rgba(255,255,255,.13);
+      border-radius: 8px;
+    }
+
+    .approach-card-new i {
+      color: #FFB36B;
+      font-size: 2rem;
+      margin-bottom: 15px;
+    }
+
+    .approach-card-new h3 {
+      color: #fff;
+      margin: 0 0 10px;
+    }
+
+    .approach-card-new p {
+      color: #d6e4ed;
+      font-size: .9rem;
+      margin: 0;
+    }
+
+    /* CTA */
+
+    .programmes-cta-new {
+      padding: 75px 7%;
+      text-align: center;
+      background: #f5f8fa;
+    }
+
+    .programmes-cta-new .cta-inner {
+      max-width: 760px;
+      margin: auto;
+    }
+
+    .programmes-cta-new h2 {
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      margin: 10px 0 15px;
+    }
+
+    .programmes-cta-new p {
+      color: #637381;
+      margin-bottom: 25px;
+    }
+
+    .programmes-cta-new .programme-button {
+      margin: 6px;
+    }
+
+    .programme-button-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 13px 23px;
+      border: 2px solid #123B58;
+      color: #123B58;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: 800;
+      transition: .25s ease;
+    }
+
+    .programme-button-secondary:hover {
+      background: #123B58;
+      color: #fff;
+    }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 900px) {
+      .core-programme-grid,
+      .training-categories-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .approach-grid-new {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .programmes-hero-new {
+        min-height: 390px;
+        padding: 65px 6%;
+      }
+
+      .programme-section,
+      .programme-introduction,
+      .programmes-cta-new {
+        padding: 55px 6%;
+      }
+
+      .core-programme-grid,
+      .training-categories-grid,
+      .beneficiary-grid,
+      .approach-grid-new {
+        grid-template-columns: 1fr;
+      }
+
+      .training-list {
+        grid-template-columns: 1fr;
+      }
+
+      .core-programme-image {
+        height: 210px;
+      }
+
+      .training-category-image {
+        height: 180px;
+      }
+
+      .programmes-cta-new .programme-button,
+      .programmes-cta-new .programme-button-secondary {
+        width: 100%;
+        margin: 6px 0;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-  
 <header class="site-header">
-
-    <a href="../index.html" class="brand">
-      <img src="../Images/lamuka-logo.png"
-           alt="Lamuka Innovation Center Logo"
-           class="brand-logo">
-    </a>
-  
-    <button class="menu-toggle" id="menuToggle"
-            aria-label="Open navigation" aria-expanded="false">☰</button>
-  
-    <nav class="navigation" id="navigation">
-      <a href="../index.html">Home</a>
-      <a href="about.html">About Us</a>
-      <a href="programmes.html" class="active">Programmes</a>
-      <a href="impact-stories.html">Our Impact & Stories</a>
-      <a href="team.html">Our Team</a>
-      <a href="contact.html">Contact Us</a>
-      <a href="donate.html" class="nav-button">Donate Now</a>
-    </nav>
-  
-  </header>
-  
-
-  <main>
-
-    
-<!-- PROGRAMMES HERO -->
-<section class="programmes-hero">
-
-    <span class="eyebrow">WHAT WE DO</span>
-  
-    <h1>Our <span>Programmes.</span></h1>
-  
-    <p>
-      Creating pathways to opportunity through practical skills,
-      entrepreneurship, digital innovation and community leadership.
-    </p>
-  
-    <a href="#our-programmes" class="button button-orange">
-      Explore Our Programmes
-    </a>
-  
-  </section>
-
-<!-- PROGRAMMES INTRODUCTION -->
-<section class="programmes-intro section">
-
-    <div class="programmes-intro-content">
-      <span class="eyebrow">OUR APPROACH</span>
-  
-      <h2>Turning Potential Into <span>Opportunity.</span></h2>
-  
-      <p>
-        At Lamuka Innovation Center, we believe that skills,
-        knowledge and opportunity can transform lives.
-        Our programmes are designed to equip refugees,
-        young people and underserved communities with
-        practical tools to build sustainable livelihoods
-        and become active contributors to their communities.
-      </p>
-  
-      <p>
-        Through hands-on learning, entrepreneurship,
-        innovation and community engagement, we create
-        opportunities for individuals to discover their
-        potential and shape their own futures.
-      </p>
-    </div>
-  
-  </section>
-
-<!-- OUR CORE PROGRAMMES -->
-<section class="core-programmes section" id="our-programmes">
-
-    <div class="section-heading centered">
-      <span class="eyebrow">OUR AREAS OF WORK</span>
-      <h2>Our Core <span>Programmes.</span></h2>
-      <p>
-        Practical opportunities that equip individuals,
-        strengthen communities and create sustainable futures.
-      </p>
-    </div>
-  
-    <div class="core-programmes-grid">
-
-        <!-- PROGRAMME 1 -->
-        <div class="programme-card">
-          <div class="programme-photo">
-            <img src="../Images/tailoring.jpg" alt="Vocational skills training at Lamuka">
-          </div>
-      
-          <span class="programme-number">01</span>
-          <h3>Vocational Skills Development</h3>
-          <p>
-            Equipping refugees and young people with practical,
-            market-relevant skills that open pathways to employment,
-            self-employment and economic independence.
-          </p>
-        </div>
-      
-        <!-- PROGRAMME 2 -->
-        <div class="programme-card">
-          <div class="programme-photo">
-            <img src="../Images/entreprenuership.jpg" alt="Entrepreneurship training at Lamuka">
-          </div>
-      
-          <span class="programme-number">02</span>
-          <h3>Entrepreneurship & Enterprise Development</h3>
-          <p>
-            Supporting aspiring entrepreneurs and small-business
-            owners with business knowledge, practical training
-            and opportunities to grow sustainable enterprises.
-          </p>
-        </div>
-      
-        <!-- PROGRAMME 3 -->
-        <div class="programme-card">
-          <div class="programme-photo">
-            <img src="../Images/computer.jpg" alt="Digital skills training at Lamuka">
-          </div>
-      
-          <span class="programme-number">03</span>
-          <h3>Digital Skills & Innovation</h3>
-          <p>
-            Promoting digital literacy, creativity and innovation
-            to help young people access opportunities and develop
-            solutions to community challenges.
-          </p>
-        </div>
-      
-        <!-- PROGRAMME 4 -->
-        <div class="programme-card">
-          <div class="programme-photo">
-            <img src="../Images/community.jpg" alt="Community development activities at Lamuka">
-          </div>
-      
-          <span class="programme-number">04</span>
-          <h3>Community Leadership & Development</h3>
-          <p>
-            Encouraging community participation, leadership
-            and collaboration to strengthen local initiatives
-            and promote inclusive development.
-          </p>
-        </div>
-      
-  
-    </div>
-  
-  </section>
-<!-- TRAINING AREAS AND COURSES -->
-<section class="training-catalogue section">
-
-  <div class="section-heading centered">
-    <span class="eyebrow">BUILDING PRACTICAL SKILLS</span>
-
-    <h2>Training Areas & <span>Courses.</span></h2>
-
-    <p>
-      Explore the practical training opportunities offered through
-      Lamuka Innovation Center. Our courses equip refugees, young
-      people, women and host-community members with skills for
-      employment, entrepreneurship and sustainable livelihoods.
-    </p>
-  </div>
-  
-  <div class="training-categories-grid">
-
-    <div class="training-category">
-    <div class="training-category-image">
-      <img src="../Images/training-vocational.jpg"
-           alt="Vocational skills training at Lamuka Innovation Center">
-    
-      <span class="training-image-label">VOCATIONAL SKILLS</span>
-    </div>
-
-    <div class="training-category-header">
-      <span class="training-number">01</span>
-      <div>
-        <h3>Vocational & Technical Skills Development</h3>
-        <p>Practical skills for employment and self-employment.</p>
-      </div>
-    </div>
-  
-    <ul class="training-list">
-      <li>Tailoring and Fashion Design</li>
-      <li>Hairdressing and Beauty Therapy</li>
-      <li>Makeup Artistry</li>
-      <li>Soap Making and Detergent Production</li>
-      <li>Basket Weaving and Handcrafts</li>
-      <li>Electricity and Solar pannel intallation</li>
-    </ul>
-  
-  </div>
-
-  <!-- CATEGORY 2 -->
-<div class="training-category">
-  <div class="training-category-image">
-    <img src="../Images/training-entrepreneurship.jpg"
-         alt="Entrepreneurship training at Lamuka Innovation Center">
-         <span class="training-image-label">ENTREPRENEURSHIP</span>
-  </div>
-
-  <div class="training-category-header">
-    <span class="training-number">02</span>
-    <div>
-      <h3>Entrepreneurship & Business Development</h3>
-      <p>Building and growing sustainable enterprises.</p>
-    </div>
-  </div>
-
-  <ul class="training-list">
-    <li>Entrepreneurship and Business Development</li>
-    <li>Social Entrepreneurship and Changemaker Training</li>
-    <li>Small Business Management</li>
-  </ul>
-
-</div>
-
-<!-- CATEGORY 3 -->
-<div class="training-category">
-  <div class="training-category-image">
-    <img src="../Images/training-financial.jpeg"
-         alt="Financial literacy training at Lamuka Innovation Center">
-         <span class="training-image-label">FINANCIAL LITERACY</span>
-  </div>
-
-  <div class="training-category-header">
-    <span class="training-number">03</span>
-    <div>
-      <h3>Financial Literacy & Financial Inclusion</h3>
-      <p>Developing responsible financial management skills.</p>
-    </div>
-  </div>
-
-  <ul class="training-list">
-    <li>Financial Literacy Education</li>
-    <li>Business Financial Management</li>
-    <li>Village Savings and Loan Association (VSLA) Training</li>
-  </ul>
-
-</div>
-
-<!-- CATEGORY 4 -->
-<div class="training-category">
-  <div class="training-category-image">
-    <img src="../Images/training-digital.jpg"
-         alt="Digital skills training at Lamuka Innovation Center">
-         <span class="training-image-label">DIGITAL SKILLS</span>
-  </div>
-
-  <div class="training-category-header">
-    <span class="training-number">04</span>
-    <div>
-      <h3>Digital Skills & Technology</h3>
-      <p>Preparing participants for opportunities in the digital world.</p>
-    </div>
-  </div>
-
-  <ul class="training-list">
-    <li>Basic Computer Skills and Digital Literacy</li>
-    <li>Microsoft Office Applications (Word, Excel and PowerPoint)</li>
-    <li>Graphic Design and Digital Creativity</li>
-    <li>Digital Marketing and Online Business</li>
-  </ul>
-
-</div>
-<!-- CATEGORY 5 -->
-<div class="training-category">
-    <div class="training-category-image">
-      <img src="../Images/training-agribusiness.jpg"
-           alt="Agribusiness training at Lamuka Innovation Center">
-           <span class="training-image-label">AGRIBUSINESS</span>
-    </div>
-
-  <div class="training-category-header">
-    <span class="training-number">05</span>
-    <div>
-      <h3>Agribusiness & Value Addition</h3>
-      <p>Turning agricultural opportunities into sustainable businesses.</p>
-    </div>
-  </div>
-
-  <ul class="training-list">
-    <li>Mushroom Production and Agribusiness</li>
-    <li>Yoghurt Production and Food Processing</li>
-    <li>Agribusiness Entrepreneurship</li>
-  </ul>
-
-</div>
-<!-- CATEGORY 6 -->
-<div class="training-category">
-  <div class="training-category-image">
-    <img src="../Images/training-leadership.jpg"
-         alt="Agribusiness training at Lamuka Innovation Center">
-         <span class="training-image-label">LEADERSHIP & PERSONAL DEVELOPMENT</span>
-  </div>
-
-  <div class="training-category-header">
-    <span class="training-number">06</span>
-    <div>
-      <h3>Leadership, Life Skills & Youth Development</h3>
-      <p>Building confidence, leadership and responsible citizenship.</p>
-    </div>
-  </div>
-
-  <ul class="training-list">
-    <li>Youth Leadership and Personal Development</li>
-    <li>Life Skills and Employability Training</li>
-    <li>Communication and Teamwork</li>
-    <li>Problem-Solving and Conflict Resolution</li>
-  </ul>
-
-</div>
-
-<!-- CATEGORY 7 -->
-<div class="training-category">
-  <div class="training-category-image">
-    <img src="../Images/training-employability.jpg"
-         alt="Youth leadership training at Lamuka Innovation Center">
-         <span class="training-image-label">EMPLOYABILITY SKILLS</span>
-  </div>
-
-  <div class="training-category-header">
-    <span class="training-number">07</span>
-    <div>
-      <h3>Employability & Career Readiness</h3>
-      <p>Preparing young people to access employment and professional opportunities.</p>
-    </div>
-  </div>
-
-  <ul class="training-list">
-    <li>Work Readiness Bootcamp</li>
-    <li>CV and Résumé Writing</li>
-    <li>Cover Letter and Job Application Preparation</li>
-    <li>Interview Preparation and Mock Interviews</li>
-    <li>Career Guidance and Workplace Professionalism</li>
-  </ul>
-
-</div>
-<!-- CATEGORY 8 -->
-
-<div class="training-category">
-  <div class="training-category-image">
-    <img src="../Images/training-innovation.JPG"
-         alt="Employability skills training at Lamuka Innovation Center">
-         <span class="training-image-label">INNOVATION & CREATIVITY</span>
-  </div>
-
-  <div class="training-category-header">
-    <span class="training-number">08</span>
-    <div>
-      <h3>Innovation, Creativity & Social Entrepreneurship</h3>
-      <p>Encouraging creative thinking and community-led solutions.</p>
-    </div>
-  </div>
-
-  <ul class="training-list">
-    <li>Innovation and Design Thinking</li>
-    <li>Project Development and Management</li>
-    <li>Community Problem-Solving</li>
-    <li>Social Innovation and Sustainable Development</li>
-  </ul>
-
-</div>
-</div>
-<div class="training-note">
-  <i class="fas fa-circle-info"></i>
-  <p>
-    Training courses are delivered according to programme priorities,
-    available resources and training schedules. Contact Lamuka
-    Innovation Center to learn about current and upcoming opportunities.
-  </p>
-</div>
-<!-- TRAINING CALL TO ACTION -->
-<div class="training-cta">
-
-  <span class="eyebrow">YOUR FUTURE STARTS HERE</span>
-
-  <h2>Ready to Build Your Skills?</h2>
-
-  <p>
-    Take the next step towards a brighter future.
-    Connect with Lamuka Innovation Center to learn
-    about our training opportunities and how to participate.
-  </p>
-
-  <a href="contact.html" class="button button-orange">
-    Enquire About Training
-    <i class="fas fa-arrow-right"></i>
+  <a href="../index.html" class="brand">
+    <img src="../Images/lamuka-logo.png"
+         alt="Lamuka Innovation Center Logo"
+         class="brand-logo">
   </a>
 
-</div>
-</section>
+  <button class="menu-toggle" id="menuToggle"
+          aria-label="Open navigation" aria-expanded="false">☰</button>
 
+  <nav class="navigation" id="navigation">
+    <a href="../index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="programmes.html" class="active">Programmes</a>
+    <a href="impact-stories.html">Our Impact & Stories</a>
+    <a href="team.html">Our Team</a>
+    <a href="contact.html">Contact Us</a>
+    <a href="donate.html" class="nav-button">Donate Now</a>
+  </nav>
+</header>
 
-<!-- HOW OUR PROGRAMMES WORK -->
-<section class="programme-approach section">
+<main class="programmes-page">
 
-  <div class="section-heading centered">
-    <span class="eyebrow">OUR DELIVERY APPROACH</span>
-    <h2>From Learning to <span>Lasting Impact.</span></h2>
-    <p>
-      We turn knowledge into practical skills, practical skills
-      into opportunities, and opportunities into lasting change.
-    </p>
-  </div>
+  <!-- HERO -->
+  <section class="programmes-hero-new">
+    <div class="programmes-hero-content">
+      <span class="eyebrow">WHAT WE DO</span>
 
-  <div class="approach-grid">
+      <h1>Creating Opportunities.<br><span>Transforming Futures.</span></h1>
 
-    <!-- STEP 1 -->
-    <div class="approach-card">
-      <div class="approach-icon">
-        <i class="fas fa-book-open"></i>
-      </div>
-      <span class="approach-number">01</span>
-      <h3>Learn</h3>
       <p>
-        Participants acquire relevant knowledge, practical skills
-        and the confidence to explore new possibilities.
+        We equip refugees, young people and underserved communities
+        with practical skills, entrepreneurship opportunities and
+        the confidence to develop solutions that improve their lives
+        and strengthen their communities.
       </p>
+
+      <a href="#core-programmes" class="programme-button">
+        Discover Our Programmes
+        <i class="fas fa-arrow-right"></i>
+      </a>
     </div>
-
-    <!-- STEP 2 -->
-    <div class="approach-card">
-      <div class="approach-icon">
-        <i class="fas fa-gears"></i>
-      </div>
-      <span class="approach-number">02</span>
-      <h3>Practice</h3>
-      <p>
-        Participants develop their abilities through hands-on
-        exercises, demonstrations and practical activities.
-      </p>
-    </div>
-
-    <!-- STEP 3 -->
-    <div class="approach-card">
-      <div class="approach-icon">
-        <i class="fas fa-rocket"></i>
-      </div>
-      <span class="approach-number">03</span>
-      <h3>Grow</h3>
-      <p>
-        Participants strengthen their ideas, explore enterprise
-        opportunities and build pathways to sustainable livelihoods.
-      </p>
-    </div>
-
-    <!-- STEP 4 -->
-    <div class="approach-card">
-      <div class="approach-icon">
-        <i class="fas fa-people-group"></i>
-      </div>
-      <span class="approach-number">04</span>
-      <h3>Transform</h3>
-      <p>
-        Individuals use their skills to improve their livelihoods,
-        lead initiatives and contribute to stronger communities.
-      </p>
-    </div>
-
-  </div>
-
-</section>
-
-
-<!-- PROGRAMMES CALL TO ACTION -->
-<section class="programmes-cta">
-
-    <div class="programmes-cta-content">
-  
-      <span class="eyebrow">BE PART OF THE CHANGE</span>
-  
-      <h2>Help Us Create More <span>Opportunities.</span></h2>
-  
-      <p>
-        Every skill learned, every idea developed and every
-        opportunity created brings us closer to stronger,
-        more inclusive and self-reliant communities.
-        Join us in making a difference.
-      </p>
-  
-      <div class="programmes-cta-buttons">
-        <a href="contact.html" class="cta-button-primary">
-          Partner With Us
-        </a>
-  
-        <a href="donate.html" class="cta-button-outline">
-          Support Our Work
-        </a>
-      </div>
-  
-    </div>
-  
   </section>
-          
 
-  </main>
+  <!-- INTRODUCTION -->
+  <section class="programme-introduction">
+    <div class="programme-introduction-inner">
+      <span class="eyebrow">OUR PROGRAMMING APPROACH</span>
+
+      <h2>Beyond Training. Building <span class="highlight">Opportunity.</span></h2>
+
+      <p>
+        At Lamuka Innovation Center, we believe that people affected
+        by displacement and limited opportunities have the knowledge,
+        creativity and potential to shape their own futures.
+      </p>
+
+      <p>
+        Our programmes combine practical learning, entrepreneurship,
+        innovation, employability and community engagement. We work
+        with refugees and host communities to identify opportunities,
+        develop skills and support locally driven solutions.
+      </p>
+
+      <div class="refugee-led-message">
+        <strong>Refugees are not only beneficiaries. They are innovators,
+        entrepreneurs, leaders and agents of change.</strong>
+        <p>
+          As a refugee-led organization, Lamuka brings lived experience,
+          community understanding and local leadership into the design
+          and delivery of its programmes. We believe in working with
+          communities, listening to their priorities and supporting
+          them to lead their own development.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOUR CORE PROGRAMMES -->
+  <section class="programme-section core-programmes-new" id="core-programmes">
+
+    <div class="section-heading">
+      <span class="eyebrow">OUR AREAS OF WORK</span>
+      <h2>Our Four Core <span class="highlight">Programmes.</span></h2>
+      <p>
+        Our work is organised around four interconnected programme
+        areas that support individual potential, enterprise growth
+        and community development.
+      </p>
+    </div>
+
+    <div class="core-programme-grid">
+
+      <!-- PROGRAMME 1 -->
+      <article class="core-programme-card">
+        <div class="core-programme-image">
+          <img src="../Images/tailoring.jpg"
+               alt="Participants learning tailoring and vocational skills">
+          <span class="core-programme-number">01</span>
+        </div>
+
+        <div class="core-programme-content">
+          <h3>Vocational Skills & Employability</h3>
+
+          <p>
+            We support participants to acquire practical and
+            market-relevant skills that can help them access
+            employment, start income-generating activities
+            and build sustainable livelihoods.
+          </p>
+
+          <div class="programme-detail">
+            <h4><i class="fas fa-bullseye"></i> Objective</h4>
+            <p>
+              Improve access to practical skills, employment
+              opportunities and self-employment.
+            </p>
+          </div>
+
+          <div class="programme-detail">
+            <h4><i class="fas fa-list-check"></i> Main activities</h4>
+            <ul>
+              <li>Hands-on vocational and technical training.</li>
+              <li>Work readiness and career preparation.</li>
+              <li>Practical demonstrations and skills development.</li>
+              <li>Business and self-employment preparation.</li>
+            </ul>
+          </div>
+
+          <div class="programme-detail">
+            <h4><i class="fas fa-users"></i> Target groups</h4>
+            <p>
+              Refugees, host-community members, young people,
+              women and other underserved groups.
+            </p>
+          </div>
+
+          <div class="programme-detail">
+            <h4><i class="fas fa-chart-line"></i> Expected outcomes</h4>
+            <ul>
+              <li>Improved practical and technical competencies.</li>
+              <li>Better preparedness for employment.</li>
+              <li>Increased opportunities for self-employment.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROGRAMME 2 -->
+      <article class="core-programme-card">
+        <div class="core-programme-image">
+          <img src="../Images/entreprenuership.jpg"
+               alt="Entrepreneurs participating in business development training">
+          <span class="core-programme-number">02</span>
+        </div>
+
+        <div class="core-programme-content">
+          <h3>Entrepreneurship & Enterprise Development</h3>
+
+          <p>
+            We encourage individuals to turn ideas into viable
+            enterprises and support existing entrepreneurs to
+            strengthen and grow their businesses.
+          </p>
+
+          <div class="programme-detail">
+            <h4><i class="fas fa-bullseye"></i> Objective</h4>
+            <p>
+              Promote entrepreneurship, enterprise creation
+              and sustainable small-business development.
+            </p>
+          </div>
+
+          <div class="programme-detail">
+            <h4><i class="fas fa-list-check"></i> Main activities</h4>
+            <ul>
+              <li>Entrepreneurship and business development training.</li>
+              <li>Business planning and financial literacy.</li>
+              <li>Business coaching and mentorship.</li>
+              <li>Enterprise development and market-oriented learning.</li>
+            </ul>
+          </div>
+
+          <div class="programme-detail">
+            <h4><i class="fas fa-users"></i> Target groups</h4>
+            <p>
+              Aspiring entrepreneurs, small-business owners,
+              young people, women and community innovators.
+            </p>
+          </div>
+
+          <div class="programme-detail">
+            <h4><i class="fas fa-chart-line"></i> Expected outcomes</h4>
+            <ul>
+              <li>Improved business knowledge and management.</li>
+              <li>Creation and strengthening of enterprises.</li>
+              <li>Improved potential for income generation.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROGRAMME 3 -->
+      <article class="core-programme-card">
+        <div class="core-programme-image">
+          <img src="../Images/computer.jpg"
+               alt="Young people developing digital skills using computers">
+          <span class="core-programme-number">03</span>
+        </div>
+
+        <div class="core-programme-content">
+          <h3>Digital Skills & Innovation</h3>
+
+          <p>
+            We promote digital literacy, creativity and innovation
+            to help people participate in the digital economy,
+            access information and develop solutions to real
+            community challenges.
+          </p>
+
+          <div class="programme-detail">
+            <h4><i class="fas fa-bullseye"></i> Objective</h4>
+            <p>
+              Improve digital capabilities and encourage
+              technology-based creativity and problem-solving.
+            </p>
+          </div>
+
+          <div class="programme-detail">
+            <h4><i class="fas fa-list-check"></i> Main activities</h4>
+            <ul>
+              <li>Basic computer and digital literacy training.</li>
+              <li>Digital creativity and graphic design.</li>
+              <li>Digital marketing and online business skills.</li>
+              <li>Innovation, design thinking and idea development.</li>
+            </ul>
+          </div>
+
+          <div class="programme-detail">
+            <h4><i class="fas fa-users"></i> Target groups</h4>
+            <p>
+              Young people, women, entrepreneurs, students
+              and community members with limited access
+              to digital learning opportunities.
+            </p>
+          </div>
+
+          <div class="programme-detail">
+            <h4><i class="fas fa-chart-line"></i> Expected outcomes</h4>
+            <ul>
+              <li>Improved digital literacy and confidence.</li>
+              <li>Better access to digital opportunities.</li>
+              <li>Increased capacity to develop innovative ideas.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROGRAMME 4 -->
+      <article class="core-programme-card">
+        <div class="core-programme-image">
+          <img src="../Images/community.jpg"
+               alt="Community members participating in a community development initiative">
+          <span class="core-programme-number">04</span>
+        </div>
+
+        <div class="core-programme-content">
+          <h3>Community Leadership & Development</h3>
+
+          <p>
+            We support community participation, leadership and
+            collaboration, recognising the importance of local
+            knowledge and community-led responses to development
+            challenges.
+          </p>
+
+          <div class="programme-detail">
+            <h4><i class="fas fa-bullseye"></i> Objective</h4>
+            <p>
+              Strengthen community leadership, participation,
+              inclusion and locally driven development.
+            </p>
+          </div>
+
+          <div class="programme-detail">
+            <h4><i class="fas fa-list-check"></i> Main activities</h4>
+            <ul>
+              <li>Youth leadership and personal development.</li>
+              <li>Community initiatives and collective action.</li>
+              <li>Communication, teamwork and problem-solving.</li>
+              <li>Social innovation and community engagement.</li>
+            </ul>
+          </div>
+
+          <div class="programme-detail">
+            <h4><i class="fas fa-users"></i> Target groups</h4>
+            <p>
+              Refugee and host-community leaders, youth,
+              women, community groups and local initiatives.
+            </p>
+          </div>
+
+          <div class="programme-detail">
+            <h4><i class="fas fa-chart-line"></i> Expected outcomes</h4>
+            <ul>
+              <li>Stronger community participation and leadership.</li>
+              <li>Increased local ownership of initiatives.</li>
+              <li>More inclusive community-led solutions.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- TRAINING CATALOGUE -->
+  <section class="programme-section training-catalogue-new" id="training-areas">
+
+    <div class="section-heading">
+      <span class="eyebrow">BUILDING PRACTICAL SKILLS</span>
+      <h2>Training Areas & <span class="highlight">Courses.</span></h2>
+      <p>
+        Our training areas respond to different skills, employment
+        and enterprise development needs. Course availability depends
+        on programme priorities, resources and training schedules.
+      </p>
+    </div>
+
+    <div class="training-categories-grid">
+
+      <!-- CATEGORY 1 -->
+      <article class="training-category-new">
+        <div class="training-category-image">
+          <img src="../Images/training-vocational.jpg"
+               alt="Vocational skills training">
+          <span class="training-image-label">VOCATIONAL SKILLS</span>
+        </div>
+
+        <div class="training-category-body">
+          <div class="training-category-header">
+            <span class="training-number">01</span>
+            <div>
+              <h3>Vocational & Technical Skills</h3>
+              <p>Practical skills for employment and self-employment.</p>
+            </div>
+          </div>
+
+          <ul class="training-list">
+            <li>Tailoring and Fashion Design</li>
+            <li>Hairdressing and Beauty Therapy</li>
+            <li>Makeup Artistry</li>
+            <li>Soap Making and Detergent Production</li>
+            <li>Basket Weaving and Handcrafts</li>
+            <li>Electricity and Solar Panel Installation</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- CATEGORY 2 -->
+      <article class="training-category-new">
+        <div class="training-category-image">
+          <img src="../Images/training-entrepreneurship.jpg"
+               alt="Entrepreneurship and business development training">
+          <span class="training-image-label">ENTREPRENEURSHIP</span>
+        </div>
+
+        <div class="training-category-body">
+          <div class="training-category-header">
+            <span class="training-number">02</span>
+            <div>
+              <h3>Entrepreneurship & Business Development</h3>
+              <p>Building and growing sustainable enterprises.</p>
+            </div>
+          </div>
+
+          <ul class="training-list">
+            <li>Entrepreneurship and Business Development</li>
+            <li>Social Entrepreneurship</li>
+            <li>Changemaker Training</li>
+            <li>Small Business Management</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- CATEGORY 3 -->
+      <article class="training-category-new">
+        <div class="training-category-image">
+          <img src="../Images/training-financial.jpeg"
+               alt="Financial literacy training">
+          <span class="training-image-label">FINANCIAL LITERACY</span>
+        </div>
+
+        <div class="training-category-body">
+          <div class="training-category-header">
+            <span class="training-number">03</span>
+            <div>
+              <h3>Financial Literacy & Financial Inclusion</h3>
+              <p>Developing responsible financial management skills.</p>
+            </div>
+          </div>
+
+          <ul class="training-list">
+            <li>Financial Literacy Education</li>
+            <li>Business Financial Management</li>
+            <li>Village Savings and Loan Association Training</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- CATEGORY 4 -->
+      <article class="training-category-new">
+        <div class="training-category-image">
+          <img src="../Images/training-digital.jpg"
+               alt="Digital skills and computer training">
+          <span class="training-image-label">DIGITAL SKILLS</span>
+        </div>
+
+        <div class="training-category-body">
+          <div class="training-category-header">
+            <span class="training-number">04</span>
+            <div>
+              <h3>Digital Skills & Technology</h3>
+              <p>Preparing participants for opportunities in the digital world.</p>
+            </div>
+          </div>
+
+          <ul class="training-list">
+            <li>Basic Computer Skills and Digital Literacy</li>
+            <li>Microsoft Word, Excel and PowerPoint</li>
+            <li>Graphic Design and Digital Creativity</li>
+            <li>Digital Marketing and Online Business</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- CATEGORY 5 -->
+      <article class="training-category-new">
+        <div class="training-category-image">
+          <img src="../Images/training-agribusiness.jpg"
+               alt="Agribusiness and value addition training">
+          <span class="training-image-label">AGRIBUSINESS</span>
+        </div>
+
+        <div class="training-category-body">
+          <div class="training-category-header">
+            <span class="training-number">05</span>
+            <div>
+              <h3>Agribusiness & Value Addition</h3>
+              <p>Turning agricultural opportunities into businesses.</p>
+            </div>
+          </div>
+
+          <ul class="training-list">
+            <li>Mushroom Production and Agribusiness</li>
+            <li>Yoghurt Production and Food Processing</li>
+            <li>Agribusiness Entrepreneurship</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- CATEGORY 6 -->
+      <article class="training-category-new">
+        <div class="training-category-image">
+          <img src="../Images/training-leadership.jpg"
+               alt="Leadership and personal development training">
+          <span class="training-image-label">LEADERSHIP & PERSONAL DEVELOPMENT</span>
+        </div>
+
+        <div class="training-category-body">
+          <div class="training-category-header">
+            <span class="training-number">06</span>
+            <div>
+              <h3>Leadership, Life Skills & Youth Development</h3>
+              <p>Building confidence, leadership and responsible citizenship.</p>
+            </div>
+          </div>
+
+          <ul class="training-list">
+            <li>Youth Leadership and Personal Development</li>
+            <li>Life Skills and Employability Training</li>
+            <li>Communication and Teamwork</li>
+            <li>Problem-Solving and Conflict Resolution</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- CATEGORY 7 -->
+      <article class="training-category-new">
+        <div class="training-category-image">
+          <img src="../Images/training-employability.jpg"
+               alt="Employability and career readiness training">
+          <span class="training-image-label">EMPLOYABILITY SKILLS</span>
+        </div>
+
+        <div class="training-category-body">
+          <div class="training-category-header">
+            <span class="training-number">07</span>
+            <div>
+              <h3>Employability & Career Readiness</h3>
+              <p>Preparing young people for employment opportunities.</p>
+            </div>
+          </div>
+
+          <ul class="training-list">
+            <li>Work Readiness Bootcamp</li>
+            <li>CV and Résumé Writing</li>
+            <li>Cover Letter and Job Applications</li>
+            <li>Interview Preparation and Mock Interviews</li>
+            <li>Career Guidance and Workplace Professionalism</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- CATEGORY 8 -->
+      <article class="training-category-new">
+        <div class="training-category-image">
+          <img src="../Images/training-innovation.JPG"
+               alt="Innovation and creativity activities">
+          <span class="training-image-label">INNOVATION & CREATIVITY</span>
+        </div>
+
+        <div class="training-category-body">
+          <div class="training-category-header">
+            <span class="training-number">08</span>
+            <div>
+              <h3>Innovation, Creativity & Social Entrepreneurship</h3>
+              <p>Encouraging creative thinking and community-led solutions.</p>
+            </div>
+          </div>
+
+          <ul class="training-list">
+            <li>Innovation and Design Thinking</li>
+            <li>Project Development and Management</li>
+            <li>Community Problem-Solving</li>
+            <li>Social Innovation and Sustainable Development</li>
+          </ul>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="training-note">
+      <i class="fas fa-circle-info"></i>
+      <p>
+        Training courses are delivered according to programme priorities,
+        available resources and training schedules. Not all courses are
+        necessarily open for enrolment at the same time. Contact Lamuka
+        Innovation Center to learn about current and upcoming opportunities.
+      </p>
+    </div>
+
+  </section>
+
+  <!-- WHO WE WORK WITH -->
+  <section class="programme-section programme-beneficiaries">
+
+    <div class="section-heading">
+      <span class="eyebrow">INCLUSIVE OPPORTUNITIES</span>
+      <h2>Who We <span class="highlight">Work With.</span></h2>
+      <p>
+        Our programmes seek to create inclusive opportunities
+        for people with different backgrounds, experiences
+        and aspirations.
+      </p>
+    </div>
+
+    <div class="beneficiary-grid">
+
+      <div class="beneficiary-item">
+        <i class="fas fa-people-group"></i>
+        <h3>Refugees</h3>
+        <p>
+          Supporting displaced people to develop skills,
+          create opportunities and contribute to their communities.
+        </p>
+      </div>
+
+      <div class="beneficiary-item">
+        <i class="fas fa-house-user"></i>
+        <h3>Host Communities</h3>
+        <p>
+          Working alongside host-community members to promote
+          shared opportunities and inclusive development.
+        </p>
+      </div>
+
+      <div class="beneficiary-item">
+        <i class="fas fa-person"></i>
+        <h3>Young People</h3>
+        <p>
+          Helping young people build practical skills,
+          confidence and pathways to economic participation.
+        </p>
+      </div>
+
+      <div class="beneficiary-item">
+        <i class="fas fa-person-dress"></i>
+        <h3>Women and Girls</h3>
+        <p>
+          Promoting access to skills, entrepreneurship
+          and opportunities for greater economic participation.
+        </p>
+      </div>
+
+      <div class="beneficiary-item">
+        <i class="fas fa-universal-access"></i>
+        <h3>People with Disabilities</h3>
+        <p>
+          Promoting inclusive participation and access
+          to learning and development opportunities.
+        </p>
+      </div>
+
+      <div class="beneficiary-item">
+        <i class="fas fa-store"></i>
+        <h3>Entrepreneurs</h3>
+        <p>
+          Supporting aspiring and existing business owners
+          to strengthen their enterprises and livelihoods.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- DELIVERY APPROACH -->
+  <section class="programme-section programme-approach-new">
+
+    <div class="section-heading">
+      <span class="eyebrow">OUR DELIVERY APPROACH</span>
+      <h2>From Learning to Lasting Impact.</h2>
+      <p>
+        We connect learning with practical action and opportunities
+        for individuals and communities to grow.
+      </p>
+    </div>
+
+    <div class="approach-grid-new">
+
+      <div class="approach-card-new">
+        <i class="fas fa-book-open"></i>
+        <h3>Learn</h3>
+        <p>
+          Participants acquire relevant knowledge,
+          practical skills and new perspectives.
+        </p>
+      </div>
+
+      <div class="approach-card-new">
+        <i class="fas fa-gears"></i>
+        <h3>Practice</h3>
+        <p>
+          Participants strengthen their abilities through
+          hands-on learning and practical activities.
+        </p>
+      </div>
+
+      <div class="approach-card-new">
+        <i class="fas fa-rocket"></i>
+        <h3>Grow</h3>
+        <p>
+          Participants apply their skills, develop ideas
+          and explore livelihood opportunities.
+        </p>
+      </div>
+
+      <div class="approach-card-new">
+        <i class="fas fa-people-group"></i>
+        <h3>Transform</h3>
+        <p>
+          Individuals contribute to their families,
+          enterprises and stronger communities.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CALL TO ACTION -->
+  <section class="programmes-cta-new">
+    <div class="cta-inner">
+      <span class="eyebrow">BE PART OF THE CHANGE</span>
+
+      <h2>Help Us Create More <span class="highlight">Opportunities.</span></h2>
+
+      <p>
+        Whether you are looking for training opportunities,
+        interested in supporting local entrepreneurs or seeking
+        to collaborate on community development, we welcome
+        conversations with you.
+      </p>
+
+      <a href="contact.html" class="programme-button">
+        Partner With Us
+        <i class="fas fa-arrow-right"></i>
+      </a>
+
+      <a href="contact.html" class="programme-button-secondary">
+        Enquire About Training
+        <i class="fas fa-envelope"></i>
+      </a>
+
+    </div>
+  </section>
+
+</main>
 
 <!-- PARTNERS & COLLABORATORS -->
 <section class="partners-section">
-
   <div class="container">
     <div class="section-heading">
       <span class="eyebrow">WORKING TOGETHER</span>
@@ -532,7 +1302,6 @@
 
   <div class="partners-slider">
     <div class="partners-track">
-
       <div class="partners-group">
 
         <div class="partner-logo"><img src="../Images/Partners/partner1.png" alt="Partner 1"></div>
@@ -558,73 +1327,63 @@
       </div>
     </div>
   </div>
-
 </section>
-<!-- END PARTNERS & COLLABORATORS -->
 
 <!-- FOOTER -->
 <footer class="site-footer">
 
-    <div class="footer-container">
-  
-      <div class="footer-brand">
-        <img src="../Images/lamuka-logo.png" alt="Lamuka Innovation Center Logo">
-        <p>
-          Empowering refugees and young people through skills,
-          entrepreneurship and innovation to build dignified futures.
-        </p>
-      </div>
-  
-      <div class="footer-links">
-        <h3>Quick Links</h3>
-        <a href="../index.html">Home</a>
-        <a href="about.html">About Us</a>
-        <a href="programmes.html">Programmes</a>
-        <a href="impact-stories.html">Our Impact & Stories</a>
-        <a href="team.html">Our Team</a>
-        <a href="contact.html">Contact Us</a>
-        <a href="donate.html">Donate Now</a>
-      </div>
-  
-      <div class="footer-contact">
-        <h3>Contact Us</h3>
-        <p><i class="fas fa-envelope"></i>
-          lamukainnovationcenter@gmail.com</p>
-        <p><i class="fas fa-phone"></i> +256 788 322 433</p>
-        <p><i class="fas fa-phone"></i> +256 742 366 383</p>
-        <p><i class="fas fa-map-marker-alt"></i>
-          Nakivale Refugee Settlement, Isingiro District, Uganda</p>
-        <p>P.O. BOX 421542, Mbarara, Uganda</p>
-      </div>
-  
-      <div class="footer-social">
-        <h3>Follow Us</h3>
-        <div class="social-icons">
-          <a href="https://www.facebook.com/share/p/cNmQuWBYxkGPMrBD/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-          <a href="https://www.instagram.com/lamuka_innovation_center/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-          <a href="https://www.linkedin.com/company/lamuka-ug/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-          <a href="https://x.com/lamuka_uganda" target="_blank" aria-label="X"><i class="fab fa-x-twitter"></i></a>
-          <a href="https://www.tiktok.com/@lamukainnovationcenter" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
-          <a href="https://wa.me/256788322433"
-   target="_blank"
-   rel="noopener noreferrer"
-   aria-label="WhatsApp">
-  <i class="fab fa-whatsapp"></i>
-</a>
-        </div>
-      </div>
-  
-    </div>
-  
-    <div class="footer-bottom">
-      <p>© 2026 Lamuka Innovation Center. All Rights Reserved.</p>
-      <p>Empowering People. Transforming Communities.</p>
-    </div>
-  
-  </footer>
-  
+  <div class="footer-container">
 
-  <script src="../script.js"></script>
+    <div class="footer-brand">
+      <img src="../Images/lamuka-logo.png" alt="Lamuka Innovation Center Logo">
+      <p>
+        Empowering refugees and young people through skills,
+        entrepreneurship and innovation to build dignified futures.
+      </p>
+    </div>
+
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <a href="../index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="programmes.html">Programmes</a>
+      <a href="impact-stories.html">Our Impact & Stories</a>
+      <a href="team.html">Our Team</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="donate.html">Donate Now</a>
+    </div>
+
+    <div class="footer-contact">
+      <h3>Contact Us</h3>
+      <p><i class="fas fa-envelope"></i> lamukainnovationcenter@gmail.com</p>
+      <p><i class="fas fa-phone"></i> +256 788 322 433</p>
+      <p><i class="fas fa-phone"></i> +256 742 366 383</p>
+      <p><i class="fas fa-map-marker-alt"></i> Nakivale Refugee Settlement, Isingiro District, Uganda</p>
+      <p>P.O. BOX 421542, Mbarara, Uganda</p>
+    </div>
+
+    <div class="footer-social">
+      <h3>Follow Us</h3>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/share/p/cNmQuWBYxkGPMrBD/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/lamuka_innovation_center/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/company/lamuka-ug/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://x.com/lamuka_uganda" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+        <a href="https://www.tiktok.com/@lamukainnovationcenter" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        <a href="https://wa.me/256788322433" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Lamuka Innovation Center. All Rights Reserved.</p>
+    <p>Empowering People. Transforming Communities.</p>
+  </div>
+
+</footer>
+
+<script src="../script.js"></script>
 
 </body>
 </html>
