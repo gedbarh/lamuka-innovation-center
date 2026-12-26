@@ -435,6 +435,88 @@
 .team-page .team-card .team-info p {
     color: #536879 !important;
 }
+/* CENTRE ALL TEAM AND ADVISOR CARDS */
+
+.team-section .team-grid {
+    justify-items: center;
+}
+
+.team-section .team-card {
+    text-align: center !important;
+    overflow: hidden;
+    border-radius: 22px;
+}
+
+.team-section .team-card .team-photo {
+    width: 100%;
+    overflow: hidden;
+}
+
+.team-section .team-card .team-photo img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
+
+.team-section .team-card .team-info {
+    text-align: center !important;
+    padding: 30px 25px !important;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.team-section .team-card .team-info h3 {
+    width: 100%;
+    text-align: center !important;
+    margin: 0 0 18px;
+    color: #123B58;
+}
+
+.team-section .team-card .team-info .team-role {
+    display: block !important;
+    width: 100%;
+    text-align: center !important;
+    color: #168AC5 !important;
+    background: transparent !important;
+    padding: 0 !important;
+    margin: 0 0 20px !important;
+    font-weight: 800;
+    line-height: 1.6;
+}
+
+.team-section .team-card .team-info p {
+    width: 100%;
+    max-width: 600px;
+    text-align: center !important;
+    color: #536879;
+    margin: 0 auto 15px;
+    line-height: 1.8;
+}
+
+/* CENTRE SECTION HEADINGS */
+
+.team-section .section-heading {
+    text-align: center !important;
+}
+
+/* MOBILE SPACING */
+
+@media (max-width: 600px) {
+    .team-section .team-card .team-info {
+        padding: 25px 20px !important;
+    }
+
+    .team-section .team-card .team-info h3 {
+        font-size: 23px;
+    }
+
+    .team-section .team-card .team-info p {
+        font-size: 16px;
+        line-height: 1.8;
+    }
+}
 </style>
 </head>
 
