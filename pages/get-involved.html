@@ -1,0 +1,928 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Get Involved & Partnerships | Lamuka Innovation Center</title>
+  <meta name="description" content="Partner with Lamuka Innovation Center to empower refugees and host communities through skills development, entrepreneurship and innovation.">
+
+  <link rel="icon" type="image/jpeg" href="../Images/lamukalogo.jpg">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    .involved-page {
+      --navy: #123B58;
+      --deep: #0B293E;
+      --blue: #168AC5;
+      --orange: #FFB36B;
+      --light: #F4F8FB;
+      --text: #526575;
+      color: var(--text);
+    }
+
+    .involved-page * {
+      box-sizing: border-box;
+    }
+
+    .involved-page a {
+      text-decoration: none;
+    }
+
+    .involved-hero {
+      min-height: 480px;
+      padding: 100px 7%;
+      display: flex;
+      align-items: center;
+      background:
+        linear-gradient(90deg, rgba(7,35,54,.94), rgba(7,35,54,.72)),
+        url("../Images/program group photo.jpg") center/cover no-repeat;
+    }
+
+    .involved-hero-content {
+      max-width: 760px;
+    }
+
+    .involved-eyebrow {
+      display: inline-block;
+      color: var(--orange);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      margin-bottom: 18px;
+    }
+
+    .involved-hero h1 {
+      color: white;
+      font-size: clamp(36px, 5vw, 58px);
+      line-height: 1.15;
+      margin: 0 0 22px;
+    }
+
+    .involved-hero h1 span {
+      color: var(--orange);
+    }
+
+    .involved-hero p {
+      color: #EDF4F8;
+      font-size: 17px;
+      line-height: 1.8;
+      max-width: 680px;
+      margin-bottom: 30px;
+    }
+
+    .involved-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 15px 27px;
+      border-radius: 7px;
+      background: var(--orange);
+      color: var(--deep) !important;
+      font-weight: 800;
+      transition: .3s;
+    }
+
+    .involved-btn:hover {
+      background: white;
+      transform: translateY(-3px);
+    }
+
+    .involved-section {
+      padding: 80px 7%;
+    }
+
+    .involved-heading {
+      max-width: 760px;
+      margin: 0 auto 45px;
+      text-align: center;
+    }
+
+    .involved-heading .eyebrow {
+      color: var(--blue);
+      font-weight: 800;
+      font-size: 13px;
+      letter-spacing: 2px;
+    }
+
+    .involved-heading h2 {
+      color: var(--navy);
+      font-size: clamp(28px, 4vw, 40px);
+      margin: 13px 0;
+      line-height: 1.25;
+    }
+
+    .involved-heading h2 span {
+      color: var(--blue);
+    }
+
+    .involved-heading p {
+      line-height: 1.8;
+      font-size: 16px;
+    }
+
+    .partnership-intro {
+      background: white;
+    }
+
+    .intro-content {
+      max-width: 1050px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 45px;
+      align-items: center;
+    }
+
+    .intro-text h2 {
+      color: var(--navy);
+      font-size: 34px;
+      line-height: 1.3;
+      margin-top: 0;
+    }
+
+    .intro-text h2 span {
+      color: var(--blue);
+    }
+
+    .intro-text p {
+      line-height: 1.9;
+      margin-bottom: 16px;
+    }
+
+    .intro-highlight {
+      background: var(--light);
+      border-left: 5px solid var(--orange);
+      padding: 28px;
+      border-radius: 10px;
+    }
+
+    .intro-highlight i {
+      color: var(--blue);
+      font-size: 30px;
+      margin-bottom: 15px;
+    }
+
+    .intro-highlight h3 {
+      color: var(--navy);
+      margin: 0 0 12px;
+    }
+
+    .intro-highlight p {
+      line-height: 1.8;
+      margin: 0;
+    }
+
+    .partnership-options {
+      background: var(--light);
+    }
+
+    .partnership-grid {
+      max-width: 1150px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .partnership-card {
+      background: white;
+      border-radius: 14px;
+      padding: 32px 25px;
+      box-shadow: 0 7px 25px rgba(18,59,88,.07);
+      border: 1px solid #E7EEF3;
+      transition: .3s;
+      text-align: center;
+    }
+
+    .partnership-card:hover {
+      transform: translateY(-7px);
+      box-shadow: 0 15px 35px rgba(18,59,88,.13);
+      border-color: var(--orange);
+    }
+
+    .partnership-icon {
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #EAF5FB;
+      color: var(--blue);
+      font-size: 26px;
+      margin: 0 auto 20px;
+    }
+
+    .partnership-card h3 {
+      color: var(--navy);
+      font-size: 19px;
+      margin: 0 0 13px;
+    }
+
+    .partnership-card p {
+      line-height: 1.8;
+      margin: 0;
+      font-size: 15px;
+    }
+
+    .who-we-work-with {
+      background: white;
+    }
+
+    .partner-types {
+      max-width: 1050px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .partner-type {
+      display: flex;
+      gap: 17px;
+      padding: 24px;
+      background: var(--light);
+      border-radius: 10px;
+      align-items: flex-start;
+    }
+
+    .partner-type i {
+      color: var(--blue);
+      font-size: 23px;
+      margin-top: 4px;
+    }
+
+    .partner-type h3 {
+      color: var(--navy);
+      margin: 0 0 8px;
+      font-size: 18px;
+    }
+
+    .partner-type p {
+      margin: 0;
+      line-height: 1.7;
+      font-size: 14px;
+    }
+
+    .why-partner {
+      background: var(--navy);
+      color: white;
+    }
+
+    .why-partner .involved-heading h2 {
+      color: white;
+    }
+
+    .why-partner .involved-heading h2 span {
+      color: var(--orange);
+    }
+
+    .why-partner .involved-heading p {
+      color: #D9E5EC;
+    }
+
+    .why-grid {
+      max-width: 1100px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 22px;
+    }
+
+    .why-card {
+      padding: 25px 18px;
+      text-align: center;
+      border: 1px solid rgba(255,255,255,.17);
+      border-radius: 12px;
+      background: rgba(255,255,255,.06);
+    }
+
+    .why-card i {
+      font-size: 29px;
+      color: var(--orange);
+      margin-bottom: 17px;
+    }
+
+    .why-card h3 {
+      color: white;
+      font-size: 17px;
+      margin: 0 0 10px;
+    }
+
+    .why-card p {
+      color: #D9E5EC;
+      line-height: 1.7;
+      font-size: 14px;
+      margin: 0;
+    }
+
+    .partnership-process {
+      background: var(--light);
+    }
+
+    .process-grid {
+      max-width: 1050px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .process-card {
+      background: white;
+      padding: 27px 20px;
+      text-align: center;
+      border-radius: 12px;
+      box-shadow: 0 5px 20px rgba(18,59,88,.06);
+    }
+
+    .process-number {
+      width: 48px;
+      height: 48px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: var(--orange);
+      color: var(--deep);
+      border-radius: 50%;
+      font-size: 20px;
+      font-weight: 800;
+      margin: 0 auto 17px;
+    }
+
+    .process-card h3 {
+      color: var(--navy);
+      margin: 0 0 10px;
+    }
+
+    .process-card p {
+      font-size: 14px;
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    .involved-cta {
+      padding: 85px 7%;
+      text-align: center;
+      background:
+        linear-gradient(rgba(8,39,60,.93), rgba(8,39,60,.93)),
+        url("../Images/community.jpg") center/cover no-repeat;
+    }
+
+    .involved-cta-content {
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .involved-cta h2 {
+      color: white;
+      font-size: clamp(29px, 4vw, 42px);
+      line-height: 1.3;
+      margin: 0 0 18px;
+    }
+
+    .involved-cta h2 span {
+      color: var(--orange);
+    }
+
+    .involved-cta p {
+      color: #E5EDF2;
+      line-height: 1.8;
+      font-size: 16px;
+      margin-bottom: 28px;
+    }
+
+    @media (max-width: 900px) {
+      .partnership-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .why-grid,
+      .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .intro-content {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .involved-hero {
+        min-height: 420px;
+        padding: 75px 6%;
+      }
+
+      .involved-hero p {
+        font-size: 15px;
+      }
+
+      .involved-section {
+        padding: 60px 6%;
+      }
+
+      .partnership-grid,
+      .partner-types,
+      .why-grid,
+      .process-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .partnership-card {
+        padding: 28px 22px;
+      }
+
+      .involved-cta {
+        padding: 65px 6%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+
+    <a href="../index.html" class="brand">
+      <img src="../Images/lamuka-logo.png"
+           alt="Lamuka Innovation Center Logo"
+           class="brand-logo">
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+            aria-label="Open navigation" aria-expanded="false">
+      ☰
+    </button>
+
+    <nav class="navigation" id="navigation">
+      <a href="../index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="programmes.html">Programmes</a>
+      <a href="impact-stories.html">Our Impact & Stories</a>
+      <a href="team.html">Our Team</a>
+      <a href="get-involved.html" class="active">Get Involved</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="donate.html" class="nav-button">Donate Now</a>
+    </nav>
+
+  </header>
+
+  <main class="involved-page">
+
+    <!-- HERO -->
+    <section class="involved-hero">
+      <div class="involved-hero-content">
+        <span class="involved-eyebrow">PARTNERSHIPS • COLLABORATION • SHARED IMPACT</span>
+
+        <h1>Let's Create Opportunities <span>Together.</span></h1>
+
+        <p>
+          Lasting change happens when communities, organisations and
+          institutions work together. Join Lamuka Innovation Center in
+          creating opportunities for refugees and host communities through
+          skills, entrepreneurship and innovation.
+        </p>
+
+        <a href="contact.html#contact-information" class="involved-btn">
+          Partner With Us <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- INTRODUCTION -->
+    <section class="involved-section partnership-intro">
+
+      <div class="intro-content">
+
+        <div class="intro-text">
+          <span class="involved-eyebrow">WORKING TOGETHER</span>
+
+          <h2>Partnerships That Turn <span>Ideas Into Impact.</span></h2>
+
+          <p>
+            Lamuka Innovation Center is a refugee-led, community-driven
+            organisation established in 2019 and based in Nakivale Refugee
+            Settlement, Isingiro District, Uganda.
+          </p>
+
+          <p>
+            We work with refugees and members of host communities to
+            strengthen practical skills, entrepreneurship, innovation,
+            leadership and access to opportunities.
+          </p>
+
+          <p>
+            We believe refugees are not only people in need of support.
+            They are also innovators, entrepreneurs, skilled professionals
+            and active contributors to the development of their communities.
+          </p>
+
+          <p>
+            We welcome partnerships with organisations and individuals
+            who share this belief and want to contribute to sustainable,
+            community-led solutions.
+          </p>
+        </div>
+
+        <div class="intro-highlight">
+          <i class="fas fa-handshake"></i>
+
+          <h3>A Local Partner With Community Connections</h3>
+
+          <p>
+            Our roots in Nakivale help us understand the realities,
+            opportunities and aspirations of refugee and host communities.
+            We welcome conversations with organisations seeking to explore
+            locally grounded and collaborative approaches.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- PARTNERSHIP OPPORTUNITIES -->
+    <section class="involved-section partnership-options">
+
+      <div class="involved-heading">
+        <span class="eyebrow">HOW WE CAN WORK TOGETHER</span>
+
+        <h2>Explore Partnership <span>Opportunities.</span></h2>
+
+        <p>
+          There are different ways to collaborate with Lamuka.
+          We are open to partnerships that respond to shared priorities
+          and the needs of the communities we serve.
+        </p>
+      </div>
+
+      <div class="partnership-grid">
+
+        <div class="partnership-card">
+          <div class="partnership-icon">
+            <i class="fas fa-building"></i>
+          </div>
+          <h3>Strategic & Institutional Partnerships</h3>
+          <p>
+            Build long-term relationships with Lamuka to advance shared
+            development priorities, strengthen local initiatives and
+            support community-led solutions.
+          </p>
+        </div>
+
+        <div class="partnership-card">
+          <div class="partnership-icon">
+            <i class="fas fa-hands-helping"></i>
+          </div>
+          <h3>Programme Implementation</h3>
+          <p>
+            Explore collaboration in programme design, community
+            mobilisation, training delivery, field implementation
+            and local engagement.
+          </p>
+        </div>
+
+        <div class="partnership-card">
+          <div class="partnership-icon">
+            <i class="fas fa-seedling"></i>
+          </div>
+          <h3>Funding & Programme Support</h3>
+          <p>
+            Support initiatives that expand access to skills,
+            entrepreneurship, livelihoods, innovation and opportunities
+            for refugees and host communities.
+          </p>
+        </div>
+
+        <div class="partnership-card">
+          <div class="partnership-icon">
+            <i class="fas fa-briefcase"></i>
+          </div>
+          <h3>Private Sector Partnerships</h3>
+          <p>
+            Work together on business development, market access,
+            mentorship, internships, employment pathways and
+            entrepreneurship opportunities.
+          </p>
+        </div>
+
+        <div class="partnership-card">
+          <div class="partnership-icon">
+            <i class="fas fa-user-graduate"></i>
+          </div>
+          <h3>Technical Expertise & Mentorship</h3>
+          <p>
+            Share professional knowledge, technical expertise,
+            coaching and mentorship to strengthen individuals,
+            enterprises and community initiatives.
+          </p>
+        </div>
+
+        <div class="partnership-card">
+          <div class="partnership-icon">
+            <i class="fas fa-users"></i>
+          </div>
+          <h3>Volunteering & Community Engagement</h3>
+          <p>
+            Contribute your time, skills and experience to community
+            activities, learning opportunities and initiatives that
+            create positive change.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- WHO WE WORK WITH -->
+    <section class="involved-section who-we-work-with">
+
+      <div class="involved-heading">
+        <span class="eyebrow">OUR POTENTIAL PARTNERS</span>
+
+        <h2>Who Can <span>Partner With Us?</span></h2>
+
+        <p>
+          We welcome conversations with institutions, organisations
+          and individuals whose objectives align with our mission.
+        </p>
+      </div>
+
+      <div class="partner-types">
+
+        <div class="partner-type">
+          <i class="fas fa-globe-africa"></i>
+          <div>
+            <h3>UN Agencies & International Organisations</h3>
+            <p>
+              Opportunities for coordination, community engagement,
+              local implementation and collaborative initiatives.
+            </p>
+          </div>
+        </div>
+
+        <div class="partner-type">
+          <i class="fas fa-hands-helping"></i>
+          <div>
+            <h3>NGOs & Civil Society Organisations</h3>
+            <p>
+              Collaboration on skills development, protection,
+              livelihoods, youth empowerment and community development.
+            </p>
+          </div>
+        </div>
+
+        <div class="partner-type">
+          <i class="fas fa-university"></i>
+          <div>
+            <h3>Foundations & Development Institutions</h3>
+            <p>
+              Joint exploration of programmes, institutional support,
+              innovation and sustainable community initiatives.
+            </p>
+          </div>
+        </div>
+
+        <div class="partner-type">
+          <i class="fas fa-industry"></i>
+          <div>
+            <h3>Companies & Private Sector</h3>
+            <p>
+              Business linkages, employment opportunities, enterprise
+              support, mentorship and market connections.
+            </p>
+          </div>
+        </div>
+
+        <div class="partner-type">
+          <i class="fas fa-graduation-cap"></i>
+          <div>
+            <h3>Universities & Training Institutions</h3>
+            <p>
+              Knowledge exchange, research, technical training,
+              internships and learning partnerships.
+            </p>
+          </div>
+        </div>
+
+        <div class="partner-type">
+          <i class="fas fa-heart"></i>
+          <div>
+            <h3>Individuals & Professionals</h3>
+            <p>
+              Volunteering, mentoring, sharing expertise and supporting
+              initiatives that strengthen community opportunities.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- WHY PARTNER WITH LAMUKA -->
+    <section class="involved-section why-partner">
+
+      <div class="involved-heading">
+        <span class="eyebrow">WHY COLLABORATE WITH LAMUKA?</span>
+
+        <h2>Rooted in Community. <span>Driven by Opportunity.</span></h2>
+
+        <p>
+          We believe effective partnerships begin with listening,
+          understanding local realities and working alongside communities.
+        </p>
+      </div>
+
+      <div class="why-grid">
+
+        <div class="why-card">
+          <i class="fas fa-users"></i>
+          <h3>Refugee-Led Leadership</h3>
+          <p>
+            Community leadership and lived experience are central
+            to how we understand and approach development.
+          </p>
+        </div>
+
+        <div class="why-card">
+          <i class="fas fa-map-marked-alt"></i>
+          <h3>Community Presence</h3>
+          <p>
+            Our work is rooted in Nakivale and connected to the
+            realities of refugee and host communities.
+          </p>
+        </div>
+
+        <div class="why-card">
+          <i class="fas fa-lightbulb"></i>
+          <h3>Innovation & Enterprise</h3>
+          <p>
+            We promote practical skills, creativity, entrepreneurship
+            and locally driven solutions.
+          </p>
+        </div>
+
+        <div class="why-card">
+          <i class="fas fa-handshake"></i>
+          <h3>Collaborative Approach</h3>
+          <p>
+            We value relationships built on shared objectives,
+            mutual respect and community participation.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- HOW TO PARTNER -->
+    <section class="involved-section partnership-process">
+
+      <div class="involved-heading">
+        <span class="eyebrow">START A CONVERSATION</span>
+
+        <h2>How to Partner <span>With Lamuka.</span></h2>
+
+        <p>
+          Every partnership begins with a conversation.
+          Here is how we can explore working together.
+        </p>
+      </div>
+
+      <div class="process-grid">
+
+        <div class="process-card">
+          <div class="process-number">1</div>
+          <h3>Reach Out</h3>
+          <p>
+            Contact us and introduce your organisation,
+            interests or proposed collaboration.
+          </p>
+        </div>
+
+        <div class="process-card">
+          <div class="process-number">2</div>
+          <h3>Share Ideas</h3>
+          <p>
+            Discuss your objectives, priorities and the
+            opportunities you would like to explore.
+          </p>
+        </div>
+
+        <div class="process-card">
+          <div class="process-number">3</div>
+          <h3>Explore Together</h3>
+          <p>
+            Identify common interests and possible areas
+            of collaboration.
+          </p>
+        </div>
+
+        <div class="process-card">
+          <div class="process-number">4</div>
+          <h3>Build Impact</h3>
+          <p>
+            Agree on practical next steps and work together
+            towards shared goals.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- CALL TO ACTION -->
+    <section class="involved-cta">
+
+      <div class="involved-cta-content">
+
+        <span class="involved-eyebrow">LET'S WORK TOGETHER</span>
+
+        <h2>Your Partnership Can Help Create <span>New Possibilities.</span></h2>
+
+        <p>
+          Whether you represent an organisation, a company,
+          an institution or simply want to contribute your skills,
+          we would be glad to hear from you.
+          Let's explore how we can work together to create
+          meaningful opportunities for refugees and host communities.
+        </p>
+
+        <a href="contact.html#contactForm" class="involved-btn">
+          Start a Partnership Conversation
+          <i class="fas fa-arrow-right"></i>
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+
+    <div class="footer-container">
+
+      <div class="footer-brand">
+        <img src="../Images/lamuka-logo.png" alt="Lamuka Innovation Center Logo">
+        <p>
+          Empowering refugees and young people through skills,
+          entrepreneurship and innovation to build dignified futures.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <a href="../index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="programmes.html">Programmes</a>
+        <a href="impact-stories.html">Our Impact & Stories</a>
+        <a href="team.html">Our Team</a>
+        <a href="get-involved.html">Get Involved</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="donate.html">Donate Now</a>
+      </div>
+
+      <div class="footer-contact">
+        <h3>Contact Us</h3>
+        <p><i class="fas fa-envelope"></i> lamukainnovationcenter@gmail.com</p>
+        <p><i class="fas fa-phone"></i> +256 788 322 433</p>
+        <p><i class="fas fa-phone"></i> +256 742 366 383</p>
+        <p><i class="fas fa-map-marker-alt"></i> Nakivale Refugee Settlement, Isingiro District, Uganda</p>
+        <p>P.O. BOX 421542, Mbarara, Uganda</p>
+      </div>
+
+      <div class="footer-social">
+        <h3>Follow Us</h3>
+
+        <div class="social-icons">
+          <a href="https://www.facebook.com/share/p/cNmQuWBYxkGPMrBD/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/lamuka_innovation_center/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.linkedin.com/company/lamuka-ug/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://x.com/lamuka_uganda" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+          <a href="https://www.tiktok.com/@lamukainnovationcenter" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          <a href="https://www.youtube.com/@lamuka_innovation_center" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="https://wa.me/256788322433" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Lamuka Innovation Center. All Rights Reserved.</p>
+      <p>Empowering People. Transforming Communities.</p>
+    </div>
+
+  </footer>
+
+  <script src="../script.js"></script>
+
+</body>
+</html>
