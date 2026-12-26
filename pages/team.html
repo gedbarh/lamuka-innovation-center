@@ -378,6 +378,62 @@
     .team-heading {
         margin-bottom: 35px;
     }
+/* FIX: PREVENT GLOBAL STYLES FROM OVERRIDING TEAM PAGE */
+
+.team-page .team-intro {
+    background: #ffffff !important;
+    background-image: none !important;
+    color: #123B58 !important;
+    border-radius: 0;
+}
+
+.team-page .team-intro h2 {
+    color: #123B58 !important;
+}
+
+.team-page .team-intro p {
+    color: #536879 !important;
+}
+
+/* Make staff and advisor role labels readable */
+.team-page .team-card .team-info .team-role {
+    display: block !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    color: #168AC5 !important;
+    padding: 0 !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    text-align: left !important;
+    font-size: 14px !important;
+    font-weight: 800 !important;
+    line-height: 1.6 !important;
+    margin: 0 0 16px !important;
+}
+
+/* Keep the founder's role consistent */
+.team-page .founder-info .team-role {
+    color: #168AC5 !important;
+    background: transparent !important;
+}
+
+/* Improve card readability */
+.team-page .team-card {
+    background: #ffffff !important;
+    border: 1px solid #E5EDF3 !important;
+}
+
+.team-page .team-card .team-info {
+    background: #ffffff !important;
+}
+
+.team-page .team-card .team-info h3 {
+    color: #123B58 !important;
+}
+
+.team-page .team-card .team-info p {
+    color: #536879 !important;
 }
 </style>
 </head>
