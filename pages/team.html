@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -12,34 +13,40 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
 <style>
-/* ===================================
-   LAMUKA TEAM PAGE DESIGN
-=================================== */
+/* =========================================
+   LAMUKA INNOVATION CENTER - TEAM PAGE
+========================================= */
 
 .team-page {
     --navy: #123B58;
     --deep: #09283D;
     --blue: #168AC5;
     --orange: #FFB36B;
-    --pale-blue: #EAF4FA;
+    --pale: #EAF4FA;
     --light: #F5F8FB;
     --text: #536879;
+    color: var(--text);
+}
+
+.team-page,
+.team-page * {
+    box-sizing: border-box;
 }
 
 /* HERO */
 
-.team-hero {
+.team-page .team-hero {
+    position: relative;
+    overflow: hidden;
+    padding: 100px 20px 95px;
+    text-align: center;
+    color: #ffffff;
     background:
         radial-gradient(circle at 85% 20%, rgba(22,138,197,.25), transparent 35%),
         linear-gradient(120deg, #09283D, #123B58 65%, #15577B);
-    padding: 100px 20px 95px;
-    text-align: center;
-    color: white;
-    position: relative;
-    overflow: hidden;
 }
 
-.team-hero::after {
+.team-page .team-hero::after {
     content: "";
     position: absolute;
     width: 280px;
@@ -48,510 +55,501 @@
     border-radius: 50%;
     right: -100px;
     bottom: -150px;
+    pointer-events: none;
 }
 
-.team-eyebrow {
+.team-page .team-eyebrow {
+    display: inline-block;
     color: var(--orange);
     font-size: 12px;
     font-weight: 800;
-    letter-spacing: 2.5px;
+    letter-spacing: 2px;
     text-transform: uppercase;
 }
 
-.team-hero h1 {
-    color: white;
-    font-size: clamp(38px, 5vw, 60px);
+.team-page .team-hero h1 {
+    color: #ffffff;
+    font-size: clamp(34px, 5vw, 58px);
+    line-height: 1.2;
     margin: 20px 0;
-    line-height: 1.15;
 }
 
-.team-hero h1 span {
+.team-page .team-hero h1 span {
     color: var(--orange);
 }
 
-.team-hero p {
-    color: #E1EDF5;
+.team-page .team-hero p {
     max-width: 750px;
-    margin: auto;
-    line-height: 1.9;
+    margin: 0 auto;
+    color: #E1EDF5;
     font-size: 17px;
+    line-height: 1.9;
 }
 
 /* INTRODUCTION */
 
-.team-intro {
+.team-page .team-intro {
+    display: block !important;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 65px 25px 55px;
+    background: #ffffff !important;
+    background-image: none !important;
+    text-align: center;
+}
+
+.team-page .team-intro h2 {
+    color: var(--navy) !important;
+    font-size: clamp(25px, 3vw, 32px);
+    margin: 0 0 18px;
+}
+
+.team-page .team-intro p {
     max-width: 900px;
-    margin: auto;
-    padding: 65px 25px 45px;
-    text-align: center;
-}
-
-.team-intro h2 {
-    color: var(--navy);
-    font-size: 30px;
-    margin-bottom: 15px;
-}
-
-.team-intro p {
-    color: var(--text);
-    line-height: 1.9;
+    margin: 0 auto;
+    color: var(--text) !important;
     font-size: 16px;
+    line-height: 1.9;
 }
 
-/* SECTION */
+/* FOUNDER FEATURE */
 
-.team-section {
-    padding: 75px 6%;
+.team-page .founder-section {
+    max-width: 100%;
+    margin: 0;
+    padding: 15px 6% 75px;
+    background: #ffffff !important;
+    background-image: none !important;
 }
 
-.team-section.soft {
-    background: linear-gradient(180deg, #F1F6FA, #F8FAFC);
-}
-
-.team-heading {
-    text-align: center;
-    max-width: 750px;
-    margin: 0 auto 50px;
-}
-
-.team-heading .team-eyebrow {
-    color: var(--blue);
-}
-
-.team-heading h2 {
-    color: var(--navy);
-    font-size: clamp(30px, 4vw, 40px);
-    margin: 15px 0;
-}
-
-.team-heading h2 span {
-    color: var(--blue);
-}
-
-.team-heading p {
-    color: var(--text);
-    line-height: 1.8;
-}
-
-/* STAFF GRID */
-
-.team-grid {
-    max-width: 1220px;
-    margin: auto;
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 28px;
-}
-
-/* FOUNDER FEATURE CARD */
-
-.founder-section {
-    max-width: 1100px;
-    padding: 0 20px;
-    margin: 0 auto 70px;
-}
-
-.founder-card {
+.team-page .founder-card {
     display: grid;
     grid-template-columns: 40% 60%;
+    max-width: 1100px;
+    margin: 0 auto;
     overflow: hidden;
     border-radius: 20px;
-    background: white;
-    box-shadow: 0 14px 40px rgba(9,40,61,.13);
+    background: #ffffff;
+    border: 1px solid #E5EDF3;
+    box-shadow: 0 14px 40px rgba(9,40,61,.12);
 }
 
-.founder-photo {
+.team-page .founder-photo {
     min-height: 430px;
-    background: var(--pale-blue);
+    background: var(--pale);
+    overflow: hidden;
 }
 
-.founder-photo img {
+.team-page .founder-photo img {
+    display: block;
     width: 100%;
     height: 100%;
     min-height: 430px;
-    display: block;
     object-fit: cover;
     object-position: center 25%;
 }
 
-.founder-info {
-    padding: 48px;
-    align-self: center;
+.team-page .founder-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 45px;
+    text-align: center;
 }
 
-.founder-info .team-eyebrow {
+.team-page .founder-info .team-eyebrow {
     color: var(--blue);
 }
 
-.founder-info h2 {
+.team-page .founder-info h2 {
+    width: 100%;
+    margin: 15px 0 12px;
     color: var(--navy);
     font-size: 34px;
-    margin: 15px 0 8px;
 }
 
-.founder-info .team-role {
+.team-page .founder-info .team-role {
+    width: 100%;
+    margin-bottom: 17px;
+    color: var(--blue);
     font-size: 15px;
+    font-weight: 800;
 }
 
-.founder-info p {
+.team-page .founder-info p {
+    max-width: 600px;
+    margin: 0 auto 13px;
     color: var(--text);
-    line-height: 1.9;
     font-size: 15px;
-}
-
-/* MESSAGE */
-
-.team-message {
-    max-width: 1000px;
-    margin: 55px auto 0;
-    padding: 35px 25px;
-    background: linear-gradient(120deg, #123B58, #15577B);
-    border-radius: 15px;
-    text-align: center;
-    box-shadow: 0 8px 25px rgba(18,59,88,.12);
-}
-
-.team-message h3 {
-    color: white;
-    font-size: 21px;
-    line-height: 1.6;
-    margin: 0;
-}
-
-.team-message span {
-    color: var(--orange);
-}
-
-/* VALUES */
-
-.team-values {
-    padding: 80px 20px;
-    text-align: center;
-    background:
-        radial-gradient(circle at 10% 90%, rgba(22,138,197,.15), transparent 30%),
-        #09283D;
-    color: white;
-}
-
-.team-values h2 {
-    color: white;
-    font-size: 34px;
-    margin: 17px 0;
-}
-
-.team-values p {
-    color: #D9E6EF;
-    max-width: 800px;
-    margin: auto;
     line-height: 1.9;
 }
 
-.team-values strong {
-    color: var(--orange);
+/* TEAM SECTIONS */
+
+.team-page .team-section {
+    padding: 75px 6%;
+    background: #ffffff !important;
+    background-image: none !important;
 }
 
-/* RESPONSIVE */
-
-@media(max-width: 950px) {
-    .team-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .founder-info {
-        padding: 32px;
-    }
+.team-page .team-section.soft {
+    background: linear-gradient(180deg, #F1F6FA, #F8FAFC) !important;
 }
 
-@media(max-width: 650px) {
-    .team-hero {
-        padding: 75px 20px;
-    }
+.team-page .team-heading {
+    max-width: 780px;
+    margin: 0 auto 48px;
+    text-align: center;
+}
 
-    .team-section {
-        padding: 55px 5%;
-    }
+.team-page .team-heading .team-eyebrow {
+    color: var(--blue);
+}
 
-    .team-grid {
-        grid-template-columns: 1fr;
-        max-width: 430px;
-    }
+.team-page .team-heading h2 {
+    margin: 15px 0;
+    color: var(--navy);
+    font-size: clamp(29px, 4vw, 40px);
+}
 
-    .team-photo {
-        height: 330px;
-    }
+.team-page .team-heading h2 span {
+    color: var(--blue);
+}
 
-    .founder-card {
-        grid-template-columns: 1fr;
-    }
+.team-page .team-heading p {
+    margin: 0 auto;
+    color: var(--text);
+    font-size: 15px;
+    line-height: 1.9;
+}
 
-    .founder-photo,
-    .founder-photo img {
-        min-height: 320px;
-        height: 320px;
-    }
+/* STAFF AND ADVISOR GRID */
 
-    .founder-info {
-        padding: 27px;
-    }
+.team-page .team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    justify-items: center;
+    gap: 28px;
+    max-width: 1220px;
+    margin: 0 auto;
+}
 
-    .founder-info h2 {
-        font-size: 28px;
-    }
+/* INDIVIDUAL CARDS */
 
-    .team-heading {
-        margin-bottom: 35px;
-    }
-
-/* STAFF CARD */
-
-.team-card {
-    background: white;
-    border-radius: 16px;
-    overflow: hidden;
-    border: 1px solid #E5EDF3;
-    box-shadow: 0 6px 22px rgba(9,40,61,.07);
-    transition: transform .3s ease, box-shadow .3s ease;
+.team-page .team-card {
     display: flex;
     flex-direction: column;
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid #E5EDF3;
+    border-radius: 20px;
+    background: #ffffff !important;
+    box-shadow: 0 6px 22px rgba(9,40,61,.07);
+    text-align: center;
+    transition: transform .3s ease, box-shadow .3s ease;
 }
 
-.team-card:hover {
-    transform: translateY(-7px);
-    box-shadow: 0 17px 35px rgba(9,40,61,.14);
+.team-page .team-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 35px rgba(9,40,61,.13);
 }
 
-.team-photo {
+.team-page .team-photo {
+    width: 100%;
     height: 290px;
     overflow: hidden;
-    position: relative;
     background: #E6EFF5;
 }
 
-.team-photo::after {
-    content: "";
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    height: 65px;
-    background: linear-gradient(transparent, rgba(9,40,61,.14));
-    pointer-events: none;
-}
-
-.team-photo img {
+.team-page .team-photo img {
+    display: block;
     width: 100%;
     height: 100%;
-    display: block;
     object-fit: cover;
     object-position: center 25%;
     transition: transform .5s ease;
 }
 
-.team-card:hover .team-photo img {
-    transform: scale(1.045);
+.team-page .team-card:hover .team-photo img {
+    transform: scale(1.04);
 }
 
-.team-info {
-    padding: 25px;
+.team-page .team-info {
+    display: flex;
     flex: 1;
+    flex-direction: column;
+    align-items: center;
+    padding: 27px 23px;
     border-top: 3px solid var(--orange);
-}
-
-.team-info h3 {
-    color: var(--navy);
-    font-size: 21px;
-    margin: 0 0 9px;
-}
-
-.team-role {
-    color: var(--blue);
-    font-size: 13px;
-    font-weight: 800;
-    line-height: 1.6;
-    display: block;
-    margin-bottom: 16px;
-}
-
-.team-info p {
-    color: var(--text);
-    font-size: 14px;
-    line-height: 1.85;
-    margin: 0 0 12px;
-}
-
-
-/* FIX: PREVENT GLOBAL STYLES FROM OVERRIDING TEAM PAGE */
-
-.team-page .team-intro {
     background: #ffffff !important;
-    background-image: none !important;
-    color: #123B58 !important;
-    border-radius: 0;
+    text-align: center !important;
 }
 
-.team-page .team-intro h2 {
-    color: #123B58 !important;
+.team-page .team-info h3 {
+    width: 100%;
+    margin: 0 0 12px;
+    color: var(--navy) !important;
+    font-size: 21px;
+    line-height: 1.4;
+    text-align: center !important;
 }
 
-.team-page .team-intro p {
-    color: #536879 !important;
-}
-
-/* Make staff and advisor role labels readable */
-.team-page .team-card .team-info .team-role {
+.team-page .team-info .team-role {
     display: block !important;
-    background: transparent !important;
-    background-color: transparent !important;
-    color: #168AC5 !important;
+    width: 100%;
+    margin: 0 0 16px !important;
     padding: 0 !important;
     border: none !important;
     border-radius: 0 !important;
+    background: transparent !important;
     box-shadow: none !important;
-    text-align: left !important;
-    font-size: 14px !important;
-    font-weight: 800 !important;
-    line-height: 1.6 !important;
-    margin: 0 0 16px !important;
-}
-
-/* Keep the founder's role consistent */
-.team-page .founder-info .team-role {
-    color: #168AC5 !important;
-    background: transparent !important;
-}
-
-/* Improve card readability */
-.team-page .team-card {
-    background: #ffffff !important;
-    border: 1px solid #E5EDF3 !important;
-}
-
-.team-page .team-card .team-info {
-    background: #ffffff !important;
-}
-
-.team-page .team-card .team-info h3 {
-    color: #123B58 !important;
-}
-
-.team-page .team-card .team-info p {
-    color: #536879 !important;
-}
-
-/* CENTRE ALL FOUNDER, TEAM AND ADVISOR CARDS */
-
-.team-section .team-grid {
-    justify-items: center;
-}
-
-.team-section .team-card {
-    text-align: center !important;
-    overflow: hidden;
-    border-radius: 22px;
-}
-
-.team-section .team-card .team-photo {
-    width: 100%;
-    overflow: hidden;
-}
-
-.team-section .team-card .team-photo img {
-    width: 100%;
-    display: block;
-    object-fit: cover;
-    object-position: center;
-}
-
-.team-section .team-card .team-info {
-    text-align: center !important;
-    padding: 30px 25px !important;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
-
-.team-section .team-card .team-info h3 {
-    width: 100%;
-    text-align: center !important;
-    margin: 0 0 18px;
-    color: #123B58;
-}
-
-.team-section .team-card .team-info .team-role {
-    display: block !important;
-    width: 100%;
-    text-align: center !important;
-    color: #168AC5 !important;
-    background: transparent !important;
-    padding: 0 !important;
-    margin: 0 0 20px !important;
+    color: var(--blue) !important;
+    font-size: 14px;
     font-weight: 800;
+    line-height: 1.6;
+    text-align: center !important;
+}
+
+.team-page .team-info p {
+    width: 100%;
+    margin: 0 auto 13px;
+    color: var(--text) !important;
+    font-size: 14px;
+    line-height: 1.85;
+    text-align: center !important;
+}
+
+/* TEAM MESSAGE */
+
+.team-page .team-message {
+    max-width: 1000px;
+    margin: 55px auto 0;
+    padding: 35px 25px;
+    border-radius: 16px;
+    background: linear-gradient(120deg, #123B58, #15577B);
+    box-shadow: 0 8px 25px rgba(18,59,88,.12);
+    text-align: center;
+}
+
+.team-page .team-message h3 {
+    margin: 0;
+    color: #ffffff;
+    font-size: 21px;
     line-height: 1.6;
 }
 
-.team-section .team-card .team-info p {
-    width: 100%;
-    max-width: 600px;
-    text-align: center !important;
-    color: #536879;
-    margin: 0 auto 15px;
-    line-height: 1.8;
+.team-page .team-message span {
+    color: var(--orange);
 }
 
-/* CENTRE SECTION HEADINGS */
+/* SHARED VALUES */
 
-.team-section .section-heading {
-    text-align: center !important;
+.team-page .team-values {
+    padding: 80px 20px;
+    background:
+        radial-gradient(circle at 10% 90%, rgba(22,138,197,.15), transparent 30%),
+        #09283D;
+    color: #ffffff;
+    text-align: center;
 }
 
-/* MOBILE SPACING */
-@media (max-width: 600px) {
-    .team-section .team-card .team-info {
-        padding: 25px 20px !important;
+.team-page .team-values h2 {
+    margin: 17px 0;
+    color: #ffffff;
+    font-size: clamp(27px, 4vw, 35px);
+}
+
+.team-page .team-values p {
+    max-width: 800px;
+    margin: 0 auto;
+    color: #D9E6EF;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.team-page .team-values strong {
+    color: var(--orange);
+}
+
+/* TABLETS */
+
+@media (max-width: 950px) {
+    .team-page .team-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px;
     }
 
-    .team-section .team-card .team-info h3 {
-        font-size: 23px;
+    .team-page .founder-info {
+        padding: 30px;
     }
 
-    .team-section .team-card .team-info p {
-        font-size: 16px;
+    .team-page .team-section {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+}
+
+/* MOBILE PHONES */
+
+@media (max-width: 650px) {
+    .team-page .team-hero {
+        padding: 65px 20px;
+    }
+
+    .team-page .team-hero h1 {
+        font-size: 34px;
+    }
+
+    .team-page .team-hero p {
+        font-size: 15px;
         line-height: 1.8;
     }
 
-/* CENTRE THE FOUNDER CARD CONTENT */
+    .team-page .team-intro {
+        padding: 45px 22px 35px;
+    }
 
-.team-page .founder-info {
-    text-align: center !important;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
+    .team-page .team-intro h2 {
+        font-size: 25px;
+    }
+
+    .team-page .team-intro p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .team-page .founder-section {
+        padding: 15px 15px 50px;
+    }
+
+    .team-page .founder-card {
+        grid-template-columns: 1fr;
+        border-radius: 18px;
+    }
+
+    .team-page .founder-photo {
+        height: 320px;
+        min-height: 320px;
+    }
+
+    .team-page .founder-photo img {
+        height: 320px;
+        min-height: 320px;
+        object-position: center 25%;
+    }
+
+    .team-page .founder-info {
+        padding: 28px 22px;
+    }
+
+    .team-page .founder-info h2 {
+        font-size: 28px;
+    }
+
+    .team-page .founder-info p {
+        font-size: 14px;
+    }
+
+    .team-page .team-section {
+        padding: 55px 18px;
+    }
+
+    .team-page .team-heading {
+        margin-bottom: 32px;
+    }
+
+    .team-page .team-heading h2 {
+        font-size: 29px;
+    }
+
+    .team-page .team-heading p {
+        font-size: 14px;
+    }
+
+    /* One card per row on phones */
+
+    .team-page .team-grid {
+        grid-template-columns: minmax(0, 1fr);
+        max-width: 430px;
+        gap: 25px;
+    }
+
+    .team-page .team-card {
+        width: 100%;
+        max-width: 430px;
+    }
+
+    .team-page .team-photo {
+        height: 320px;
+    }
+
+    .team-page .team-info {
+        padding: 25px 22px;
+    }
+
+    .team-page .team-info h3 {
+        font-size: 22px;
+    }
+
+    .team-page .team-info p {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .team-page .team-message {
+        margin-top: 35px;
+        padding: 27px 20px;
+    }
+
+    .team-page .team-message h3 {
+        font-size: 18px;
+    }
+
+    .team-page .team-values {
+        padding: 60px 22px;
+    }
+
+    .team-page .team-values h2 {
+        font-size: 27px;
+    }
+
+    .team-page .team-values p {
+        font-size: 14px;
+    }
 }
 
-.team-page .founder-info h2 {
-    text-align: center !important;
-    width: 100%;
+/* SMALL PHONES */
+
+@media (max-width: 380px) {
+    .team-page .team-hero h1 {
+        font-size: 30px;
+    }
+
+    .team-page .team-photo {
+        height: 280px;
+    }
+
+    .team-page .founder-photo,
+    .team-page .founder-photo img {
+        height: 285px;
+        min-height: 285px;
+    }
+
+    .team-page .team-info {
+        padding: 23px 17px;
+    }
 }
 
-.team-page .founder-info .team-eyebrow {
-    text-align: center !important;
-    width: 100%;
-}
+/* REDUCED MOTION */
 
-.team-page .founder-info .team-role {
-    text-align: center !important;
-    width: 100%;
-}
-
-.team-page .founder-info p {
-    text-align: center !important;
-    max-width: 600px;
-    margin: 0 auto 15px;
-}
-
-.team-page .founder-photo img {
-    object-position: center center !important;
+@media (prefers-reduced-motion: reduce) {
+    .team-page .team-card,
+    .team-page .team-photo img {
+        transition: none;
+    }
 }
 </style>
 </head>
@@ -577,7 +575,7 @@
         <a href="impact-stories.html">Our Impact & Stories</a>
         <a href="team.html" class="active">Our Team</a>
         <a href="contact.html">Contact Us</a>
-<a href="get-involved.html">Get Involved</a>
+        <a href="get-involved.html">Get Involved</a>
         <a href="donate.html" class="nav-button">Donate Now</a>
     </nav>
 </header>
@@ -595,7 +593,7 @@
         </p>
     </section>
 
-<!-- INTRODUCTION -->
+    <!-- INTRODUCTION -->
     <section class="team-intro">
         <h2>Our strength is in our people.</h2>
         <p>
@@ -606,6 +604,7 @@
             Our team brings this belief to life through practical action.
         </p>
     </section>
+
     <!-- FOUNDER -->
     <section class="founder-section">
         <div class="founder-card">
@@ -731,7 +730,7 @@
 
     </section>
 
-    <!-- ADVISORS -->
+    <!-- STRATEGIC ADVISORS -->
     <section class="team-section soft">
 
         <div class="team-heading">
@@ -802,7 +801,7 @@
 
     </section>
 
-    <!-- VALUES -->
+    <!-- SHARED VALUES -->
     <section class="team-values">
         <span class="team-eyebrow">OUR SHARED COMMITMENT</span>
         <h2>Leadership Rooted in Community.</h2>
@@ -839,6 +838,7 @@
             <a href="impact-stories.html">Our Impact & Stories</a>
             <a href="team.html">Our Team</a>
             <a href="contact.html">Contact Us</a>
+            <a href="get-involved.html">Get Involved</a>
             <a href="donate.html">Donate Now</a>
         </div>
 
