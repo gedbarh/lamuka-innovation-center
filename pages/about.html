@@ -3,694 +3,1224 @@
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>About Us | Lamuka Innovation Center</title>
-  <link rel="icon" type="image/jpeg" href="../Images/lamukalogo.jpg">
+    <title>About Us | Lamuka Innovation Center</title>
 
-  <meta name="description"
-    content="Discover Lamuka Innovation Center, our mission, vision, history and the personal journey behind its founding.">
+    <link rel="icon" type="image/jpeg" href="../Images/lamukalogo.jpg">
 
-  <link rel="stylesheet" href="../style.css">
-  <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <meta name="description"
+          content="Discover Lamuka Innovation Center, our mission, vision and commitment to empowering refugees and young people in Uganda.">
+
+    <link rel="stylesheet" href="../style.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+        /* FOUNDER STORY CARD */
+
+        .founder-section {
+            padding: 75px 20px;
+            background: #f4f7fa;
+        }
+
+        .founder-section-container {
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .founder-section-heading {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .founder-section-heading h2 {
+            color: #123B58;
+            margin: 10px 0;
+        }
+
+        .founder-section-heading p {
+            color: #666;
+        }
+
+        .founder-story-card {
+            display: grid;
+            grid-template-columns: 36% 64%;
+            background: #ffffff;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.09);
+        }
+
+        .founder-story-photo {
+            min-height: 390px;
+            background: #e9eef2;
+        }
+
+        .founder-story-photo img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            min-height: 390px;
+            object-fit: cover;
+            object-position: center top;
+        }
+
+        .founder-story-content {
+            padding: 38px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .founder-story-content h3 {
+            color: #123B58;
+            font-size: 27px;
+            margin: 8px 0 5px;
+        }
+
+        .founder-position {
+            color: #168AC5;
+            font-weight: 700;
+            margin-bottom: 18px;
+        }
+
+        .founder-story-content p {
+            color: #4b5563;
+            line-height: 1.8;
+            margin-bottom: 14px;
+        }
+
+        .founder-story-highlight {
+            border-left: 4px solid #FFB36B;
+            padding: 12px 16px;
+            background: #fff8f1;
+            color: #123B58;
+            line-height: 1.7;
+            margin: 8px 0 20px;
+            font-weight: 600;
+        }
+
+        .founder-read-more {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            align-self: flex-start;
+            padding: 12px 22px;
+            background: #123B58;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: 0.3s ease;
+        }
+
+        .founder-read-more:hover {
+            background: #168AC5;
+            transform: translateY(-2px);
+        }
+
+        @media (max-width: 700px) {
+            .founder-section {
+                padding: 50px 15px;
+            }
+
+            .founder-story-card {
+                grid-template-columns: 1fr;
+            }
+
+            .founder-story-photo {
+                min-height: 0;
+                height: 340px;
+            }
+
+            .founder-story-photo img {
+                min-height: 0;
+                height: 340px;
+                object-position: center 25%;
+            }
+
+            .founder-story-content {
+                padding: 25px 22px;
+            }
+
+            .founder-story-content h3 {
+                font-size: 24px;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-  <!-- HEADER -->
-  <header class="site-header">
+<!-- HEADER -->
+
+<header class="site-header">
 
     <a href="../index.html" class="brand">
-      <img src="../Images/lamuka-logo.png"
-           alt="Lamuka Innovation Center Logo"
-           class="brand-logo">
+        <img src="../Images/lamuka-logo.png"
+             alt="Lamuka Innovation Center Logo"
+             class="brand-logo">
     </a>
 
     <button class="menu-toggle" id="menuToggle"
-            aria-label="Open navigation" aria-expanded="false">
-      ☰
+            aria-label="Open navigation"
+            aria-expanded="false">
+        ☰
     </button>
 
     <nav class="navigation" id="navigation">
-      <a href="../index.html">Home</a>
-      <a href="about.html" class="active">About Us</a>
-      <a href="programmes.html">Programmes</a>
-      <a href="impact-stories.html">Our Impact & Stories</a>
-      <a href="team.html">Our Team</a>
-      <a href="contact.html">Contact Us</a>
-      <a href="donate.html" class="nav-button">Donate Now</a>
-    </nav>
-
-  </header>
-
-  <main>
-
-    <!-- ABOUT HERO -->
-    <section class="about-page-hero">
-      <span class="eyebrow">GET TO KNOW US</span>
-      <h1>About <span>Lamuka.</span></h1>
-      <p>
-        Discover our journey, our purpose and our commitment
-        to creating opportunities for refugees and young people.
-      </p>
-    </section>
-
-    <!-- WHO WE ARE -->
-    <section class="intro section" id="about">
-
-      <div class="intro-layout">
-
-        <div class="intro-content">
-
-          <div class="section-heading">
-            <span class="eyebrow">WHO WE ARE</span>
-            <h2>
-              Unlocking potential.<br>
-              <span>Creating possibilities.</span>
-            </h2>
-          </div>
-
-          <div class="intro-text">
-
-            <p>
-              Lamuka Innovation Center is a refugee-led initiative
-              based in Nakivale Refugee Settlement, Uganda.
-              Established to create meaningful opportunities,
-              we empower refugees and young people through practical
-              vocational training, entrepreneurship, digital skills
-              and community development.
-            </p>
-
-            <p>
-              We believe displacement should never define a person's
-              future. Everyone deserves the opportunity to learn,
-              innovate, build sustainable livelihoods and contribute
-              meaningfully to society.
-            </p>
-
-            <p>
-              Through inclusive learning, innovation and
-              community-led initiatives, we transform skills into
-              opportunities and opportunities into lasting change.
-            </p>
-
-          </div>
-        </div>
-
-        <div class="intro-image">
-          <img src="../Images/lamuka-participants.JPG"
-               alt="Lamuka Innovation Center participants">
-
-          <div class="image-caption">
-            Empowering people. Transforming communities.
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- MISSION AND VISION -->
-    <section class="mission-vision section">
-
-      <div class="section-heading centered">
-        <span class="eyebrow">OUR PURPOSE</span>
-        <h2>Our Mission, <span>Vision & Our Goal</span></h2>
-        <p>
-          The purpose that drives our work and the future we are working towards.
-        </p>
-      </div>
-
-      <div class="mission-vision-grid">
-
-        <div class="mission-card">
-          <div class="mission-icon">
-            <i class="fas fa-bullseye"></i>
-          </div>
-          <span class="eyebrow">WHAT WE DO</span>
-          <h3>Our Mission</h3>
-          <p>
-            To empower refugees and young people through practical
-            skills development, entrepreneurship, digital innovation
-            and inclusive community-led initiatives that promote
-            self-reliance and sustainable livelihoods.
-          </p>
-        </div>
-
-        <div class="vision-card">
-          <div class="mission-icon">
-            <i class="fas fa-eye"></i>
-          </div>
-          <span class="eyebrow">WHERE WE ARE GOING</span>
-          <h3>Our Vision</h3>
-          <p>
-            A future where refugees and young people have equal
-            opportunities to realise their potential, become
-            self-reliant and contribute meaningfully to thriving
-            and inclusive communities.
-          </p>
-        </div>
-
-        <div class="mission-card goal-card">
-          <div class="mission-icon">
-            <i class="fas fa-bullseye"></i>
-          </div>
-          <span class="eyebrow">WHAT WE STRIVE TO ACHIEVE</span>
-          <h3>Our Goal</h3>
-          <p>
-            To equip refugees and young people with the skills,
-            knowledge, resources and opportunities they need to
-            become self-reliant, build sustainable livelihoods
-            and contribute to thriving communities.
-          </p>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- CORE VALUES -->
-    <section class="values section section-soft">
-
-      <div class="section-heading centered">
-        <span class="eyebrow">WHAT WE BELIEVE IN</span>
-        <h2>Our Core <span>Values.</span></h2>
-        <p>
-          The principles that guide our work, relationships
-          and commitment to communities.
-        </p>
-      </div>
-
-      <div class="values-grid">
-
-        <div class="value-card navy">
-          <span class="value-number">01 — OUR VALUES</span>
-          <div class="value-icon"><i class="fas fa-heart"></i></div>
-          <h3>Inclusion & Dignity</h3>
-          <p>
-            We respect every person's worth, promote equal opportunities
-            and create spaces where everyone belongs.
-          </p>
-        </div>
-
-        <div class="value-card blue">
-          <span class="value-number">02 — OUR VALUES</span>
-          <div class="value-icon"><i class="fas fa-users"></i></div>
-          <h3>Community Leadership</h3>
-          <p>
-            We believe communities should lead their own development
-            and shape solutions to their challenges.
-          </p>
-        </div>
-
-        <div class="value-card orange">
-          <span class="value-number">03 — OUR VALUES</span>
-          <div class="value-icon"><i class="fas fa-lightbulb"></i></div>
-          <h3>Innovation & Creativity</h3>
-          <p>
-            We encourage new ideas, creativity and practical solutions
-            that create meaningful change.
-          </p>
-        </div>
-
-        <div class="value-card white">
-          <span class="value-number">04 — OUR VALUES</span>
-          <div class="value-icon"><i class="fas fa-shield-alt"></i></div>
-          <h3>Integrity & Accountability</h3>
-          <p>
-            We act with honesty, transparency and responsibility
-            in everything we do.
-          </p>
-        </div>
-
-        <div class="value-card navy">
-          <span class="value-number">05 — OUR VALUES</span>
-          <div class="value-icon"><i class="fas fa-graduation-cap"></i></div>
-          <h3>Practical Learning</h3>
-          <p>
-            We promote hands-on learning that equips people with
-            useful skills and confidence for life.
-          </p>
-        </div>
-
-        <div class="value-card blue">
-          <span class="value-number">06 — OUR VALUES</span>
-          <div class="value-icon"><i class="fas fa-handshake"></i></div>
-          <h3>Collaboration</h3>
-          <p>
-            We build meaningful partnerships and work together
-            to achieve lasting community impact.
-          </p>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- STRATEGIC PILLARS -->
-    <section class="pillars section">
-
-      <div class="section-heading centered">
-        <span class="eyebrow">WHAT DRIVES US</span>
-        <h2>Turning Potential into <span>Progress.</span></h2>
-        <p>
-          Our work connects learning, economic opportunity
-          and community leadership.
-        </p>
-      </div>
-
-      <div class="pillars-grid">
-
-        <div class="pillar-card">
-          <div class="pillar-icon"><i class="fas fa-tools"></i></div>
-          <span class="pillar-number">01</span>
-          <h3>Skills for Opportunity</h3>
-          <p>
-            We provide practical vocational and digital skills
-            that build confidence, unlock potential and create
-            meaningful opportunities.
-          </p>
-        </div>
-
-        <div class="pillar-card">
-          <div class="pillar-icon"><i class="fas fa-chart-line"></i></div>
-          <span class="pillar-number">02</span>
-          <h3>Enterprise for Independence</h3>
-          <p>
-            We promote entrepreneurship, financial literacy
-            and business development to support income generation
-            and sustainable livelihoods.
-          </p>
-        </div>
-
-        <div class="pillar-card">
-          <div class="pillar-icon"><i class="fas fa-users"></i></div>
-          <span class="pillar-number">03</span>
-          <h3>Leadership for Transformation</h3>
-          <p>
-            We support young people, women and refugee communities
-            to participate, lead initiatives and create lasting
-            positive change.
-          </p>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- FOUNDER'S STORY -->
-    <section class="our-story section">
-
-      <div class="our-story-layout">
-
-        <div class="our-story-image">
-          <img src="../Images/lamuka-team.JPG"
-               alt="Lamuka Innovation Center team working together">
-
-          <div class="story-image-caption">
-            <strong>Our Story.</strong>
-            <span>Driven by purpose. Inspired by possibility.</span>
-          </div>
-        </div>
-
-        <div class="our-story-content">
-
-          <span class="eyebrow">THE STORY BEHIND LAMUKA</span>
-
-          <h2>
-            A journey from
-            <span>survival to purpose.</span>
-          </h2>
-
-          <p>
-            My name is Imani Barhame Gedeon. Before I became the
-            Founder of Lamuka Innovation Center, I was a young person
-            with dreams of continuing my education and building a
-            future. But conflict changed the direction of my life.
-          </p>
-
-          <p>
-            In 2015, when I was 14, I experienced a moment in which
-            I nearly lost my own life. I escaped death, but that same
-            day my elder sister and my grandmother were killed in
-            the same house. From there, I became separated from the
-            rest of my family. It was a painful beginning to a long
-            period of uncertainty.
-          </p>
-
-          <p>
-            At around 15, I arrived in Nakivale Refugee Settlement
-            in Uganda. My education had been interrupted, and I had
-            to find a way to rebuild my life. I spent time searching
-            for direction and doing small activities to survive,
-            including selling tomatoes, small fish and avocados.
-          </p>
-
-          <p>
-            As I met other young refugees, I began to see that many
-            had talents, skills and ambitions but very few
-            opportunities to develop them. I started asking myself
-            whether we could do something together.
-          </p>
-
-          <p>
-            In 2019, I began Lamuka with seven other members from
-            our community. We were ordinary people, not experienced
-            organisational professionals. We had no office, no
-            equipment, no training centre and no grant funding.
-            Sometimes we met under a tree, sometimes in someone's
-            home, and sometimes in spaces that community members
-            allowed us to use.
-          </p>
-
-          <p>
-            Some people questioned how we could build an organisation
-            without money, qualifications, experience or resources.
-            Even within our own journey, keeping people together was
-            difficult. We grew as a team, faced disappointments and
-            eventually reached a point when only two people remained
-            to continue pushing the initiative forward.
-          </p>
-
-          <p>
-            I do not tell this story to blame anyone. I understand
-            that people had their own expectations and challenges.
-            But we continued with what we had: our time, our ideas,
-            our experiences and our willingness to learn.
-          </p>
-
-          <p>
-            Lamuka was formally registered in January 2023.
-            What began as a small community initiative has continued
-            to develop into a refugee-led organisation working with
-            refugees and host communities through skills development,
-            entrepreneurship, digital inclusion and community
-            initiatives.
-          </p>
-
-          <div class="story-highlight">
-            <span class="highlight-line"></span>
-            <strong>
-              I do not tell my story because everything was easy.
-              I tell it because I know what it means to start with
-              very little and still try to build something meaningful.
-            </strong>
-          </div>
-
-          <p>
-            The name Lamuka means "Wake Up". For me, it represents
-            the decision to take responsibility for a new chapter
-            and to believe that difficult circumstances do not have
-            to determine the rest of our lives.
-          </p>
-
-          <p><strong>Imani Barhame Gedeon</strong><br>
-            Founder & Executive Director
-          </p>
-
-          <a href="founder-story.html" class="btn-primary">
-            Read My Full Story
-            <i class="fas fa-arrow-right"></i>
-          </a>
-
-        </div>
-
-      </div>
-    </section>
-
-    <!-- PARTNERS AND COLLABORATORS -->
-    <section class="partners-section">
-
-      <div class="container">
-        <div class="section-heading">
-          <span class="eyebrow">WORKING TOGETHER</span>
-          <h2>Our Partners & Collaborators</h2>
-          <p>
-            Together, we build opportunities, strengthen communities
-            and create lasting impact.
-          </p>
-        </div>
-      </div>
-
-      <div class="partners-slider">
-        <div class="partners-track">
-
-          <div class="partners-group">
-
-            <div class="partner-logo"><img src="../Images/Partners/partner1.png" alt="Partner 1"></div>
-            <div class="partner-logo"><img src="../Images/Partners/partner2.png" alt="Partner 2"></div>
-            <div class="partner-logo"><img src="../Images/Partners/partner3.png" alt="Partner 3"></div>
-            <div class="partner-logo"><img src="../Images/Partners/partner4.png" alt="Partner 4"></div>
-            <div class="partner-logo"><img src="../Images/Partners/partner5.png" alt="Partner 5"></div>
-            <div class="partner-logo"><img src="../Images/Partners/partner6.png" alt="Partner 6"></div>
-            <div class="partner-logo"><img src="../Images/Partners/partner7.jpg" alt="Partner 7"></div>
-            <div class="partner-logo"><img src="../Images/Partners/partner8.jpeg" alt="Partner 8"></div>
-            <div class="partner-logo"><img src="../Images/Partners/partner9.png" alt="Partner 9"></div>
-            <div class="partner-logo"><img src="../Images/Partners/partner10.png" alt="Partner 10"></div>
-            <div class="partner-logo"><img src="../Images/Partners/partner11.png" alt="Partner 11"></div>
-            <div class="partner-logo"><img src="../Images/Partners/partner12.png" alt="Partner 12"></div>
-            <div class="partner-logo"><img src="../Images/Partners/partner13.png" alt="Partner 13"></div>
-            <div class="partner-logo"><img src="../Images/Partners/partner14.png" alt="Partner 14"></div>
-            <div class="partner-logo"><img src="../Images/Partners/partner15.jpg" alt="Partner 15"></div>
-            <div class="partner-logo"><img src="../Images/Partners/partner16.png" alt="Partner 16"></div>
-            <div class="partner-logo"><img src="../Images/Partners/partner17.png" alt="Partner 17"></div>
-            <div class="partner-logo"><img src="../Images/Partners/partner18.png" alt="Partner 18"></div>
-            <div class="partner-logo"><img src="../Images/Partners/partner19.png" alt="Partner 19"></div>
-
-          </div>
-        </div>
-      </div>
-
-    </section>
-
-    <!-- LAMUKA JOURNEY -->
-    <section class="journey section">
-
-      <div class="section-heading centered">
-        <span class="eyebrow">OUR HISTORY</span>
-        <h2>The Lamuka <span>Journey.</span></h2>
-        <p>
-          From a vision to a growing movement of opportunity,
-          empowerment and community transformation.
-        </p>
-      </div>
-
-      <div class="timeline">
-
-        <div class="timeline-item">
-          <div class="timeline-year">2019</div>
-          <div class="timeline-content">
-            <span class="timeline-label">THE BEGINNING</span>
-            <h3>Establishment of Lamuka</h3>
-            <p>
-              Lamuka began as a refugee-led community initiative
-              in Nakivale Refugee Settlement, Uganda.
-            </p>
-          </div>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-year">2022</div>
-          <div class="timeline-content">
-            <span class="timeline-label">RECOGNITION</span>
-            <h3>U-Prototype Fund Award</h3>
-            <p>
-              Lamuka won the U-Prototype Fund, marking an important
-              milestone in its growth and innovation journey.
-            </p>
-          </div>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-year">JAN 2023</div>
-          <div class="timeline-content">
-            <span class="timeline-label">FORMAL REGISTRATION</span>
-            <h3>Registered as a Community-Based Organization</h3>
-
-            <p>
-              Lamuka was registered as a Community-Based Organization
-              with the Isingiro District Local Government.
-            </p>
-          </div>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-year">FEB 2023</div>
-          <div class="timeline-content">
-            <span class="timeline-label">PARTNERSHIPS</span>
-            <h3>Partnership with KryAcademy</h3>
-            <p>
-              Lamuka established a partnership with KryAcademy,
-              strengthening its commitment to learning and development.
-            </p>
-          </div>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-year">APR 2023</div>
-          <div class="timeline-content">
-            <span class="timeline-label">INNOVATION</span>
-            <h3>International Creativity and Innovation Award</h3>
-            <p>
-              Lamuka implemented the International Creativity and
-              Innovation Award initiative.
-            </p>
-          </div>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-year">JUL 2023</div>
-          <div class="timeline-content">
-            <span class="timeline-label">PARTNERSHIPS</span>
-            <h3>Partnership with Amala Education</h3>
-            <p>
-              Lamuka partnered with Amala Education, expanding
-              opportunities for collaboration and youth development.
-            </p>
-          </div>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-year">APR 2024</div>
-          <div class="timeline-content">
-            <span class="timeline-label">ACHIEVEMENT</span>
-            <h3>U-Acceleration Fund Award</h3>
-           <p>
-              Lamuka won the U-Acceleration Fund, supporting its
-              continued organisational development and innovation.
-            </p>
-          </div>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-year">MAY 2024</div>
-          <div class="timeline-content">
-            <span class="timeline-label">ORGANISATIONAL GROWTH</span>
-            <h3>Registered as a Company Limited by Guarantee</h3>
-            <p>
-              Lamuka was registered as a company limited by guarantee
-              without share capital with the Uganda Registration
-              Services Bureau (URSB).
-            </p>
-          </div>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-year">JUL 2024</div>
-          <div class="timeline-content">
-            <span class="timeline-label">PARTNERSHIPS</span>
-            <h3>Partnership with The Team Spirit International</h3>
-            <p>
-              Lamuka established a partnership with The Team Spirit
-              International, strengthening its collaboration network.
-            </p>
-          </div>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-year">NOV 2024</div>
-          <div class="timeline-content">
-            <span class="timeline-label">INNOVATION GRANT</span>
-            <h3>Catalytic Innovation Grant Facility (CIGF)</h3>
-            <p>
-              Lamuka won the Catalytic Innovation Grant Facility (CIGF)
-              by USAID, marking another significant achievement
-              in its innovation journey.
-            </p>
-          </div>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-year">2025</div>
-          <div class="timeline-content">
-            <span class="timeline-label">GROWING COMMUNITY IMPACT</span>
-            <h3>Expanding Opportunities</h3>
-            <p>
-              Lamuka continued expanding its skills development
-              and community empowerment activities and was nominated
-              for the Uganda Social Enterprise Awards 2025.
-            </p>
-          </div>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-year">AUG 2025 – FEB 2026</div>
-          <div class="timeline-content">
-            <span class="timeline-label">YOUTH-LED BUSINESS CENTER</span>
-            <h3>Supporting 450 Young People and Entrepreneurs</h3>
-            <p>
-              Through the BRIDGE initiative in partnership with ELECU,
-              Lamuka supported 450 newly arrived young people and
-              small-business owners through business development training.
-            </p>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-  </main>
-
-  <!-- FOOTER -->
-  <footer class="site-footer">
-
-    <div class="footer-container">
-
-      <div class="footer-brand">
-        <a href="../index.html">
-          <img src="../Images/lamuka-logo.png"
-               alt="Lamuka Innovation Center Logo">
-        </a>
-
-        <p>
-          Empowering refugees and young people through skills,
-          entrepreneurship and innovation to build dignified futures.
-        </p>
-      </div>
-
-      <div class="footer-links">
-        <h3>Quick Links</h3>
         <a href="../index.html">Home</a>
-        <a href="about.html">About Us</a>
+        <a href="about.html" class="active">About Us</a>
         <a href="programmes.html">Programmes</a>
         <a href="impact-stories.html">Our Impact & Stories</a>
         <a href="team.html">Our Team</a>
         <a href="contact.html">Contact Us</a>
-        <a href="donate.html">Donate Now</a>
-      </div>
+        <a href="donate.html" class="nav-button">Donate Now</a>
+    </nav>
 
-      <div class="footer-contact">
-        <h3>Contact Us</h3>
-        <p><i class="fas fa-envelope"></i>
-          lamukainnovationcenter@gmail.com</p>
-        <p><i class="fas fa-phone"></i> +256 788 322 433</p>
-        <p><i class="fas fa-phone"></i> +256 742 366 383</p>
-        <p><i class="fas fa-map-marker-alt"></i>
-          Nakivale Refugee Settlement, Isingiro District, Uganda</p>
-        <p>P.O. BOX 421542, Mbarara, Uganda</p>
-      </div>
+</header>
 
-      <div class="footer-social">
-        <h3>Follow Us</h3>
 
-        <div class="social-icons">
-          <a href="https://www.facebook.com/share/p/cNmQuWBYxkGPMrBD/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-          <a href="https://www.instagram.com/lamuka_innovation_center/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-          <a href="https://www.linkedin.com/company/lamuka-ug/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-          <a href="https://x.com/lamuka_uganda" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="fab fa-x-twitter"></i></a>
-          <a href="https://www.tiktok.com/@lamukainnovationcenter" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
-          <a href="https://wa.me/256788322433" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+<!-- ABOUT PAGE CONTENT -->
+
+<main>
+
+    <!-- PAGE HERO -->
+
+    <section class="about-page-hero">
+
+        <span class="eyebrow">GET TO KNOW US</span>
+
+        <h1>About <span>Lamuka.</span></h1>
+
+        <p>
+            Discover our journey, our purpose and our commitment
+            to creating opportunities for refugees and young people.
+        </p>
+
+    </section>
+
+
+    <!-- WHO WE ARE -->
+
+    <section class="intro section" id="about">
+
+        <div class="intro-layout">
+
+            <div class="intro-content">
+
+                <div class="section-heading">
+                    <span class="eyebrow">WHO WE ARE</span>
+
+                    <h2>
+                        Unlocking potential.<br>
+                        <span>Creating possibilities.</span>
+                    </h2>
+                </div>
+
+                <div class="intro-text">
+
+                    <p>
+                        Lamuka Innovation Center is a refugee-led initiative
+                        based in Nakivale Refugee Settlement, Uganda.
+                        Established to create meaningful opportunities,
+                        we empower refugees and young people through practical
+                        vocational training, entrepreneurship, digital skills
+                        and community development.
+                    </p>
+
+                    <p>
+                        We believe displacement should never define a person's
+                        future. Everyone deserves the opportunity to learn,
+                        innovate, build sustainable livelihoods and contribute
+                        meaningfully to society.
+                    </p>
+
+                    <p>
+                        Through inclusive learning, innovation and
+                        community-led initiatives, we transform skills into
+                        opportunities and opportunities into lasting change.
+                    </p>
+
+                </div>
+            </div>
+
+            <div class="intro-image">
+
+                <img src="../Images/lamuka-participants.JPG"
+                     alt="Lamuka Innovation Center participants">
+
+                <div class="image-caption">
+                    Empowering people. Transforming communities.
+                </div>
+
+            </div>
+
         </div>
-      </div>
+
+    </section>
+
+
+    <!-- MISSION AND VISION -->
+
+    <section class="mission-vision section">
+
+        <div class="section-heading centered">
+
+            <span class="eyebrow">OUR PURPOSE</span>
+
+            <h2>Our Mission, <span>Vision & Our Goal</span></h2>
+
+            <p>
+                The purpose that drives our work and the future we are working towards.
+            </p>
+
+        </div>
+
+        <div class="mission-vision-grid">
+
+            <div class="mission-card">
+
+                <div class="mission-icon">
+                    <i class="fas fa-bullseye"></i>
+                </div>
+
+                <span class="eyebrow">WHAT WE DO</span>
+
+                <h3>Our Mission</h3>
+
+                <p>
+                    To empower refugees and young people through practical
+                    skills development, entrepreneurship, digital innovation
+                    and inclusive community-led initiatives that promote
+                    self-reliance and sustainable livelihoods.
+                </p>
+
+            </div>
+
+
+            <div class="vision-card">
+
+                <div class="mission-icon">
+                    <i class="fas fa-eye"></i>
+                </div>
+
+                <span class="eyebrow">WHERE WE ARE GOING</span>
+
+                <h3>Our Vision</h3>
+
+                <p>
+                    A future where refugees and young people have equal
+                    opportunities to realise their potential, become
+                    self-reliant and contribute meaningfully to thriving
+                    and inclusive communities.
+                </p>
+
+            </div>
+
+
+            <div class="mission-card goal-card">
+
+                <div class="mission-icon">
+                    <i class="fas fa-bullseye"></i>
+                </div>
+
+                <span class="eyebrow">WHAT WE STRIVE TO ACHIEVE</span>
+
+                <h3>Our Goal</h3>
+
+                <p>
+                    To equip refugees and young people with the skills,
+                    knowledge, resources and opportunities they need to
+                    become self-reliant, build sustainable livelihoods
+                    and contribute to thriving communities.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- OUR CORE VALUES -->
+
+    <section class="values section section-soft">
+
+        <div class="section-heading centered">
+
+            <span class="eyebrow">WHAT WE BELIEVE IN</span>
+
+            <h2>Our Core <span>Values.</span></h2>
+
+            <p>
+                The principles that guide our work, relationships
+                and commitment to communities.
+            </p>
+
+        </div>
+
+        <div class="values-grid">
+
+            <div class="value-card navy">
+
+                <span class="value-number">01 — OUR VALUES</span>
+
+                <div class="value-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+
+                <h3>Inclusion & Dignity</h3>
+
+                <p>
+                    We respect every person's worth, promote equal opportunities
+                    and create spaces where everyone belongs.
+                </p>
+
+            </div>
+
+
+            <div class="value-card blue">
+
+                <span class="value-number">02 — OUR VALUES</span>
+
+                <div class="value-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+
+                <h3>Community Leadership</h3>
+
+                <p>
+                    We believe communities should lead their own development
+                    and shape solutions to their challenges.
+                </p>
+
+            </div>
+
+
+            <div class="value-card orange">
+
+                <span class="value-number">03 — OUR VALUES</span>
+
+                <div class="value-icon">
+                    <i class="fas fa-lightbulb"></i>
+                </div>
+
+                <h3>Innovation & Creativity</h3>
+
+                <p>
+                    We encourage new ideas, creativity and practical solutions
+                    that create meaningful change.
+                </p>
+
+            </div>
+
+
+            <div class="value-card white">
+
+                <span class="value-number">04 — OUR VALUES</span>
+
+                <div class="value-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+
+                <h3>Integrity & Accountability</h3>
+
+                <p>
+                    We act with honesty, transparency and responsibility
+                    in everything we do.
+                </p>
+
+            </div>
+
+
+            <div class="value-card navy">
+
+                <span class="value-number">05 — OUR VALUES</span>
+
+                <div class="value-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+
+                <h3>Practical Learning</h3>
+
+                <p>
+                    We promote hands-on learning that equips people with
+                    useful skills and confidence for life.
+                </p>
+
+            </div>
+
+
+            <div class="value-card blue">
+
+                <span class="value-number">06 — OUR VALUES</span>
+
+                <div class="value-icon">
+                    <i class="fas fa-handshake"></i>
+                </div>
+
+                <h3>Collaboration</h3>
+
+                <p>
+                    We build meaningful partnerships and work together
+                    to achieve lasting community impact.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- OUR STRATEGIC PILLARS -->
+
+    <section class="pillars section">
+
+        <div class="section-heading centered">
+
+            <span class="eyebrow">WHAT DRIVES US</span>
+
+            <h2>Turning Potential into <span>Progress.</span></h2>
+
+            <p>
+                Our work connects learning, economic opportunity
+                and community leadership.
+            </p>
+
+        </div>
+
+        <div class="pillars-grid">
+
+            <div class="pillar-card">
+
+                <div class="pillar-icon">
+                    <i class="fas fa-tools"></i>
+                </div>
+
+                <span class="pillar-number">01</span>
+
+                <h3>Skills for Opportunity</h3>
+
+                <p>
+                    We provide practical vocational and digital skills
+                    that build confidence, unlock potential and create
+                    meaningful opportunities.
+                </p>
+
+            </div>
+
+
+            <div class="pillar-card">
+
+                <div class="pillar-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+
+                <span class="pillar-number">02</span>
+
+                <h3>Enterprise for Independence</h3>
+
+                <p>
+                    We promote entrepreneurship, financial literacy
+                    and business development to support income generation
+                    and sustainable livelihoods.
+                </p>
+
+            </div>
+
+
+            <div class="pillar-card">
+
+                <div class="pillar-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+
+                <span class="pillar-number">03</span>
+
+                <h3>Leadership for Transformation</h3>
+
+                <p>
+                    We support young people, women and refugee communities
+                    to participate, lead initiatives and create lasting
+                    positive change.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- LAMUKA ORGANISATIONAL STORY -->
+
+    <section class="our-story section">
+
+        <div class="our-story-layout">
+
+            <div class="our-story-image">
+
+                <img src="../Images/lamuka-team.JPG"
+                     alt="Lamuka Innovation Center team working together">
+
+                <div class="story-image-caption">
+                    <strong>Our Story.</strong>
+                    <span>Driven by purpose. Inspired by possibility.</span>
+                </div>
+
+            </div>
+
+
+            <div class="our-story-content">
+
+                <span class="eyebrow">THE STORY BEHIND LAMUKA</span>
+
+                <h2>
+                    A vision born from
+                    <span>community.</span>
+                </h2>
+
+                <p>
+                    Lamuka Innovation Center was born from a belief that
+                    every person deserves an opportunity to build a better
+                    future, regardless of their background or circumstances.
+                </p>
+
+                <p>
+                    Established in Nakivale Refugee Settlement, Uganda,
+                    Lamuka is a refugee-led initiative working to transform
+                    lives through vocational skills, entrepreneurship,
+                    digital innovation and community development.
+                </p>
+
+                <p>
+                    We understand the challenges faced by refugees and
+                    underserved communities. That is why our approach
+                    places people at the center of development, turning
+                    their talents, ideas and ambitions into practical
+                    opportunities.
+                </p>
+
+                <p>
+                    Today, we continue building partnerships, nurturing
+                    innovation and creating pathways towards self-reliance
+                    and sustainable livelihoods.
+                </p>
+
+                <div class="story-highlight">
+                    <span class="highlight-line"></span>
+                    <strong>
+                        We don't just teach skills. We unlock potential
+                        and create possibilities.
+                    </strong>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOUNDER STORY CARD -->
+
+    <section class="founder-section">
+
+        <div class="founder-section-container">
+
+            <div class="founder-section-heading">
+
+                <span class="eyebrow">THE PERSON BEHIND THE VISION</span>
+
+                <h2>Meet Our Founder.</h2>
+
+                <p>
+                    A personal journey that helped inspire the beginning of Lamuka.
+                </p>
+
+            </div>
+
+
+            <div class="founder-story-card">
+
+                <div class="founder-story-photo">
+
+                    <img src="../images/T%20ged.jpg"
+                         alt="Imani Barhame Gedeon, Founder and Executive Director of Lamuka Innovation Center">
+
+                </div>
+
+
+                <div class="founder-story-content">
+
+                    <span class="eyebrow">MY JOURNEY</span>
+
+                    <h3>Imani Barhame Gedeon</h3>
+
+                    <div class="founder-position">
+                        Founder & Executive Director
+                    </div>
+
+                    <p>
+                        My journey has been shaped by displacement,
+                        loss and the determination to rebuild. After
+                        experiencing difficult moments in my early life,
+                        I arrived in Nakivale and began finding ways
+                        to move forward.
+                    </p>
+
+                    <p>
+                        In 2019, together with seven other community
+                        members, I helped establish Lamuka Innovation
+                        Center. We started with very limited resources,
+                        but with a shared belief that refugees and
+                        young people deserved opportunities to create
+                        better futures.
+                    </p>
+
+                    <div class="founder-story-highlight">
+                        My hope is that other people, regardless of
+                        where they come from, can find opportunities
+                        to learn, grow and rebuild their lives.
+                    </div>
+
+                    <a href="founder-story.html" class="founder-read-more">
+                        Read My Full Story
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+        <!-- PARTNERS AND COLLABORATORS -->
+
+    <section class="partners-section">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span class="eyebrow">WORKING TOGETHER</span>
+
+                <h2>Our Partners & Collaborators</h2>
+
+                <p>
+                    Together, we build opportunities, strengthen communities
+                    and create lasting impact.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="partners-slider">
+
+            <div class="partners-track">
+
+                <div class="partners-group">
+
+                    <div class="partner-logo">
+                        <img src="../Images/Partners/partner1.png" alt="Partner 1">
+                    </div>
+
+                    <div class="partner-logo">
+                        <img src="../Images/Partners/partner2.png" alt="Partner 2">
+                    </div>
+
+                    <div class="partner-logo">
+                        <img src="../Images/Partners/partner3.png" alt="Partner 3">
+                    </div>
+
+                    <div class="partner-logo">
+                        <img src="../Images/Partners/partner4.png" alt="Partner 4">
+                    </div>
+
+                    <div class="partner-logo">
+                        <img src="../Images/Partners/partner5.png" alt="Partner 5">
+                    </div>
+
+                    <div class="partner-logo">
+                        <img src="../Images/Partners/partner6.png" alt="Partner 6">
+                    </div>
+
+                    <div class="partner-logo">
+                        <img src="../Images/Partners/partner7.jpg" alt="Partner 7">
+                    </div>
+
+                    <div class="partner-logo">
+                        <img src="../Images/Partners/partner8.jpeg" alt="Partner 8">
+                    </div>
+
+                    <div class="partner-logo">
+                        <img src="../Images/Partners/partner9.png" alt="Partner 9">
+                    </div>
+
+                    <div class="partner-logo">
+                        <img src="../Images/Partners/partner10.png" alt="Partner 10">
+                    </div>
+
+                    <div class="partner-logo">
+                        <img src="../Images/Partners/partner11.png" alt="Partner 11">
+                    </div>
+
+                    <div class="partner-logo">
+                        <img src="../Images/Partners/partner12.png" alt="Partner 12">
+                    </div>
+
+                    <div class="partner-logo">
+                        <img src="../Images/Partners/partner13.png" alt="Partner 13">
+                    </div>
+
+                    <div class="partner-logo">
+                        <img src="../Images/Partners/partner14.png" alt="Partner 14">
+                    </div>
+
+                    <div class="partner-logo">
+                        <img src="../Images/Partners/partner15.jpg" alt="Partner 15">
+                    </div>
+
+                    <div class="partner-logo">
+                        <img src="../Images/Partners/partner16.png" alt="Partner 16">
+                    </div>
+
+                    <div class="partner-logo">
+                        <img src="../Images/Partners/partner17.png" alt="Partner 17">
+                    </div>
+
+                    <div class="partner-logo">
+                        <img src="../Images/Partners/partner18.png" alt="Partner 18">
+                    </div>
+
+                    <div class="partner-logo">
+                        <img src="../Images/Partners/partner19.png" alt="Partner 19">
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- OUR HISTORY AND JOURNEY -->
+
+    <section class="journey section">
+
+        <div class="section-heading centered">
+
+            <span class="eyebrow">OUR HISTORY</span>
+
+            <h2>The Lamuka <span>Journey.</span></h2>
+
+            <p>
+                From a vision to a growing movement of opportunity,
+                empowerment and community transformation.
+            </p>
+
+        </div>
+
+
+        <div class="timeline">
+
+
+            <div class="timeline-item">
+
+                <div class="timeline-year">2019</div>
+
+                <div class="timeline-content">
+
+                    <span class="timeline-label">THE BEGINNING</span>
+
+                    <h3>Establishment of Lamuka</h3>
+
+                    <p>
+                        Lamuka Innovation Center was established as a refugee-led
+                        initiative in Nakivale Refugee Settlement, Uganda.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="timeline-item">
+
+                <div class="timeline-year">2022</div>
+
+                <div class="timeline-content">
+
+                    <span class="timeline-label">RECOGNITION</span>
+
+                    <h3>U-Prototype Fund Award</h3>
+
+                    <p>
+                        Lamuka won the U-Prototype Fund, marking an important
+                        milestone in its growth and innovation journey.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="timeline-item">
+
+                <div class="timeline-year">JAN 2023</div>
+
+                <div class="timeline-content">
+
+                    <span class="timeline-label">FORMAL REGISTRATION</span>
+
+                    <h3>Registered as a Community-Based Organization</h3>
+
+                    <p>
+                        Lamuka was registered as a Community-Based Organization
+                        with the Isingiro District Local Government.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="timeline-item">
+
+                <div class="timeline-year">FEB 2023</div>
+
+                <div class="timeline-content">
+
+                    <span class="timeline-label">PARTNERSHIPS</span>
+
+                    <h3>Partnership with KryAcademy</h3>
+
+                    <p>
+                        Lamuka established a partnership with KryAcademy,
+                        strengthening its commitment to learning and development.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="timeline-item">
+
+                <div class="timeline-year">APR 2023</div>
+
+                <div class="timeline-content">
+
+                    <span class="timeline-label">INNOVATION</span>
+
+                    <h3>International Creativity and Innovation Award</h3>
+
+                    <p>
+                        Lamuka implemented the International Creativity and
+                        Innovation Award initiative.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="timeline-item">
+
+                <div class="timeline-year">JUL 2023</div>
+
+                <div class="timeline-content">
+
+                    <span class="timeline-label">PARTNERSHIPS</span>
+
+                    <h3>Partnership with Amala Education</h3>
+
+                    <p>
+                        Lamuka partnered with Amala Education, expanding
+                        opportunities for collaboration and youth development.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="timeline-item">
+
+                <div class="timeline-year">APR 2024</div>
+
+                <div class="timeline-content">
+
+                    <span class="timeline-label">ACHIEVEMENT</span>
+
+                    <h3>U-Acceleration Fund Award</h3>
+
+                    <p>
+                        Lamuka won the U-Acceleration Fund, supporting its
+                        continued organisational development and innovation.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="timeline-item">
+
+                <div class="timeline-year">MAY 2024</div>
+
+                <div class="timeline-content">
+
+                    <span class="timeline-label">ORGANISATIONAL GROWTH</span>
+
+                    <h3>Registered as a Company Limited by Guarantee</h3>
+
+                    <p>
+                        Lamuka was registered as a company limited by guarantee
+                        without share capital with the Uganda Registration
+                        Services Bureau (URSB).
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="timeline-item">
+
+                <div class="timeline-year">JUL 2024</div>
+
+                <div class="timeline-content">
+
+                    <span class="timeline-label">PARTNERSHIPS</span>
+
+                    <h3>Partnership with The Team Spirit International</h3>
+
+                    <p>
+                        Lamuka established a partnership with The Team Spirit
+                        International, strengthening its collaboration network.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="timeline-item">
+
+                <div class="timeline-year">NOV 2024</div>
+
+                <div class="timeline-content">
+
+                    <span class="timeline-label">INNOVATION GRANT</span>
+
+                    <h3>Catalytic Innovation Grant Facility (CIGF)</h3>
+
+                    <p>
+                        Lamuka won the Catalytic Innovation Grant Facility (CIGF)
+                        by USAID, marking another significant achievement
+                        in its innovation journey.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="timeline-item">
+
+                <div class="timeline-year">2025</div>
+
+                <div class="timeline-content">
+
+                    <span class="timeline-label">GROWING COMMUNITY IMPACT</span>
+
+                    <h3>Expanding Opportunities</h3>
+
+                    <p>
+                        Lamuka continued expanding its skills development
+                        and community empowerment activities and was nominated
+                        for the Uganda Social Enterprise Awards 2025.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="timeline-item">
+
+                <div class="timeline-year">AUG 2025 – FEB 2026</div>
+
+                <div class="timeline-content">
+
+                    <span class="timeline-label">YOUTH-LED BUSINESS CENTER</span>
+
+                    <h3>Supporting 450 Young People and Entrepreneurs</h3>
+
+                    <p>
+                        Through the BRIDGE initiative in partnership with ELECU,
+                        Lamuka supported 450 newly arrived young people and
+                        small-business owners through business development training.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="site-footer">
+
+    <div class="footer-container">
+
+
+        <div class="footer-brand">
+
+            <a href="../index.html">
+                <img src="../Images/lamuka-logo.png"
+                     alt="Lamuka Innovation Center Logo">
+            </a>
+
+            <p>
+                Empowering refugees and young people through skills,
+                entrepreneurship and innovation to build dignified futures.
+            </p>
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <h3>Quick Links</h3>
+
+            <a href="../index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="programmes.html">Programmes</a>
+            <a href="impact-stories.html">Our Impact & Stories</a>
+            <a href="team.html">Our Team</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="donate.html">Donate Now</a>
+
+        </div>
+
+
+        <div class="footer-contact">
+
+            <h3>Contact Us</h3>
+
+            <p>
+                <i class="fas fa-envelope"></i>
+                lamukainnovationcenter@gmail.com
+            </p>
+
+            <p>
+                <i class="fas fa-phone"></i>
+                +256 788 322 433
+            </p>
+
+            <p>
+                <i class="fas fa-phone"></i>
+                +256 742 366 383
+            </p>
+
+            <p>
+                <i class="fas fa-map-marker-alt"></i>
+                Nakivale Refugee Settlement, Isingiro District, Uganda
+            </p>
+
+            <p>P.O. BOX 421542, Mbarara, Uganda</p>
+
+        </div>
+
+
+        <div class="footer-social">
+
+            <h3>Follow Us</h3>
+
+            <div class="social-icons">
+
+                <a href="https://www.facebook.com/share/p/cNmQuWBYxkGPMrBD/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+
+                <a href="https://www.instagram.com/lamuka_innovation_center/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/company/lamuka-ug/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+
+                <a href="https://x.com/lamuka_uganda"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="X">
+                    <i class="fab fa-x-twitter"></i>
+                </a>
+
+                <a href="https://www.tiktok.com/@lamukainnovationcenter"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="TikTok">
+                    <i class="fab fa-tiktok"></i>
+                </a>
+
+                <a href="https://wa.me/256788322433"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="WhatsApp">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+
+            </div>
+
+        </div>
 
     </div>
+
 
     <div class="footer-bottom">
-      <p>© 2026 Lamuka Innovation Center. All Rights Reserved.</p>
-      <p>Empowering People. Transforming Communities.</p>
+
+        <p>© 2026 Lamuka Innovation Center. All Rights Reserved.</p>
+
+        <p>Empowering People. Transforming Communities.</p>
+
     </div>
 
-  </footer>
+</footer>
 
-  <script src="../script.js"></script>
+
+<script src="../script.js"></script>
 
 </body>
 </html>
