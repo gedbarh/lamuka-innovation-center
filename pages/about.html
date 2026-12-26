@@ -627,80 +627,184 @@
     </section>
 
 
-    <!-- FOUNDER STORY CARD -->
+   
+<!-- FOUNDER STORY -->
+<section class="founder-story-section">
 
-    <section class="founder-section">
+  <div class="founder-story-card">
 
-        <div class="founder-section-container">
+    <div class="founder-story-photo">
+      <img
+        src="../Images/T%20ged.jpg"
+        alt="Imani Barhame Gedeon, Founder of Lamuka Innovation Center"
+      >
+    </div>
 
-            <div class="founder-section-heading">
+    <div class="founder-story-content">
 
-                <span class="eyebrow">THE PERSON BEHIND THE VISION</span>
+      <span class="founder-story-label">THE STORY BEHIND LAMUKA</span>
 
-                <h2>Meet Our Founder.</h2>
+      <h2>A Journey That Became a Purpose</h2>
 
-                <p>
-                    A personal journey that helped inspire the beginning of Lamuka.
-                </p>
+      <h3>Imani Barhame Gedeon</h3>
 
-            </div>
+      <p>
+        My journey has not been an easy one. As a young person,
+        I experienced displacement, the painful loss of my
+        elder sister and grandmother, separation from my family
+        and the uncertainty of starting life again in a new place.
+      </p>
 
+      <p>
+        When I arrived in Nakivale, I was not sure what the
+        future would hold. I had dreams, but many of the
+        opportunities I had hoped for seemed far away.
+        Through my own experiences, I began to recognise
+        that many other young people around me were facing
+        similar struggles.
+      </p>
 
-            <div class="founder-story-card">
+      <p>
+        In 2019, together with seven other community members,
+        I helped start Lamuka Innovation Center. We had very
+        little, but we shared one belief: our circumstances
+        should not determine our potential or our future.
+      </p>
 
-                <div class="founder-story-photo">
+      <p>
+        Today, Lamuka is part of that belief becoming reality.
+        I remain committed to creating opportunities where
+        refugees and young people can discover their abilities,
+        develop their skills and build dignified futures.
+      </p>
 
-                    <img src="../images/Tged.jpg"
-                         alt="Imani Barhame Gedeon, Founder and Executive Director of Lamuka Innovation Center">
+      <blockquote>
+        "I did not want my difficult experiences to be the end
+        of my story. I wanted them to become a reason to help
+        create opportunities for others."
+      </blockquote>
 
-                </div>
+      <a href="founder-story.html" class="founder-story-button">
+        Read My Full Story
+      </a>
 
+    </div>
 
-                <div class="founder-story-content">
+  </div>
 
-                    <span class="eyebrow">MY JOURNEY</span>
+</section>
 
-                    <h3>Imani Barhame Gedeon</h3>
+<style>
+  .founder-story-section {
+    padding: 65px 20px;
+    background: #f4f7fa;
+  }
 
-                    <div class="founder-position">
-                        Founder & Executive Director
-                    </div>
+  .founder-story-card {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 38% 62%;
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+  }
 
-                    <p>
-                        My journey has been shaped by displacement,
-                        loss and the determination to rebuild. After
-                        experiencing difficult moments in my early life,
-                        I arrived in Nakivale and began finding ways
-                        to move forward.
-                    </p>
+  .founder-story-photo {
+    min-height: 100%;
+  }
 
-                    <p>
-                        In 2019, together with seven other community
-                        members, I helped establish Lamuka Innovation
-                        Center. We started with very limited resources,
-                        but with a shared belief that refugees and
-                        young people deserved opportunities to create
-                        better futures.
-                    </p>
+  .founder-story-photo img {
+    width: 100%;
+    height: 100%;
+    min-height: 520px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+  }
 
-                    <div class="founder-story-highlight">
-                        My hope is that other people, regardless of
-                        where they come from, can find opportunities
-                        to learn, grow and rebuild their lives.
-                    </div>
+  .founder-story-content {
+    padding: 40px;
+  }
 
-                    <a href="founder-story.html" class="founder-read-more">
-                        Read My Full Story
-                        <i class="fas fa-arrow-right"></i>
-                    </a>
+  .founder-story-label {
+    color: #d77b28;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+  }
 
-                </div>
+  .founder-story-content h2 {
+    color: #123B58;
+    font-size: 30px;
+    line-height: 1.3;
+    margin: 12px 0;
+  }
 
-            </div>
+  .founder-story-content h3 {
+    color: #168AC5;
+    font-size: 18px;
+    margin-bottom: 20px;
+  }
 
-        </div>
+  .founder-story-content p {
+    color: #465563;
+    line-height: 1.8;
+    font-size: 15px;
+    margin-bottom: 15px;
+  }
 
-    </section>
+  .founder-story-content blockquote {
+    margin: 25px 0;
+    padding: 18px 22px;
+    background: #fff7ef;
+    border-left: 4px solid #FFB36B;
+    color: #123B58;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  .founder-story-button {
+    display: inline-block;
+    background: #123B58;
+    color: white;
+    text-decoration: none;
+    padding: 13px 24px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+
+  .founder-story-button:hover {
+    background: #168AC5;
+  }
+
+  @media (max-width: 750px) {
+    .founder-story-section {
+      padding: 40px 15px;
+    }
+
+    .founder-story-card {
+      grid-template-columns: 1fr;
+    }
+
+    .founder-story-photo img {
+      min-height: 0;
+      height: 340px;
+      object-position: center 25%;
+    }
+
+    .founder-story-content {
+      padding: 25px 22px;
+    }
+
+    .founder-story-content h2 {
+      font-size: 25px;
+    }
+  }
+</style>
+
 
 
         <!-- PARTNERS AND COLLABORATORS -->
